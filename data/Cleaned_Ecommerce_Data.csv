@@ -1,0 +1,1001 @@
+Customer_ID,Age,Gender,Income_Level,Marital_Status,Education_Level,Occupation,Location,Purchase_Category,Purchase_Amount,Frequency_of_Purchase,Purchase_Channel,Brand_Loyalty,Product_Rating,Time_Spent_on_Product_Research(hours),Social_Media_Influence,Discount_Sensitivity,Return_Rate,Customer_Satisfaction,Engagement_with_Ads,Device_Used_for_Shopping,Payment_Method,Time_of_Purchase,Discount_Used,Customer_Loyalty_Program_Member,Purchase_Intent,Shipping_Preference,Time_to_Decision,Month
+37-611-6911,22,Female,Middle,Married,Bachelor's,Middle,évry,gardening & outdoors,333.8,4,Mixed,5,5,2.0,High,Somewhat Sensitive,1,7,High,Tablet,Credit Card,2024-03-01,True,False,Need-based,No Preference,2,3
+29-392-9296,49,Male,High,Married,High School,High,huocheng,food & beverages,222.22,11,In-Store,3,1,2.0,Medium,Not Sensitive,1,5,High,Tablet,PayPal,2024-04-16,True,False,Wants-based,Standard,6,4
+84-649-5117,24,Female,Middle,Single,Master's,High,huzhen,office supplies,426.22,2,Mixed,5,5,0.3,Low,Not Sensitive,1,7,Low,Smartphone,Debit Card,2024-03-15,True,True,Impulsive,No Preference,3,3
+48-980-6078,29,Female,Middle,Single,Master's,Middle,wiwilí,home appliances,101.31,6,Mixed,3,1,1.0,High,Somewhat Sensitive,0,1,High,Smartphone,Other,2024-10-04,True,True,Need-based,Express,10,10
+91-170-9072,33,Female,Middle,Widowed,High School,Middle,nara,furniture,211.7,6,Mixed,3,4,0.0,Medium,Not Sensitive,2,10,High,Smartphone,Debit Card,2024-01-30,False,False,Wants-based,No Preference,4,1
+82-561-4233,45,Male,Middle,Married,Master's,High,boro utara,office supplies,487.95,8,Mixed,3,3,0.0,High,Not Sensitive,2,3,High,Tablet,Debit Card,2024-03-19,False,False,Planned,No Preference,7,3
+90-144-9193,21,Female,Middle,Divorced,High School,Middle,liren,furniture,486.4,12,Online,2,5,1.0,High,Somewhat Sensitive,0,9,Low,Desktop,Debit Card,2024-03-15,True,False,Need-based,Express,13,3
+88-661-4689,39,Male,Middle,Single,High School,Middle,taocheng,books,218.06,6,Online,5,4,1.0,Low,Somewhat Sensitive,2,9,High,Desktop,Credit Card,2024-03-17,False,True,Impulsive,No Preference,13,3
+37-065-3182,24,Female,High,Divorced,Master's,Middle,gråbo,office supplies,201.96,8,In-Store,3,5,0.0,Low,Very Sensitive,1,2,High,Desktop,Cash,2024-06-10,False,False,Need-based,Standard,7,6
+84-894-9222,25,Bigender,High,Married,Bachelor's,High,pryamitsyno,sports & outdoors,418.83,7,Online,2,5,1.0,High,Somewhat Sensitive,1,5,Medium,Tablet,PayPal,2024-10-07,True,False,Need-based,No Preference,13,10
+44-674-4037,33,Male,Middle,Divorced,Bachelor's,Middle,punta gorda,mobile accessories,389.7,12,In-Store,1,4,0.5,Low,Not Sensitive,0,4,High,Desktop,PayPal,2024-07-02,True,False,Planned,Express,12,7
+78-116-8349,38,Female,High,Widowed,Bachelor's,Middle,győr,sports & outdoors,238.93,5,Online,4,3,1.0,Medium,Very Sensitive,0,10,High,Tablet,Cash,2024-12-27,True,False,Planned,No Preference,1,12
+19-933-8095,34,Male,Middle,Single,Bachelor's,High,gaosheng,luxury goods,61.22,7,In-Store,5,2,2.0,Low,Very Sensitive,1,7,High,Desktop,Debit Card,2024-08-05,True,True,Need-based,No Preference,5,8
+80-684-5072,32,Male,High,Married,High School,Middle,rokytne,animal feed,79.81,4,Mixed,5,5,0.0,High,Not Sensitive,0,9,High,Smartphone,Debit Card,2024-07-16,False,True,Wants-based,Standard,14,7
+23-302-7502,30,Female,High,Widowed,High School,High,alameda,health care,58.51,2,Online,4,4,0.5,High,Not Sensitive,0,4,Medium,Desktop,PayPal,2024-12-14,True,True,Planned,No Preference,14,12
+90-069-8934,40,Male,High,Divorced,Master's,High,dhankutā,hotels,109.29,3,Online,3,4,0.0,Medium,Somewhat Sensitive,2,2,High,Desktop,Debit Card,2024-08-11,False,True,Wants-based,Express,11,8
+45-073-7243,37,Male,High,Single,Bachelor's,High,jindong,furniture,356.45,6,Mixed,5,5,2.0,Low,Very Sensitive,0,7,Medium,Smartphone,Credit Card,2024-10-18,False,True,Planned,Standard,8,10
+89-883-2101,38,Female,Middle,Divorced,Bachelor's,High,ngeru,mobile accessories,236.99,10,Mixed,2,4,0.0,High,Very Sensitive,0,8,High,Tablet,PayPal,2024-12-09,True,True,Impulsive,No Preference,13,12
+00-477-9449,36,Male,Middle,Widowed,Bachelor's,High,white rock,packages),454.39,10,In-Store,2,4,2.0,Medium,Not Sensitive,0,3,High,Desktop,Other,2024-07-23,False,True,Impulsive,Standard,3,7
+67-159-7366,29,Female,High,Widowed,Bachelor's,Middle,monastyrshchina,electronics,490.75,10,In-Store,2,4,1.0,High,Very Sensitive,1,4,Low,Smartphone,Debit Card,2024-07-08,False,False,Wants-based,Standard,13,7
+85-691-4293,21,Female,Middle,Widowed,High School,Middle,pangkalanbunut,software & apps,463.07,7,Mixed,4,2,0.0,High,Very Sensitive,1,2,Medium,Smartphone,PayPal,2024-07-23,True,False,Wants-based,No Preference,11,7
+56-085-0464,36,Female,High,Married,Master's,High,lederaba,baby products,56.74,5,Online,5,1,0.0,Medium,Very Sensitive,0,6,High,Smartphone,Other,2024-07-31,True,False,Impulsive,Express,7,7
+33-264-2822,38,Male,High,Divorced,Bachelor's,Middle,lugo,toys & games,371.32,7,In-Store,4,4,0.7,Medium,Not Sensitive,2,1,High,Tablet,Debit Card,2024-02-25,True,True,Impulsive,Standard,6,2
+95-478-2650,37,Female,Middle,Single,Bachelor's,Middle,são roque,software & apps,461.0,7,Online,2,4,1.0,High,Not Sensitive,0,8,Low,Tablet,Cash,2024-07-10,False,True,Wants-based,Standard,9,7
+04-349-6759,33,Female,High,Married,Bachelor's,High,banī khaddāsh,food & beverages,253.37,6,In-Store,4,1,1.0,High,Very Sensitive,2,10,High,Tablet,Other,2024-12-25,True,False,Impulsive,Standard,8,12
+21-755-8745,37,Male,High,Widowed,High School,High,montpellier,packages),136.53,3,Mixed,2,4,2.0,High,Not Sensitive,1,3,High,Smartphone,PayPal,2024-05-31,True,True,Planned,Standard,10,5
+29-625-7057,31,Female,Middle,Single,Master's,Middle,nesovice,arts & crafts,489.05,10,Online,5,3,0.0,High,Somewhat Sensitive,2,2,High,Desktop,PayPal,2024-09-04,True,True,Planned,Standard,7,9
+58-623-8404,50,Male,High,Single,Master's,High,pasirhuni,electronics,81.91,10,In-Store,3,4,1.0,Medium,Very Sensitive,0,4,High,Desktop,Debit Card,2024-07-24,False,True,Need-based,Express,2,7
+56-506-4709,50,Male,Middle,Married,Bachelor's,Middle,glendale,arts & crafts,135.8,2,In-Store,2,5,1.0,Low,Somewhat Sensitive,1,2,High,Desktop,Debit Card,2024-11-16,False,True,Planned,No Preference,9,11
+25-839-8670,45,Female,Middle,Widowed,High School,Middle,tála,health supplements,382.24,12,In-Store,1,5,1.0,High,Very Sensitive,1,4,High,Tablet,PayPal,2024-07-06,True,True,Planned,Standard,3,7
+89-194-0596,33,Female,High,Married,Bachelor's,Middle,marseille,gardening & outdoors,354.7,5,Online,4,2,0.0,High,Very Sensitive,2,7,High,Smartphone,Other,2024-02-10,True,False,Planned,Express,12,2
+55-163-1389,24,Male,High,Divorced,Bachelor's,High,nasielsk,mobile accessories,433.82,6,Online,3,2,1.0,Medium,Somewhat Sensitive,0,8,Medium,Desktop,Other,2024-06-29,False,True,Planned,Express,10,6
+28-225-4286,39,Genderfluid,High,Married,Bachelor's,Middle,paris 06,mobile accessories,282.13,5,Mixed,4,5,1.0,High,Somewhat Sensitive,1,2,High,Tablet,Other,2024-01-26,True,False,Need-based,Standard,9,1
+14-305-8712,48,Male,High,Widowed,High School,Middle,bronnitsy,mobile accessories,454.38,10,Online,3,4,0.0,High,Somewhat Sensitive,0,10,Medium,Smartphone,PayPal,2024-06-15,True,False,Impulsive,No Preference,7,6
+85-738-6864,25,Male,Middle,Married,High School,High,inayauan,mobile accessories,138.88,7,In-Store,2,4,1.0,High,Not Sensitive,1,3,High,Tablet,Cash,2024-06-08,True,False,Planned,No Preference,4,6
+17-198-5155,30,Female,High,Single,Bachelor's,High,qianjin,books,52.34,6,In-Store,3,4,1.0,Low,Somewhat Sensitive,1,5,Medium,Tablet,PayPal,2024-05-21,True,True,Planned,Express,13,5
+15-354-9904,34,Male,Middle,Single,Bachelor's,High,bagahanlad,groceries,338.2,7,Online,3,5,0.0,High,Not Sensitive,1,9,Medium,Tablet,Other,2024-09-01,True,False,Wants-based,Standard,7,9
+35-198-9248,21,Female,Middle,Widowed,High School,Middle,rzewnie,toys & games,263.15,3,In-Store,1,5,1.0,High,Somewhat Sensitive,1,10,High,Tablet,Other,2024-03-04,True,False,Impulsive,Express,10,3
+03-950-6074,36,Female,Middle,Married,Master's,Middle,strabychovo,software & apps,371.58,2,Mixed,2,1,2.0,High,Not Sensitive,0,10,High,Smartphone,Cash,2024-09-13,True,True,Wants-based,No Preference,11,9
+19-999-0134,30,Male,Middle,Widowed,Bachelor's,Middle,hongqi,health care,353.4,2,Online,2,3,2.0,Medium,Very Sensitive,0,1,Low,Tablet,Credit Card,2024-12-06,False,True,Impulsive,No Preference,3,12
+57-989-1487,46,Female,Middle,Divorced,High School,High,oeoh,software & apps,329.41,5,In-Store,5,3,0.0,Medium,Somewhat Sensitive,1,1,High,Desktop,Cash,2024-10-21,True,True,Need-based,No Preference,2,10
+07-816-2673,46,Female,Middle,Married,Master's,Middle,topol’noye,food & beverages,54.46,5,Online,4,5,1.0,High,Not Sensitive,1,1,Low,Tablet,Other,2024-11-17,False,False,Impulsive,Standard,1,11
+70-761-3550,43,Male,High,Widowed,Master's,Middle,kovářov,books,257.12,8,Online,2,1,0.0,High,Not Sensitive,2,1,High,Smartphone,Other,2024-07-24,True,False,Impulsive,No Preference,11,7
+38-242-3251,43,Male,High,Divorced,Bachelor's,Middle,majdal banī fāḑil,arts & crafts,293.04,11,In-Store,4,2,1.0,High,Very Sensitive,1,3,Low,Desktop,PayPal,2024-03-03,True,False,Planned,Standard,6,3
+95-525-0842,34,Male,High,Single,Master's,High,delta del tigre,books,110.4,12,Mixed,5,1,2.0,High,Somewhat Sensitive,1,3,Medium,Tablet,Debit Card,2024-11-13,False,False,Need-based,Standard,12,11
+37-101-4922,42,Female,Middle,Married,Master's,High,santa cruz la laguna,mobile accessories,76.27,4,In-Store,2,3,0.0,High,Not Sensitive,0,8,Medium,Smartphone,Credit Card,2024-12-24,True,False,Wants-based,Standard,10,12
+37-128-5425,40,Female,High,Widowed,Bachelor's,Middle,manchester,toys & games,392.08,6,Online,2,5,1.0,High,Very Sensitive,2,7,High,Tablet,Other,2024-08-04,True,True,Need-based,Express,6,8
+27-439-9545,25,Female,High,Married,Bachelor's,High,norrköping,toys & games,51.22,6,Online,2,1,0.0,High,Very Sensitive,1,5,Medium,Tablet,Cash,2024-08-25,True,True,Planned,Standard,5,8
+37-126-7954,38,Male,Middle,Divorced,Bachelor's,High,sośno,clothing,227.57,2,Online,1,2,0.0,High,Somewhat Sensitive,1,6,High,Tablet,PayPal,2024-08-17,False,True,Wants-based,No Preference,14,8
+82-990-0504,46,Female,Middle,Widowed,Bachelor's,Middle,pélla,groceries,378.87,7,Online,1,2,0.0,High,Very Sensitive,1,2,Low,Tablet,PayPal,2024-04-01,True,False,Planned,No Preference,5,4
+21-734-0212,24,Female,Middle,Widowed,High School,High,namur,beauty & personal care,423.92,8,Mixed,3,1,2.0,Low,Somewhat Sensitive,0,9,High,Tablet,Credit Card,2024-08-24,False,True,Need-based,Standard,8,8
+76-148-9413,43,Non-binary,High,Widowed,Master's,Middle,benevides,arts & crafts,111.24,9,Mixed,5,2,0.0,Medium,Somewhat Sensitive,0,2,High,Smartphone,Credit Card,2024-08-06,True,False,Need-based,No Preference,12,8
+53-639-3774,37,Female,Middle,Single,Bachelor's,Middle,qinghaihu,travel & leisure (flights,299.31,7,Mixed,2,4,1.0,Medium,Very Sensitive,2,3,High,Desktop,Debit Card,2024-02-01,True,False,Need-based,Express,3,2
+20-817-9584,42,Male,Middle,Widowed,Master's,Middle,alfeizerão,animal feed,169.28,7,Mixed,4,4,1.0,High,Somewhat Sensitive,2,1,Low,Tablet,Cash,2024-06-17,True,True,Impulsive,No Preference,6,6
+18-655-3670,29,Male,Middle,Widowed,High School,High,prostřední bečva,office supplies,449.13,9,In-Store,2,1,0.5,Medium,Not Sensitive,2,2,Low,Tablet,Credit Card,2024-06-12,False,False,Planned,No Preference,14,6
+72-431-5021,35,Female,High,Married,Master's,High,oeiras,animal feed,427.48,6,Online,4,2,0.0,Medium,Not Sensitive,1,1,Low,Smartphone,Debit Card,2024-12-16,True,False,Impulsive,Standard,11,12
+07-479-3919,27,Female,Middle,Single,High School,High,kýthnos,sports & outdoors,171.61,3,Online,3,1,2.0,Low,Very Sensitive,1,6,High,Desktop,Credit Card,2024-10-31,True,False,Planned,Express,8,10
+17-032-6274,40,Female,High,Married,Bachelor's,High,rizal,books,240.28,3,Online,3,5,2.0,High,Not Sensitive,2,7,Medium,Tablet,Cash,2024-12-07,True,True,Impulsive,Standard,4,12
+64-166-9097,34,Female,High,Single,High School,High,fullerton,furniture,310.17,6,In-Store,2,3,2.0,Medium,Very Sensitive,0,10,High,Smartphone,Debit Card,2024-02-24,False,False,Wants-based,No Preference,13,2
+39-499-3854,25,Female,Middle,Married,Bachelor's,Middle,huaidao,hotels,166.0,10,Online,5,3,0.0,High,Not Sensitive,2,10,Medium,Smartphone,PayPal,2024-06-11,False,False,Impulsive,Express,5,6
+39-636-5871,38,Male,High,Divorced,Bachelor's,High,bilice,baby products,362.01,2,In-Store,2,4,1.0,High,Somewhat Sensitive,2,1,Medium,Tablet,Debit Card,2024-11-24,False,False,Impulsive,Express,1,11
+71-667-2334,33,Polygender,High,Married,Bachelor's,Middle,isla verde,travel & leisure (flights,348.5,3,Mixed,2,3,2.0,High,Not Sensitive,0,6,Medium,Smartphone,Debit Card,2024-07-09,False,False,Planned,No Preference,8,7
+35-192-9050,32,Female,Middle,Married,Bachelor's,High,hunkuyi,animal feed,395.97,9,In-Store,1,4,0.0,Medium,Very Sensitive,1,6,Low,Tablet,Debit Card,2024-08-18,True,True,Wants-based,Standard,1,8
+91-440-0011,50,Female,Middle,Widowed,High School,Middle,shiree,sports & outdoors,474.99,9,Online,2,4,1.0,High,Somewhat Sensitive,0,8,High,Desktop,Credit Card,2024-07-10,True,False,Planned,Standard,5,7
+20-830-4758,35,Female,Middle,Widowed,High School,Middle,strezhevoy,luxury goods,286.43,4,Mixed,1,3,0.0,High,Very Sensitive,2,3,High,Desktop,Cash,2024-07-12,True,False,Wants-based,Express,14,7
+84-337-1016,19,Genderfluid,High,Widowed,High School,High,longxing,health care,333.32,8,Online,1,5,0.0,Low,Very Sensitive,0,3,High,Smartphone,Credit Card,2024-10-05,True,False,Planned,No Preference,3,10
+09-346-4992,46,Bigender,High,Single,Master's,High,jesús menéndez,electronics,223.47,9,Mixed,2,1,1.0,High,Somewhat Sensitive,0,2,High,Tablet,Debit Card,2024-09-20,True,True,Need-based,Standard,8,9
+75-083-3608,23,Male,Middle,Divorced,Master's,Middle,hongguang,sports & outdoors,414.83,2,Mixed,2,4,0.5,High,Somewhat Sensitive,2,4,High,Desktop,Credit Card,2024-07-16,False,False,Planned,Express,8,7
+29-779-7209,34,Female,High,Widowed,Master's,High,pilaya,books,391.38,5,In-Store,5,2,2.0,Low,Not Sensitive,0,7,Low,Tablet,Other,2024-04-02,False,False,Need-based,No Preference,8,4
+12-409-5166,48,Male,Middle,Divorced,Bachelor's,High,camp ithier,furniture,368.4,11,Online,2,5,1.0,High,Not Sensitive,0,3,High,Desktop,Credit Card,2024-06-21,False,False,Need-based,No Preference,13,6
+07-024-4995,27,Bigender,Middle,Widowed,High School,Middle,holboo,furniture,328.36,11,In-Store,1,4,2.0,High,Very Sensitive,0,4,High,Tablet,Cash,2024-03-11,False,True,Wants-based,Express,4,3
+74-478-5950,37,Female,Middle,Divorced,Bachelor's,Middle,luxi,home appliances,424.39,9,Mixed,3,1,1.0,High,Somewhat Sensitive,0,7,Low,Smartphone,Credit Card,2024-02-26,True,False,Wants-based,No Preference,13,2
+31-395-1286,47,Male,High,Married,High School,High,ostashkov,health supplements,197.12,10,In-Store,4,4,0.0,Low,Somewhat Sensitive,1,1,Medium,Tablet,Other,2024-06-14,True,True,Wants-based,Standard,10,6
+60-838-4334,45,Male,High,Single,Bachelor's,High,hongshanzui,books,454.57,9,Mixed,2,5,1.0,Low,Somewhat Sensitive,0,1,Medium,Smartphone,Debit Card,2024-03-24,True,True,Wants-based,Express,1,3
+71-197-8227,37,Male,Middle,Divorced,High School,High,tocoa,electronics,298.38,4,Mixed,3,4,2.0,High,Very Sensitive,0,2,Low,Tablet,Cash,2024-04-27,False,True,Need-based,Standard,3,4
+15-530-3861,36,Male,High,Divorced,High School,High,bayan tuohai,clothing,111.7,6,Online,4,5,0.0,Medium,Somewhat Sensitive,2,5,High,Tablet,Credit Card,2024-11-07,False,False,Planned,Standard,7,11
+30-567-4471,34,Male,Middle,Married,Bachelor's,Middle,parumasan,clothing,373.69,10,Online,3,2,2.0,Medium,Not Sensitive,1,8,High,Tablet,Credit Card,2024-12-04,False,True,Impulsive,Express,14,12
+04-465-1819,37,Male,High,Widowed,Master's,Middle,karpogory,jewelry & accessories,354.87,5,In-Store,1,1,0.0,High,Not Sensitive,2,4,High,Desktop,Cash,2024-04-18,False,True,Planned,Express,12,4
+69-692-0614,18,Female,Middle,Widowed,Bachelor's,High,shāhzādpur,mobile accessories,214.48,2,Online,4,2,2.0,High,Very Sensitive,1,3,High,Tablet,Cash,2024-04-21,True,True,Wants-based,Express,2,4
+12-839-8066,20,Male,High,Divorced,Bachelor's,Middle,muaratiga,software & apps,399.58,6,In-Store,3,4,0.0,High,Very Sensitive,1,8,Low,Tablet,Other,2024-09-25,True,False,Need-based,Standard,7,9
+05-465-8765,27,Female,High,Widowed,High School,Middle,gjegjan,luxury goods,380.99,7,Mixed,1,2,1.0,Low,Somewhat Sensitive,0,1,Medium,Desktop,Cash,2024-12-09,True,True,Need-based,No Preference,8,12
+81-580-3810,36,Male,Middle,Married,High School,High,créteil,food & beverages,79.0,10,Online,1,2,1.0,Medium,Very Sensitive,2,6,Low,Smartphone,Cash,2024-09-14,False,True,Planned,Standard,7,9
+74-353-6312,46,Female,Middle,Married,Bachelor's,Middle,pameungpeuk,groceries,113.88,2,Online,5,2,2.0,Medium,Not Sensitive,2,4,High,Tablet,PayPal,2024-03-29,False,False,Wants-based,Express,9,3
+78-824-1887,26,Male,Middle,Married,High School,Middle,junshan,travel & leisure (flights,121.57,4,Mixed,1,5,0.0,High,Not Sensitive,0,4,High,Desktop,Other,2024-06-06,False,True,Impulsive,No Preference,13,6
+31-218-0024,21,Female,High,Divorced,High School,Middle,lewotola,health supplements,215.54,11,Online,3,1,2.0,Low,Somewhat Sensitive,2,6,High,Desktop,Credit Card,2024-04-08,True,True,Planned,No Preference,10,4
+15-711-4107,43,Male,High,Married,Bachelor's,High,laocheng,furniture,87.03,10,Mixed,1,1,0.0,Low,Very Sensitive,1,5,High,Desktop,PayPal,2024-08-11,False,True,Need-based,No Preference,7,8
+76-672-1193,19,Male,High,Divorced,High School,High,guacarí,travel & leisure (flights,111.75,4,In-Store,1,4,0.0,High,Not Sensitive,1,6,High,Tablet,Debit Card,2024-10-10,False,True,Impulsive,Standard,8,10
+46-503-5589,41,Female,High,Widowed,Master's,High,sancang,office supplies,136.2,2,Mixed,3,2,2.0,Low,Not Sensitive,0,1,High,Tablet,PayPal,2024-06-15,True,True,Need-based,Express,9,6
+87-499-6916,48,Male,Middle,Married,High School,Middle,ndewel,food & beverages,439.31,4,In-Store,3,2,1.0,Medium,Very Sensitive,0,6,Medium,Smartphone,Debit Card,2024-08-11,False,True,Wants-based,No Preference,7,8
+30-520-8656,19,Female,Middle,Married,Bachelor's,Middle,san patricio,health care,194.93,9,Online,4,4,1.0,High,Somewhat Sensitive,0,4,High,Tablet,Other,2024-03-28,True,True,Impulsive,No Preference,5,3
+36-323-3504,29,Male,Middle,Widowed,Master's,High,fengtai,food & beverages,377.67,8,Online,5,3,0.0,High,Very Sensitive,2,1,High,Desktop,PayPal,2024-05-13,True,False,Need-based,No Preference,14,5
+93-810-4051,26,Agender,High,Single,Master's,High,ḑawrān ad daydah,beauty & personal care,108.61,10,In-Store,3,2,0.0,High,Very Sensitive,0,3,Low,Smartphone,Cash,2024-11-23,True,True,Need-based,No Preference,14,11
+66-515-3648,20,Female,Middle,Married,Bachelor's,Middle,magdalena,health care,366.77,7,Mixed,4,3,2.0,Low,Not Sensitive,0,9,High,Smartphone,Debit Card,2024-09-18,False,False,Impulsive,Standard,1,9
+09-216-1957,31,Female,High,Divorced,Master's,Middle,leśnica,jewelry & accessories,178.04,5,In-Store,5,1,2.0,Medium,Somewhat Sensitive,0,5,High,Tablet,Credit Card,2024-07-16,False,False,Need-based,No Preference,12,7
+23-253-2565,23,Female,High,Divorced,High School,High,hinlayagan ilaud,toys & games,461.09,8,Online,4,1,0.0,Medium,Somewhat Sensitive,0,4,Medium,Smartphone,Debit Card,2024-08-03,True,False,Need-based,No Preference,8,8
+74-509-4985,19,Female,High,Single,High School,Middle,forshaga,hotels,211.16,5,In-Store,2,3,1.0,High,Very Sensitive,0,3,High,Smartphone,PayPal,2024-06-28,False,False,Planned,Standard,2,6
+05-857-1572,23,Female,Middle,Widowed,Bachelor's,High,rakszawa,animal feed,421.95,8,Mixed,3,5,0.0,Medium,Not Sensitive,1,1,High,Smartphone,Other,2024-03-18,False,True,Need-based,No Preference,7,3
+26-521-8328,49,Female,Middle,Divorced,Bachelor's,High,fengjiang,furniture,378.59,5,Online,2,1,0.0,High,Somewhat Sensitive,0,4,High,Desktop,Other,2024-10-15,False,False,Wants-based,No Preference,14,10
+31-147-6197,23,Non-binary,High,Divorced,High School,High,jiangcun,office supplies,268.93,2,Mixed,5,5,1.0,Medium,Very Sensitive,1,3,High,Tablet,Debit Card,2024-11-23,False,False,Impulsive,Express,8,11
+90-093-0469,42,Male,Middle,Divorced,Bachelor's,High,ōkuchi,health care,444.87,11,Online,5,4,0.0,Medium,Not Sensitive,1,8,Low,Desktop,Other,2024-11-29,False,False,Wants-based,No Preference,7,11
+38-935-1865,18,Female,High,Widowed,Bachelor's,High,novoukrainskiy,beauty & personal care,160.82,7,In-Store,3,1,1.0,High,Somewhat Sensitive,0,1,High,Smartphone,Cash,2024-07-09,True,True,Wants-based,No Preference,3,7
+75-953-8663,35,Male,High,Single,Master's,Middle,acobambilla,hotels,494.18,6,Mixed,4,5,1.0,Medium,Not Sensitive,1,2,High,Desktop,Cash,2024-08-03,False,False,Need-based,Standard,14,8
+38-478-2681,22,Male,Middle,Single,Bachelor's,Middle,kyonju,home appliances,177.05,5,Online,3,1,1.0,High,Somewhat Sensitive,2,1,Low,Tablet,Cash,2024-12-04,True,True,Impulsive,Standard,1,12
+70-895-5298,28,Female,Middle,Married,Master's,High,pomar,food & beverages,450.66,7,In-Store,2,5,0.0,High,Somewhat Sensitive,2,4,Medium,Tablet,Credit Card,2024-06-13,False,True,Need-based,No Preference,9,6
+02-653-5884,42,Female,High,Married,Bachelor's,Middle,zalţan,arts & crafts,164.27,6,Online,5,3,2.0,High,Not Sensitive,2,7,Low,Desktop,PayPal,2024-07-13,True,False,Wants-based,No Preference,14,7
+11-719-8800,37,Female,Middle,Widowed,Master's,High,trélazé,food & beverages,346.36,12,Mixed,4,5,0.0,Medium,Somewhat Sensitive,0,7,Medium,Smartphone,Credit Card,2024-09-04,False,False,Need-based,Standard,14,9
+59-355-5251,33,Female,Middle,Widowed,High School,High,messina,animal feed,377.77,9,Mixed,4,2,1.0,Medium,Not Sensitive,1,5,Medium,Tablet,Credit Card,2024-08-26,True,True,Impulsive,Standard,3,8
+82-572-9091,46,Female,Middle,Widowed,High School,Middle,mrągowo,travel & leisure (flights,163.41,2,In-Store,5,5,2.0,Low,Not Sensitive,1,8,High,Desktop,Other,2024-02-25,True,True,Need-based,Express,4,2
+86-044-1071,30,Female,Middle,Divorced,Master's,Middle,ngawi,hotels,467.58,10,Mixed,1,2,0.0,High,Somewhat Sensitive,1,6,Low,Desktop,PayPal,2024-04-15,True,True,Wants-based,Standard,7,4
+08-733-0300,39,Female,Middle,Widowed,Bachelor's,High,oslo,books,247.51,10,Mixed,2,1,2.0,Low,Somewhat Sensitive,1,8,Low,Tablet,Credit Card,2024-07-01,True,False,Impulsive,Standard,2,7
+70-108-1493,25,Female,Middle,Single,High School,High,dobrica,office supplies,365.1,3,In-Store,2,3,0.0,High,Not Sensitive,1,3,High,Desktop,Debit Card,2024-08-30,False,True,Wants-based,No Preference,1,8
+46-230-8307,38,Female,High,Single,Master's,Middle,la roche-sur-yon,health care,485.42,5,Online,1,2,2.0,High,Somewhat Sensitive,1,6,High,Desktop,Other,2024-11-13,True,False,Wants-based,No Preference,4,11
+74-431-0242,41,Female,Middle,Widowed,Bachelor's,High,point pedro,health care,250.54,4,In-Store,3,3,1.0,High,Not Sensitive,2,10,High,Desktop,Credit Card,2024-12-27,False,False,Wants-based,No Preference,3,12
+78-272-6417,49,Female,Middle,Divorced,High School,High,marseille,jewelry & accessories,163.14,5,Mixed,5,4,0.0,Low,Somewhat Sensitive,1,2,High,Desktop,Debit Card,2024-08-07,True,True,Planned,No Preference,1,8
+13-792-4356,21,Male,High,Divorced,Bachelor's,Middle,tianbao,gardening & outdoors,162.31,8,In-Store,5,1,1.0,High,Very Sensitive,1,2,Medium,Tablet,Credit Card,2024-10-05,False,False,Need-based,No Preference,11,10
+04-563-9091,37,Male,Middle,Widowed,Master's,High,puqian,office supplies,328.21,7,Mixed,5,5,2.0,Low,Not Sensitive,2,2,Low,Smartphone,Credit Card,2024-02-14,False,False,Need-based,No Preference,12,2
+79-592-5396,30,Female,High,Married,Master's,High,binalbagan,sports & outdoors,268.59,4,Online,3,3,1.0,High,Very Sensitive,1,1,Medium,Desktop,Debit Card,2024-04-05,True,True,Need-based,Standard,3,4
+39-952-4459,18,Female,High,Divorced,High School,High,tessalit,electronics,257.37,7,Online,3,3,0.0,Medium,Very Sensitive,2,5,Medium,Smartphone,PayPal,2024-02-01,True,False,Wants-based,Express,13,2
+67-935-7964,41,Female,Middle,Single,High School,High,nikolayevsk,office supplies,205.49,4,In-Store,5,3,2.0,Low,Somewhat Sensitive,2,2,High,Tablet,Cash,2024-11-09,True,False,Need-based,Express,11,11
+26-828-2720,40,Male,High,Divorced,Master's,High,dashuipo,mobile accessories,407.91,7,In-Store,2,5,0.0,Low,Not Sensitive,0,5,Low,Tablet,Other,2024-06-17,True,True,Need-based,Standard,14,6
+57-410-7415,33,Female,High,Divorced,Bachelor's,High,týn nad vltavou,food & beverages,254.73,6,Online,4,3,0.0,Medium,Very Sensitive,0,3,Low,Smartphone,Other,2024-06-01,True,True,Impulsive,Express,3,6
+62-989-8214,30,Female,Middle,Divorced,Bachelor's,High,kaum kaler,clothing,397.78,12,Online,3,3,1.0,Medium,Not Sensitive,2,7,Medium,Smartphone,PayPal,2024-09-24,False,True,Impulsive,No Preference,11,9
+73-827-2774,33,Female,High,Married,Bachelor's,High,gandapura,electronics,305.29,3,Online,2,3,1.0,Medium,Very Sensitive,1,8,Medium,Desktop,Debit Card,2024-09-05,True,True,Impulsive,Standard,10,9
+19-643-1879,45,Male,Middle,Divorced,High School,High,kawangkoan,food & beverages,257.86,6,Online,2,2,0.0,High,Somewhat Sensitive,0,4,High,Tablet,PayPal,2024-06-12,True,True,Need-based,Express,1,6
+57-345-3921,42,Female,High,Single,High School,Middle,mondorf-les-bains,jewelry & accessories,393.45,12,In-Store,3,1,0.0,Low,Somewhat Sensitive,2,10,Medium,Desktop,Credit Card,2024-10-06,False,False,Need-based,Express,12,10
+98-817-6731,30,Male,High,Married,Bachelor's,Middle,manwakh,health supplements,58.49,6,Online,2,2,0.0,Medium,Very Sensitive,0,8,High,Tablet,Other,2024-07-29,True,True,Planned,Express,7,7
+31-788-0864,42,Male,Middle,Single,High School,Middle,karlstad,beauty & personal care,226.48,11,In-Store,5,3,2.0,High,Not Sensitive,2,7,High,Tablet,Debit Card,2024-10-18,True,False,Need-based,Express,11,10
+27-806-4972,26,Female,High,Single,Master's,Middle,obong,health care,469.22,6,In-Store,1,1,1.0,High,Not Sensitive,0,1,Low,Tablet,Credit Card,2024-08-07,False,False,Wants-based,No Preference,7,8
+48-343-1220,42,Female,High,Divorced,High School,High,kolsko,jewelry & accessories,335.32,6,Mixed,3,3,1.0,High,Not Sensitive,0,1,Low,Desktop,Other,2024-08-12,True,False,Planned,No Preference,10,8
+15-640-6493,31,Male,High,Divorced,High School,Middle,dālbandīn,animal feed,184.74,5,In-Store,4,4,0.0,Medium,Very Sensitive,1,5,High,Tablet,Debit Card,2024-11-27,False,True,Impulsive,No Preference,10,11
+64-846-7450,37,Genderqueer,High,Divorced,Bachelor's,Middle,shazi,travel & leisure (flights,442.18,5,In-Store,4,3,1.0,High,Very Sensitive,2,10,High,Smartphone,PayPal,2024-01-25,False,False,Impulsive,Express,12,1
+58-788-8938,49,Male,High,Married,High School,Middle,hachiōji,health supplements,427.1,8,Mixed,1,2,1.0,High,Somewhat Sensitive,0,2,Medium,Desktop,PayPal,2024-05-10,False,True,Planned,No Preference,5,5
+52-240-3825,34,Male,High,Widowed,High School,High,jolo,home appliances,326.82,4,Mixed,3,2,1.0,High,Somewhat Sensitive,2,5,Medium,Tablet,Credit Card,2024-04-22,True,False,Planned,Standard,4,4
+60-618-2561,41,Male,High,Widowed,High School,Middle,pedra azul,hotels,98.97,12,In-Store,2,5,2.0,High,Very Sensitive,1,7,High,Tablet,Other,2024-03-19,True,True,Impulsive,No Preference,11,3
+94-969-6819,33,Male,High,Single,High School,High,gustavsberg,health care,77.65,6,Online,1,4,1.0,Medium,Somewhat Sensitive,2,3,High,Tablet,Cash,2024-01-24,True,True,Planned,No Preference,1,1
+76-982-8107,47,Female,Middle,Widowed,Master's,High,la mohammedia,electronics,85.61,2,Online,4,2,1.0,High,Not Sensitive,1,3,Low,Desktop,Other,2024-10-04,True,True,Need-based,Standard,5,10
+52-779-8972,47,Male,High,Widowed,High School,High,florida,food & beverages,164.79,4,In-Store,3,2,0.0,High,Somewhat Sensitive,2,5,High,Tablet,Credit Card,2024-05-23,True,True,Impulsive,No Preference,1,5
+40-520-3271,29,Female,High,Widowed,High School,High,zhongcheng,health supplements,235.46,10,In-Store,3,4,2.0,High,Not Sensitive,0,7,High,Desktop,Credit Card,2024-11-13,False,True,Impulsive,No Preference,2,11
+79-884-5600,36,Female,High,Widowed,Master's,Middle,goiatuba,books,245.14,4,Online,4,5,1.0,High,Very Sensitive,1,4,Medium,Smartphone,PayPal,2024-03-03,True,False,Impulsive,Standard,3,3
+80-607-9947,43,Male,High,Divorced,Bachelor's,Middle,krajan kidul rojopolo,toys & games,439.91,5,Online,1,4,2.0,Low,Somewhat Sensitive,0,9,Medium,Smartphone,Other,2024-03-03,False,False,Need-based,Express,10,3
+87-290-8263,31,Male,High,Widowed,High School,High,metchosin,home appliances,309.22,5,Mixed,3,5,2.0,Low,Not Sensitive,2,4,High,Tablet,Cash,2024-03-24,False,False,Planned,Standard,10,3
+99-316-9993,27,Male,Middle,Widowed,Master's,Middle,staritsa,groceries,146.59,10,Mixed,5,1,2.0,Low,Very Sensitive,0,2,High,Smartphone,Cash,2024-01-22,False,True,Impulsive,No Preference,3,1
+54-164-2243,48,Male,Middle,Single,High School,Middle,benito juarez,hotels,298.73,4,Online,1,5,1.0,High,Not Sensitive,0,2,Low,Tablet,Debit Card,2024-11-02,False,True,Need-based,No Preference,4,11
+14-784-5606,19,Genderqueer,High,Single,Bachelor's,High,maní,food & beverages,395.01,2,Mixed,1,2,2.0,Medium,Very Sensitive,0,6,Medium,Desktop,Credit Card,2024-04-18,True,False,Wants-based,Standard,3,4
+47-992-7446,41,Male,Middle,Married,Bachelor's,High,vitali,electronics,371.19,10,Mixed,1,2,2.0,High,Somewhat Sensitive,1,8,Medium,Desktop,Credit Card,2024-08-27,False,False,Planned,Express,1,8
+37-513-5073,33,Female,Middle,Married,Master's,High,mizque,electronics,193.76,10,Mixed,4,3,1.0,Medium,Not Sensitive,0,2,Low,Desktop,Debit Card,2024-02-03,False,False,Wants-based,No Preference,12,2
+93-473-7248,43,Male,Middle,Divorced,Master's,High,zgornje pirniče,baby products,424.27,6,Online,1,4,2.0,High,Not Sensitive,2,8,Low,Tablet,Cash,2024-09-15,True,True,Planned,Standard,12,9
+72-830-1211,38,Male,High,Single,Bachelor's,High,cipolletti,jewelry & accessories,496.11,2,Mixed,2,3,1.0,High,Somewhat Sensitive,2,8,High,Smartphone,PayPal,2024-06-08,True,False,Impulsive,Standard,12,6
+87-934-6762,41,Male,High,Widowed,Bachelor's,Middle,sollefteå,baby products,341.91,3,Online,4,4,0.0,Low,Not Sensitive,1,9,High,Tablet,Cash,2024-05-31,False,False,Impulsive,Express,7,5
+71-975-9564,40,Male,High,Married,Master's,High,klonowa,gardening & outdoors,127.66,11,Online,1,2,2.0,Low,Not Sensitive,2,7,High,Smartphone,Credit Card,2024-02-23,False,True,Planned,Standard,7,2
+40-232-5631,47,Genderfluid,Middle,Single,Bachelor's,Middle,suvorov,software & apps,227.47,2,Online,2,2,2.0,Low,Very Sensitive,1,4,High,Tablet,Other,2024-10-30,True,False,Need-based,Express,9,10
+22-414-4955,35,Male,High,Widowed,Bachelor's,High,dragash,health supplements,342.99,3,In-Store,4,2,2.0,Low,Very Sensitive,0,6,Medium,Smartphone,Other,2024-11-22,False,True,Impulsive,Express,6,11
+99-089-1930,49,Non-binary,High,Married,Master's,Middle,freiburg im breisgau,packages),306.48,5,Mixed,1,3,0.0,Medium,Very Sensitive,0,9,Low,Tablet,Credit Card,2024-09-15,False,True,Need-based,Standard,14,9
+62-198-2511,22,Male,Middle,Divorced,Master's,High,macau,home appliances,308.54,3,Mixed,1,3,0.0,High,Not Sensitive,1,5,High,Desktop,Credit Card,2024-09-29,False,True,Wants-based,Standard,7,9
+21-297-1223,49,Male,High,Single,Master's,Middle,pancas,travel & leisure (flights,124.17,12,Mixed,5,2,2.0,High,Very Sensitive,2,4,High,Smartphone,Debit Card,2024-11-16,True,True,Planned,Standard,6,11
+10-961-9336,27,Female,Middle,Married,Master's,Middle,dayapan,travel & leisure (flights,78.0,5,Online,1,5,0.0,High,Not Sensitive,1,1,Low,Desktop,Debit Card,2024-11-09,True,False,Wants-based,No Preference,11,11
+71-473-2656,27,Female,High,Married,Bachelor's,Middle,gordon town,health care,393.03,4,Mixed,4,4,0.0,High,Somewhat Sensitive,1,3,Medium,Smartphone,Cash,2024-09-03,True,True,Planned,Standard,7,9
+84-954-2973,37,Female,High,Single,Master's,Middle,proptisht,hotels,102.09,3,Mixed,1,4,0.0,High,Very Sensitive,1,9,Medium,Tablet,PayPal,2024-03-13,False,True,Need-based,Express,1,3
+22-382-9636,32,Male,Middle,Married,Bachelor's,High,kamal,health care,426.21,3,Mixed,1,4,2.0,High,Somewhat Sensitive,2,5,High,Smartphone,Other,2024-04-18,False,True,Wants-based,Standard,2,4
+89-724-2536,42,Male,Middle,Widowed,Master's,High,kouvola,arts & crafts,140.31,2,Online,2,4,1.0,Low,Very Sensitive,2,5,High,Desktop,Cash,2024-05-21,True,True,Impulsive,Express,8,5
+85-391-1888,18,Female,High,Widowed,Master's,Middle,zhongdong,software & apps,413.7,8,Mixed,3,3,0.3,Low,Very Sensitive,0,9,High,Desktop,Other,2024-06-17,False,True,Need-based,No Preference,6,6
+84-934-2483,49,Male,High,Widowed,Master's,Middle,betong,arts & crafts,348.63,4,Online,5,2,0.0,High,Somewhat Sensitive,0,7,High,Smartphone,Debit Card,2024-04-01,False,False,Planned,No Preference,6,4
+96-229-1698,23,Female,Middle,Widowed,High School,Middle,jinping,animal feed,91.27,7,In-Store,5,1,0.0,High,Not Sensitive,2,6,High,Tablet,Cash,2024-06-21,True,True,Planned,Express,13,6
+36-948-6994,29,Female,High,Divorced,Bachelor's,High,mgachi,luxury goods,359.94,11,Mixed,2,5,2.0,High,Very Sensitive,1,8,Low,Smartphone,Cash,2024-12-19,False,True,Wants-based,Express,9,12
+43-172-9431,25,Male,Middle,Divorced,High School,Middle,lameira,gardening & outdoors,138.2,8,In-Store,1,2,2.0,High,Not Sensitive,0,6,Low,Desktop,Debit Card,2024-03-02,False,True,Need-based,No Preference,12,3
+53-690-5759,38,Agender,High,Divorced,High School,High,medicine hat,home appliances,196.33,11,Online,4,3,1.0,Medium,Not Sensitive,0,5,High,Desktop,Debit Card,2024-06-29,True,True,Planned,Standard,11,6
+00-496-3067,32,Female,Middle,Widowed,Bachelor's,Middle,oslo,packages),249.24,8,In-Store,4,3,1.0,Medium,Somewhat Sensitive,2,3,High,Smartphone,Cash,2024-08-29,False,True,Need-based,Standard,7,8
+10-330-6387,45,Male,High,Divorced,High School,High,yeniköy,furniture,129.1,12,Mixed,5,3,2.0,Low,Not Sensitive,0,8,High,Desktop,Credit Card,2024-04-15,True,False,Planned,No Preference,7,4
+87-590-8963,45,Female,High,Married,Master's,High,peer,baby products,112.69,10,In-Store,1,4,0.0,High,Not Sensitive,0,7,Medium,Smartphone,Debit Card,2024-08-27,False,True,Need-based,Standard,1,8
+47-931-2642,46,Male,Middle,Widowed,Bachelor's,High,belūsovka,beauty & personal care,267.85,5,Online,5,2,2.0,Medium,Somewhat Sensitive,1,5,High,Smartphone,Credit Card,2024-03-20,False,True,Need-based,Standard,7,3
+76-501-6422,24,Male,Middle,Divorced,High School,Middle,houston,home appliances,205.36,12,Online,1,5,2.0,High,Very Sensitive,0,1,Low,Tablet,Credit Card,2024-04-27,False,False,Impulsive,Express,5,4
+39-274-2175,48,Polygender,High,Divorced,Master's,High,hengdian,health supplements,79.1,10,In-Store,5,3,1.0,High,Not Sensitive,0,9,Medium,Tablet,Debit Card,2024-05-05,True,False,Need-based,Express,4,5
+62-493-5282,35,Male,High,Widowed,High School,Middle,shuigou,health care,256.63,12,In-Store,1,4,0.0,High,Somewhat Sensitive,2,2,High,Smartphone,Debit Card,2024-06-16,True,True,Impulsive,Standard,10,6
+18-841-7253,50,Female,High,Divorced,High School,Middle,xingxi,books,409.98,12,Mixed,5,4,0.0,High,Not Sensitive,2,1,Medium,Desktop,PayPal,2024-10-15,True,False,Wants-based,Express,8,10
+18-097-5707,34,Male,Middle,Widowed,High School,High,dhībīn,sports & outdoors,291.6,2,In-Store,3,3,2.0,High,Somewhat Sensitive,0,7,High,Desktop,Cash,2024-08-01,False,True,Need-based,Standard,3,8
+83-792-5141,50,Female,Middle,Single,Bachelor's,Middle,chengguan,home appliances,101.7,7,Online,3,4,2.0,Medium,Not Sensitive,2,2,High,Tablet,Debit Card,2024-06-25,False,True,Wants-based,Standard,4,6
+65-036-2410,50,Female,Middle,Single,High School,Middle,paris 09,health care,369.73,2,Online,1,2,2.0,High,Not Sensitive,0,3,High,Tablet,Debit Card,2024-02-04,True,True,Wants-based,No Preference,12,2
+67-593-9579,46,Male,Middle,Single,Bachelor's,High,rozhdestveno,baby products,71.0,12,Online,1,5,2.0,High,Not Sensitive,2,9,Low,Smartphone,Cash,2024-06-26,False,False,Wants-based,No Preference,13,6
+33-484-6674,47,Male,Middle,Single,Master's,Middle,porangatu,packages),280.05,10,In-Store,4,1,2.0,Medium,Very Sensitive,1,2,High,Smartphone,Credit Card,2024-07-06,True,False,Wants-based,No Preference,11,7
+65-249-5416,35,Male,High,Widowed,Master's,Middle,shalkar,jewelry & accessories,54.71,4,Mixed,5,2,1.0,Low,Very Sensitive,1,3,High,Desktop,PayPal,2024-10-26,True,True,Need-based,Express,3,10
+17-328-4678,27,Male,High,Widowed,Bachelor's,Middle,quimbaya,packages),119.51,11,Mixed,5,5,2.0,Low,Very Sensitive,2,8,Low,Desktop,PayPal,2024-05-07,False,False,Planned,No Preference,1,5
+00-733-8770,37,Female,High,Single,Master's,High,narok,arts & crafts,57.5,12,Online,5,1,1.0,High,Not Sensitive,0,3,High,Desktop,Cash,2024-12-08,True,True,Impulsive,No Preference,13,12
+47-501-3435,38,Female,High,Married,Bachelor's,High,gimcheon,books,225.05,5,Mixed,2,1,1.0,High,Somewhat Sensitive,1,1,Low,Desktop,Credit Card,2024-06-27,False,False,Need-based,No Preference,10,6
+46-779-7065,41,Female,High,Divorced,High School,High,visaginas,food & beverages,441.15,7,Online,3,1,1.0,Low,Somewhat Sensitive,1,1,High,Smartphone,Debit Card,2024-08-31,False,False,Need-based,No Preference,8,8
+91-603-1565,48,Male,Middle,Divorced,High School,Middle,shostka,animal feed,481.21,3,Mixed,1,2,1.0,High,Not Sensitive,0,1,High,Desktop,Credit Card,2024-11-13,False,False,Wants-based,No Preference,11,11
+35-122-5020,48,Female,High,Married,Bachelor's,Middle,pukekohe east,arts & crafts,102.96,3,Mixed,1,1,1.0,Low,Very Sensitive,0,7,Low,Desktop,PayPal,2024-12-19,False,True,Wants-based,Standard,4,12
+63-684-4073,45,Female,High,Divorced,Bachelor's,High,blokdesa situgede,electronics,331.57,11,Mixed,3,1,0.0,Low,Somewhat Sensitive,1,6,Medium,Desktop,Debit Card,2024-05-06,False,False,Impulsive,Express,14,5
+74-483-2893,26,Non-binary,Middle,Widowed,High School,Middle,yueyang,electronics,101.29,11,In-Store,1,1,2.0,Medium,Not Sensitive,2,7,Medium,Smartphone,Cash,2024-10-30,False,True,Need-based,No Preference,4,10
+72-728-4406,50,Female,Middle,Single,Master's,High,liutan,packages),143.52,9,In-Store,2,5,1.0,Medium,Somewhat Sensitive,2,3,High,Tablet,Credit Card,2024-04-11,True,False,Impulsive,Express,12,4
+13-588-2488,39,Male,Middle,Widowed,Bachelor's,Middle,huanggang,sports & outdoors,276.48,3,Mixed,1,2,1.0,High,Somewhat Sensitive,0,4,Low,Desktop,Cash,2024-05-05,False,False,Need-based,Express,7,5
+79-861-6506,20,Male,High,Widowed,High School,High,baturité,toys & games,352.87,11,In-Store,5,3,0.0,High,Not Sensitive,0,6,High,Tablet,PayPal,2024-02-19,False,False,Wants-based,Standard,12,2
+66-974-6707,48,Male,Middle,Married,Master's,Middle,mi’ersi,mobile accessories,228.68,3,Mixed,2,1,2.0,Low,Very Sensitive,1,4,High,Tablet,Debit Card,2024-10-09,True,False,Planned,Standard,4,10
+95-112-6724,31,Female,Middle,Divorced,Master's,High,xuedian,food & beverages,301.39,6,Online,2,1,0.0,High,Very Sensitive,1,4,Low,Desktop,Debit Card,2024-04-21,False,False,Need-based,No Preference,11,4
+27-262-6874,25,Female,Middle,Married,Bachelor's,High,yuyapichis,books,473.5,11,Mixed,2,4,1.0,Low,Somewhat Sensitive,2,3,High,Tablet,Other,2024-07-24,False,True,Impulsive,Express,10,7
+92-908-5062,18,Agender,Middle,Single,Bachelor's,High,shiroishi,home appliances,72.8,11,In-Store,2,4,1.0,High,Somewhat Sensitive,2,10,High,Desktop,PayPal,2024-08-20,True,False,Need-based,Express,3,8
+70-014-6406,18,Male,Middle,Divorced,Bachelor's,High,kobe,packages),171.72,3,Online,5,3,1.0,Low,Very Sensitive,1,2,High,Desktop,PayPal,2024-03-24,False,True,Impulsive,Standard,12,3
+52-908-9971,31,Male,Middle,Widowed,High School,Middle,gulou,software & apps,467.5,6,In-Store,2,1,0.0,High,Somewhat Sensitive,1,1,High,Desktop,PayPal,2024-04-04,False,False,Planned,No Preference,6,4
+57-623-5362,43,Genderqueer,High,Married,Bachelor's,High,jilin,furniture,209.79,6,Mixed,5,1,2.0,High,Not Sensitive,1,9,Low,Tablet,Other,2024-09-13,True,True,Need-based,Standard,10,9
+48-315-0196,23,Male,Middle,Single,High School,Middle,balboa,office supplies,150.33,9,In-Store,4,4,2.0,High,Somewhat Sensitive,2,9,Medium,Desktop,Debit Card,2024-04-24,True,False,Wants-based,Express,6,4
+71-959-3896,29,Male,High,Married,Bachelor's,High,cipari,luxury goods,98.63,7,Online,4,5,2.0,High,Somewhat Sensitive,1,3,Low,Tablet,Other,2024-01-09,False,True,Planned,Standard,6,1
+29-987-3969,21,Female,Middle,Divorced,Master's,Middle,orlando,beauty & personal care,193.3,11,Mixed,4,2,2.0,High,Very Sensitive,2,1,Medium,Tablet,Other,2024-06-03,True,True,Planned,No Preference,12,6
+78-613-1546,49,Female,Middle,Single,High School,Middle,torsby,luxury goods,145.02,7,In-Store,3,2,0.0,High,Very Sensitive,1,1,Medium,Desktop,Credit Card,2024-06-23,True,True,Wants-based,Express,9,6
+43-664-4451,30,Female,Middle,Divorced,Master's,Middle,san pablo,health supplements,294.99,4,Online,3,5,2.0,Low,Somewhat Sensitive,1,4,High,Desktop,PayPal,2024-11-30,False,False,Need-based,Standard,5,11
+34-095-3364,31,Polygender,Middle,Divorced,High School,Middle,daszewice,office supplies,305.45,2,Mixed,5,5,1.0,High,Very Sensitive,1,1,High,Smartphone,PayPal,2024-10-24,False,True,Impulsive,Express,9,10
+72-393-6893,50,Female,Middle,Widowed,High School,Middle,villa concepción del tío,toys & games,432.42,2,In-Store,4,4,0.0,Medium,Not Sensitive,0,8,High,Tablet,PayPal,2024-04-21,False,True,Need-based,Express,13,4
+73-707-2809,35,Female,Middle,Single,Bachelor's,High,hacienda la calera,gardening & outdoors,227.58,11,Mixed,3,1,1.0,High,Not Sensitive,1,8,High,Smartphone,Credit Card,2024-01-23,False,True,Need-based,Express,6,1
+04-609-7885,36,Male,Middle,Single,High School,High,oslo,toys & games,160.89,10,Online,5,5,2.0,High,Somewhat Sensitive,2,6,Medium,Desktop,PayPal,2024-06-23,True,True,Planned,No Preference,13,6
+73-139-4306,24,Female,Middle,Married,Master's,High,puerto lópez,luxury goods,139.1,7,Online,2,5,0.0,Low,Somewhat Sensitive,2,3,Medium,Desktop,PayPal,2024-03-20,False,False,Impulsive,No Preference,8,3
+23-794-8196,36,Genderfluid,High,Married,Master's,Middle,xinchengzi,furniture,268.28,9,Mixed,5,2,2.0,High,Very Sensitive,2,2,High,Smartphone,Credit Card,2024-04-09,False,True,Need-based,Standard,8,4
+66-050-6391,45,Female,Middle,Single,Master's,High,tecpán guatemala,sports & outdoors,64.49,6,Online,2,1,0.0,High,Very Sensitive,1,10,High,Tablet,Other,2024-10-19,False,False,Planned,Express,7,10
+22-311-5460,44,Male,Middle,Widowed,High School,Middle,bronnitsy,arts & crafts,80.17,10,Online,1,1,1.0,High,Not Sensitive,1,8,High,Tablet,Credit Card,2024-05-10,True,True,Planned,No Preference,6,5
+51-917-0766,28,Male,High,Married,Master's,High,araci,groceries,277.52,11,In-Store,4,1,0.0,High,Not Sensitive,1,7,Medium,Smartphone,PayPal,2024-05-14,True,False,Need-based,Standard,11,5
+53-013-1026,40,Male,High,Widowed,Master's,Middle,duyure,health supplements,53.67,7,Online,3,5,1.0,High,Not Sensitive,0,2,High,Desktop,PayPal,2024-04-13,False,False,Planned,Express,11,4
+29-779-3457,49,Female,Middle,Widowed,Bachelor's,High,huangni,office supplies,323.39,10,In-Store,2,3,2.0,High,Very Sensitive,0,7,High,Tablet,Cash,2024-01-04,True,True,Need-based,No Preference,11,1
+18-047-5540,50,Female,High,Single,Bachelor's,High,kuala lumpur,sports & outdoors,98.02,5,In-Store,3,3,1.0,Low,Not Sensitive,0,3,High,Desktop,Debit Card,2024-06-30,True,False,Planned,No Preference,10,6
+89-438-5310,24,Male,High,Divorced,Bachelor's,High,seleuš,travel & leisure (flights,231.26,10,In-Store,5,1,2.0,Low,Very Sensitive,2,5,Low,Desktop,Cash,2024-04-30,False,True,Impulsive,No Preference,10,4
+23-985-3535,26,Male,High,Single,Master's,Middle,monrovia,food & beverages,382.49,6,In-Store,4,2,2.0,High,Very Sensitive,2,3,Medium,Tablet,Debit Card,2024-02-01,True,False,Impulsive,No Preference,1,2
+67-939-2463,28,Male,Middle,Divorced,Master's,High,kristinehamn,travel & leisure (flights,255.42,9,Mixed,5,5,2.0,High,Somewhat Sensitive,1,9,High,Tablet,PayPal,2024-07-01,True,True,Impulsive,Standard,11,7
+03-623-6767,48,Female,Middle,Single,High School,High,huancabamba,toys & games,423.23,12,In-Store,3,3,2.0,High,Somewhat Sensitive,0,7,Low,Tablet,Debit Card,2024-11-05,False,False,Planned,Standard,6,11
+86-749-6914,47,Male,Middle,Single,High School,High,san josé acatempa,beauty & personal care,276.08,4,Mixed,4,5,0.3,High,Somewhat Sensitive,2,10,Low,Smartphone,Credit Card,2024-01-29,False,True,Need-based,No Preference,10,1
+03-977-8103,25,Male,Middle,Widowed,Bachelor's,Middle,quebrada canoa,books,333.56,3,Mixed,4,5,1.0,Low,Not Sensitive,2,2,High,Smartphone,Other,2024-10-25,True,True,Impulsive,No Preference,14,10
+03-827-4021,39,Male,High,Divorced,Bachelor's,Middle,moate,groceries,129.82,12,Mixed,1,2,0.0,High,Not Sensitive,2,1,High,Tablet,Cash,2024-06-03,False,False,Impulsive,Standard,8,6
+68-507-4747,41,Female,High,Widowed,High School,High,kubangwaru,clothing,278.78,3,Mixed,5,2,0.0,Medium,Not Sensitive,0,1,Low,Desktop,Credit Card,2024-06-14,True,False,Wants-based,Standard,2,6
+73-942-8440,37,Male,Middle,Married,Bachelor's,High,марино,gardening & outdoors,112.55,5,In-Store,1,4,2.0,High,Very Sensitive,2,1,Low,Desktop,Credit Card,2024-10-22,True,False,Planned,Standard,2,10
+21-821-6398,50,Female,Middle,Divorced,Bachelor's,High,xinquan,toys & games,142.02,7,In-Store,1,5,0.0,Low,Very Sensitive,1,9,Medium,Desktop,Cash,2024-07-09,True,False,Impulsive,Standard,3,7
+64-641-7874,33,Female,High,Widowed,High School,High,providence,packages),481.84,10,In-Store,1,4,2.0,High,Somewhat Sensitive,1,1,Medium,Tablet,Cash,2024-08-14,False,False,Wants-based,Express,9,8
+53-459-7870,50,Agender,High,Divorced,Master's,Middle,autun,packages),165.01,10,Mixed,1,2,1.0,Medium,Somewhat Sensitive,1,5,Medium,Desktop,PayPal,2024-04-17,True,False,Impulsive,No Preference,10,4
+36-240-3240,25,Male,Middle,Divorced,High School,Middle,shilin,baby products,56.85,5,Online,2,1,2.0,High,Very Sensitive,0,1,High,Smartphone,Cash,2024-11-16,True,False,Wants-based,Standard,14,11
+54-936-4361,34,Agender,High,Single,Bachelor's,High,paris 17,hotels,182.89,2,Mixed,5,3,1.0,Low,Not Sensitive,1,9,Low,Smartphone,PayPal,2024-08-12,False,False,Wants-based,Express,5,8
+67-209-0990,39,Male,High,Widowed,High School,High,stoczek łukowski,books,373.01,5,In-Store,5,5,1.0,Low,Somewhat Sensitive,1,4,Medium,Smartphone,PayPal,2024-07-27,False,True,Impulsive,Express,8,7
+19-667-0201,41,Male,Middle,Single,Master's,Middle,ormstown,home appliances,220.77,7,Online,4,2,2.0,Low,Not Sensitive,2,1,High,Smartphone,Debit Card,2024-04-15,True,True,Need-based,Standard,11,4
+36-274-5269,27,Male,Middle,Married,Master's,High,ponte,hotels,291.09,11,Online,2,2,2.0,High,Somewhat Sensitive,0,9,High,Smartphone,PayPal,2024-10-06,True,False,Need-based,No Preference,1,10
+09-948-3150,23,Agender,High,Married,Bachelor's,Middle,boshkengash,software & apps,414.06,9,Mixed,1,4,2.0,Medium,Somewhat Sensitive,2,4,High,Desktop,PayPal,2024-11-26,True,False,Planned,Express,2,11
+19-873-9468,37,Male,Middle,Widowed,Bachelor's,Middle,đạ tẻh,animal feed,408.51,9,Online,2,1,2.0,High,Very Sensitive,0,7,Medium,Smartphone,Credit Card,2024-05-26,True,False,Wants-based,Express,1,5
+37-748-4988,21,Male,Middle,Married,High School,High,radā‘,furniture,103.4,9,In-Store,4,1,2.0,High,Not Sensitive,1,9,Medium,Smartphone,Debit Card,2024-11-04,True,False,Planned,Standard,9,11
+08-755-1170,47,Male,Middle,Single,High School,High,sinarwangi,furniture,67.92,3,In-Store,1,3,0.0,Low,Not Sensitive,1,8,Low,Tablet,Cash,2024-10-18,False,True,Impulsive,Express,10,10
+07-402-7433,42,Agender,Middle,Single,High School,Middle,dagup,health supplements,354.16,8,In-Store,1,1,1.0,Low,Not Sensitive,2,3,Low,Desktop,Credit Card,2024-06-13,True,False,Planned,Express,5,6
+60-073-3575,30,Male,Middle,Widowed,Bachelor's,Middle,ełk,books,276.77,2,Mixed,1,1,2.0,Low,Very Sensitive,1,2,High,Smartphone,Cash,2024-03-03,True,True,Wants-based,No Preference,4,3
+97-237-3483,49,Male,Middle,Single,High School,Middle,moju,health care,190.25,6,Mixed,4,2,2.0,High,Very Sensitive,2,9,High,Tablet,PayPal,2024-06-03,False,False,Planned,Express,13,6
+93-675-1619,28,Female,Middle,Married,Master's,Middle,vília,animal feed,203.49,7,In-Store,4,1,2.0,Medium,Not Sensitive,1,8,High,Tablet,Cash,2024-08-10,False,True,Need-based,Express,11,8
+43-884-2577,24,Male,Middle,Single,High School,High,prince rupert,health supplements,263.5,6,Mixed,3,2,2.0,High,Not Sensitive,0,8,Low,Tablet,Debit Card,2024-11-18,False,False,Planned,Standard,1,11
+33-200-7615,40,Female,High,Divorced,Bachelor's,Middle,jiangmen,arts & crafts,247.3,2,In-Store,4,4,2.0,Low,Very Sensitive,0,1,Medium,Desktop,Credit Card,2024-02-08,True,True,Wants-based,No Preference,11,2
+63-631-8261,18,Male,High,Married,Bachelor's,Middle,alung,toys & games,50.71,12,Online,4,3,0.3,High,Not Sensitive,0,9,Medium,Smartphone,Debit Card,2024-03-17,True,True,Wants-based,No Preference,8,3
+34-016-7909,42,Male,High,Married,High School,Middle,osorno,office supplies,131.85,4,Mixed,5,4,2.0,Low,Somewhat Sensitive,1,5,Medium,Smartphone,Debit Card,2024-01-04,True,False,Need-based,No Preference,6,1
+82-304-6495,19,Male,High,Married,Master's,High,labo,beauty & personal care,459.39,6,Mixed,2,2,0.3,Low,Very Sensitive,2,4,High,Tablet,Credit Card,2024-09-29,False,False,Planned,No Preference,14,9
+70-207-6999,36,Female,High,Divorced,High School,Middle,dakingari,office supplies,383.33,6,Online,3,4,2.0,Medium,Very Sensitive,1,3,High,Smartphone,Credit Card,2024-08-05,False,False,Planned,Standard,12,8
+71-780-8195,26,Female,High,Widowed,Bachelor's,High,selasari,toys & games,212.08,8,In-Store,5,5,2.0,Low,Very Sensitive,1,9,High,Tablet,Credit Card,2024-05-07,False,False,Need-based,Standard,13,5
+93-356-8589,35,Female,High,Married,Master's,High,besko,arts & crafts,370.73,7,Online,3,2,1.0,High,Not Sensitive,0,9,High,Smartphone,Debit Card,2024-08-18,False,True,Need-based,No Preference,7,8
+92-142-9480,39,Male,High,Divorced,Master's,Middle,aubergenville,clothing,319.66,7,Mixed,4,2,1.0,High,Not Sensitive,1,10,High,Desktop,Debit Card,2024-02-18,False,False,Wants-based,Express,3,2
+53-042-5685,44,Female,Middle,Widowed,Bachelor's,High,sula,jewelry & accessories,373.05,3,In-Store,3,4,0.3,Low,Not Sensitive,1,10,Medium,Tablet,Cash,2024-03-14,False,True,Planned,Standard,7,3
+35-853-2222,19,Female,High,Married,Bachelor's,High,valongo,sports & outdoors,393.78,6,Online,3,4,1.0,Medium,Very Sensitive,0,5,Low,Tablet,Other,2024-03-25,True,False,Need-based,No Preference,14,3
+83-670-9273,27,Female,High,Widowed,Master's,High,al khānkah,clothing,245.04,4,Online,3,2,0.0,High,Not Sensitive,2,6,High,Tablet,Other,2024-12-03,True,True,Need-based,Standard,10,12
+37-783-6086,26,Female,High,Divorced,Master's,Middle,mértola,beauty & personal care,111.27,3,Online,1,3,1.0,High,Very Sensitive,2,10,High,Smartphone,PayPal,2024-05-13,False,False,Impulsive,No Preference,12,5
+79-902-8144,26,Female,High,Single,Bachelor's,Middle,rates,baby products,93.29,11,Online,2,2,0.0,High,Very Sensitive,0,7,Low,Tablet,Other,2024-07-25,True,False,Impulsive,No Preference,9,7
+41-009-7879,27,Female,High,Married,High School,Middle,anyang,hotels,156.5,5,Mixed,1,1,1.0,High,Very Sensitive,0,3,High,Desktop,Other,2024-01-10,True,False,Wants-based,Standard,14,1
+89-302-8461,37,Male,Middle,Single,Master's,Middle,nymburk,packages),290.11,8,Mixed,4,4,1.0,Medium,Very Sensitive,1,4,Medium,Smartphone,PayPal,2024-10-30,False,False,Impulsive,No Preference,14,10
+23-066-1915,23,Female,Middle,Single,Bachelor's,Middle,jiangcun,software & apps,355.28,3,Mixed,5,5,0.0,Low,Very Sensitive,1,4,Low,Smartphone,Credit Card,2024-09-17,True,True,Planned,No Preference,5,9
+39-090-0124,31,Bigender,Middle,Single,Bachelor's,High,tafo,gardening & outdoors,73.74,7,Online,4,2,0.3,High,Not Sensitive,1,3,Medium,Smartphone,Other,2024-08-17,False,False,Wants-based,Standard,13,8
+41-854-0707,21,Female,Middle,Widowed,Master's,Middle,cibaregbeg,sports & outdoors,170.35,10,In-Store,2,1,1.0,Medium,Very Sensitive,1,10,Low,Desktop,Cash,2024-06-03,True,True,Need-based,Standard,1,6
+04-352-1558,36,Female,High,Single,Master's,Middle,wang yang,home appliances,123.7,6,Online,2,5,0.0,High,Very Sensitive,1,5,High,Smartphone,Other,2024-07-28,False,False,Impulsive,Express,2,7
+93-867-8303,21,Female,Middle,Single,Master's,High,liangnong,gardening & outdoors,201.6,9,In-Store,1,4,2.0,Medium,Very Sensitive,1,4,High,Smartphone,PayPal,2024-10-24,False,False,Impulsive,Express,14,10
+31-088-6950,27,Female,Middle,Single,Master's,High,hengshi,furniture,116.14,11,Mixed,1,4,1.0,High,Somewhat Sensitive,0,8,Medium,Desktop,Credit Card,2024-04-01,False,True,Wants-based,Express,14,4
+43-616-8365,29,Female,Middle,Single,Master's,High,kandangan,jewelry & accessories,483.38,9,Online,2,1,0.0,High,Somewhat Sensitive,2,3,High,Desktop,Other,2024-06-09,False,True,Need-based,Standard,8,6
+71-876-9118,24,Male,Middle,Single,High School,Middle,naranjal,health supplements,418.62,9,In-Store,1,2,0.0,Low,Not Sensitive,0,9,High,Smartphone,Other,2024-11-14,True,False,Need-based,Standard,11,11
+18-263-0366,33,Female,Middle,Divorced,Bachelor's,Middle,abiko,books,139.83,12,Online,2,4,2.0,High,Not Sensitive,0,1,High,Tablet,Cash,2024-10-08,False,False,Impulsive,Express,10,10
+25-502-1415,38,Female,High,Married,Master's,Middle,longhuashan,arts & crafts,54.17,4,Mixed,4,5,0.0,Medium,Somewhat Sensitive,2,2,Medium,Desktop,Credit Card,2024-01-11,False,True,Planned,No Preference,7,1
+50-000-9588,47,Male,High,Divorced,Master's,High,zhovkva,jewelry & accessories,437.59,10,In-Store,1,4,0.0,High,Very Sensitive,0,4,High,Tablet,Credit Card,2024-02-26,True,True,Impulsive,Express,9,2
+32-338-5967,32,Male,Middle,Widowed,Bachelor's,High,lebak,hotels,113.57,5,Online,4,4,2.0,Medium,Very Sensitive,1,1,High,Tablet,Cash,2024-11-01,False,True,Wants-based,Standard,8,11
+19-311-9149,21,Bigender,High,Single,High School,High,gereshk,packages),305.54,6,In-Store,3,5,0.0,Medium,Somewhat Sensitive,0,5,Medium,Smartphone,Other,2024-03-28,True,False,Wants-based,No Preference,7,3
+94-212-7169,23,Female,High,Divorced,High School,High,yonghe,food & beverages,339.12,2,In-Store,4,4,0.0,Medium,Not Sensitive,0,5,Low,Smartphone,PayPal,2024-01-08,False,False,Impulsive,No Preference,1,1
+17-246-6194,45,Non-binary,Middle,Divorced,Bachelor's,High,dabai,jewelry & accessories,323.4,11,Mixed,2,3,2.0,Low,Very Sensitive,0,8,High,Smartphone,Credit Card,2024-02-28,True,True,Need-based,Standard,10,2
+26-672-1285,24,Genderfluid,Middle,Married,High School,Middle,moutnice,clothing,472.61,9,In-Store,5,5,2.0,High,Very Sensitive,1,4,High,Smartphone,PayPal,2024-09-15,True,True,Impulsive,Express,5,9
+00-265-0556,20,Female,Middle,Widowed,High School,Middle,qiryat yam,furniture,68.02,10,Online,3,2,1.0,High,Very Sensitive,1,6,High,Tablet,Credit Card,2024-11-01,True,True,Need-based,Express,6,11
+76-397-3294,27,Male,High,Single,Master's,Middle,pirané,toys & games,199.44,7,Online,2,1,2.0,High,Very Sensitive,0,3,High,Tablet,Cash,2024-07-14,False,True,Need-based,Standard,1,7
+43-612-8079,47,Male,High,Divorced,High School,Middle,colima,sports & outdoors,250.73,4,Online,3,2,1.0,Low,Somewhat Sensitive,1,10,High,Desktop,Cash,2024-04-24,False,True,Planned,No Preference,10,4
+17-213-2834,34,Male,Middle,Single,High School,Middle,marshintsy,clothing,372.49,12,Online,4,3,0.0,High,Very Sensitive,0,5,Medium,Desktop,Debit Card,2024-08-22,True,False,Planned,No Preference,7,8
+36-214-1586,41,Male,High,Widowed,High School,High,halinów,books,186.85,2,Online,3,1,2.0,High,Not Sensitive,2,8,Low,Smartphone,Other,2024-02-20,True,False,Impulsive,Express,12,2
+32-414-1466,26,Male,High,Widowed,Master's,Middle,hallsberg,sports & outdoors,73.32,10,In-Store,5,1,1.0,High,Not Sensitive,1,1,Medium,Smartphone,Debit Card,2024-01-27,True,False,Wants-based,Standard,14,1
+12-699-6543,49,Male,Middle,Widowed,Bachelor's,Middle,celso ramos,clothing,214.59,6,Online,1,1,0.0,High,Somewhat Sensitive,1,8,Low,Tablet,Other,2024-02-09,True,False,Wants-based,Standard,9,2
+83-427-3218,47,Female,Middle,Widowed,High School,Middle,white river,furniture,467.32,12,In-Store,4,4,2.0,Medium,Somewhat Sensitive,2,4,Low,Smartphone,PayPal,2024-01-28,False,True,Need-based,No Preference,11,1
+61-663-9008,18,Male,Middle,Married,Master's,Middle,taishihe,travel & leisure (flights,475.65,4,In-Store,4,5,0.0,High,Somewhat Sensitive,2,6,Low,Smartphone,PayPal,2024-06-23,True,True,Wants-based,Express,14,6
+86-917-7481,48,Female,Middle,Widowed,Master's,High,shanghu,animal feed,161.38,11,Mixed,5,3,0.0,High,Very Sensitive,1,10,High,Tablet,Debit Card,2024-08-20,True,True,Impulsive,Standard,10,8
+66-086-2306,19,Male,Middle,Single,Bachelor's,Middle,brandsen,baby products,249.78,4,In-Store,5,4,0.0,Low,Very Sensitive,0,1,High,Desktop,PayPal,2024-11-24,False,False,Wants-based,No Preference,11,11
+43-671-9834,39,Female,Middle,Divorced,High School,High,ranot,clothing,149.88,9,Mixed,3,2,0.0,Low,Somewhat Sensitive,1,10,Low,Smartphone,Debit Card,2024-04-19,False,False,Impulsive,Standard,4,4
+90-888-8726,48,Female,High,Divorced,Master's,Middle,saint-jouan-des-guérets,jewelry & accessories,347.09,5,In-Store,5,2,0.0,Medium,Somewhat Sensitive,2,1,High,Smartphone,Other,2024-01-26,False,False,Planned,No Preference,7,1
+23-085-0811,43,Female,High,Widowed,Master's,High,da’an,health care,345.49,9,Mixed,3,1,2.0,High,Not Sensitive,0,10,Medium,Tablet,PayPal,2024-09-06,True,False,Impulsive,Express,3,9
+85-192-9218,31,Female,High,Divorced,Bachelor's,High,kisovec,health care,297.24,2,Mixed,1,4,0.0,Medium,Not Sensitive,0,9,High,Desktop,PayPal,2024-06-29,True,True,Planned,Express,7,6
+82-671-7236,28,Female,Middle,Divorced,Bachelor's,High,ābdānān,home appliances,494.34,12,Online,5,3,0.25,High,Very Sensitive,1,8,Low,Desktop,Debit Card,2024-03-03,False,False,Wants-based,Express,3,3
+42-674-3987,29,Genderqueer,Middle,Married,Master's,High,dafeng,animal feed,443.52,5,In-Store,5,3,0.0,High,Somewhat Sensitive,0,7,Low,Tablet,Cash,2024-05-10,True,False,Need-based,Standard,9,5
+41-934-7739,45,Genderfluid,Middle,Divorced,High School,High,campo maior,jewelry & accessories,457.18,7,In-Store,4,3,2.0,High,Very Sensitive,2,6,Medium,Smartphone,Other,2024-08-20,True,True,Wants-based,Express,10,8
+48-825-0400,38,Male,Middle,Single,Master's,High,sävedalen,books,407.88,4,In-Store,1,3,1.0,High,Very Sensitive,1,10,Medium,Tablet,Cash,2024-11-11,False,False,Planned,Standard,14,11
+30-133-5120,30,Male,Middle,Widowed,Bachelor's,Middle,brikcha,books,448.68,8,In-Store,4,4,2.0,High,Somewhat Sensitive,1,3,Medium,Tablet,Debit Card,2024-05-25,True,False,Wants-based,Express,8,5
+29-827-8515,40,Female,High,Widowed,Bachelor's,High,xidianzi,electronics,255.96,7,Online,5,1,1.0,High,Very Sensitive,0,10,High,Tablet,Cash,2024-12-23,False,False,Need-based,No Preference,13,12
+91-724-4633,45,Male,Middle,Married,High School,High,la unión,luxury goods,146.07,7,In-Store,4,2,1.0,Low,Very Sensitive,1,6,High,Tablet,Credit Card,2024-07-07,True,True,Need-based,Standard,1,7
+10-328-5732,44,Female,High,Single,High School,Middle,kliteh,health supplements,311.9,4,In-Store,2,4,2.0,Low,Very Sensitive,0,6,High,Smartphone,Credit Card,2024-12-30,False,True,Planned,No Preference,2,12
+38-912-1128,38,Female,Middle,Widowed,High School,Middle,béja,gardening & outdoors,301.6,4,Mixed,4,5,1.0,Low,Not Sensitive,2,10,High,Desktop,Credit Card,2024-03-11,False,False,Impulsive,Standard,13,3
+07-751-9620,23,Polygender,Middle,Widowed,Bachelor's,High,ferreira do alentejo,software & apps,297.45,3,Mixed,1,5,0.0,Medium,Very Sensitive,0,7,Low,Tablet,Debit Card,2024-07-07,False,False,Planned,No Preference,4,7
+81-877-9170,30,Genderqueer,High,Widowed,Bachelor's,High,gegernoong,sports & outdoors,157.26,3,Online,1,3,1.0,Medium,Not Sensitive,1,1,High,Desktop,Cash,2024-07-24,False,False,Need-based,Standard,8,7
+19-885-2597,42,Male,High,Widowed,Master's,Middle,la montañita,health supplements,239.46,3,Mixed,3,1,0.0,Low,Not Sensitive,2,8,High,Desktop,Other,2024-08-04,True,True,Planned,Standard,7,8
+82-389-2029,28,Female,High,Widowed,High School,High,sarishābāri,gardening & outdoors,240.82,10,Mixed,1,3,2.0,High,Somewhat Sensitive,0,3,Medium,Tablet,PayPal,2024-01-02,True,False,Planned,No Preference,8,1
+97-463-0048,44,Female,Middle,Single,Master's,High,mangge,sports & outdoors,302.07,6,Mixed,1,5,1.0,Medium,Not Sensitive,2,5,Medium,Desktop,Other,2024-04-09,True,False,Planned,Express,13,4
+91-572-6135,45,Male,Middle,Widowed,Bachelor's,Middle,chabařovice,software & apps,367.99,2,Online,2,5,1.0,High,Not Sensitive,2,2,High,Smartphone,Debit Card,2024-10-15,False,False,Planned,Express,8,10
+10-232-0685,46,Female,High,Married,Master's,Middle,yangping,groceries,359.75,7,In-Store,5,1,1.0,High,Not Sensitive,1,6,Low,Tablet,Other,2024-01-23,False,False,Wants-based,Standard,3,1
+77-761-7475,28,Female,Middle,Divorced,Bachelor's,High,berezna,packages),204.44,2,Mixed,5,3,2.0,High,Somewhat Sensitive,1,3,High,Desktop,Debit Card,2024-12-01,False,True,Impulsive,Standard,13,12
+78-826-3039,27,Male,High,Single,Master's,High,vidual,gardening & outdoors,228.93,7,Online,1,1,2.0,Low,Not Sensitive,2,2,Medium,Desktop,PayPal,2024-02-19,True,True,Impulsive,Express,11,2
+86-668-1045,20,Female,High,Single,High School,Middle,paris 17,office supplies,355.31,11,Online,1,1,0.0,High,Not Sensitive,1,2,Medium,Desktop,Debit Card,2024-08-19,False,True,Impulsive,Express,12,8
+14-603-9698,40,Male,High,Married,High School,High,hultsfred,animal feed,334.67,12,In-Store,2,1,2.0,High,Somewhat Sensitive,2,5,High,Tablet,Debit Card,2024-11-18,True,False,Need-based,Standard,13,11
+23-752-2213,36,Male,Middle,Widowed,Master's,Middle,níkaia,books,182.72,5,Online,2,1,2.0,High,Very Sensitive,1,7,High,Desktop,Other,2024-06-04,False,False,Impulsive,No Preference,13,6
+71-486-8561,43,Male,High,Widowed,High School,Middle,macayug,jewelry & accessories,260.22,11,In-Store,4,3,0.0,High,Not Sensitive,2,5,High,Desktop,Credit Card,2024-11-20,False,True,Need-based,Express,13,11
+76-382-7162,26,Female,High,Single,High School,Middle,mahanoro,food & beverages,454.93,8,Online,3,5,0.0,Low,Somewhat Sensitive,2,7,Medium,Desktop,Debit Card,2024-04-21,False,False,Wants-based,No Preference,11,4
+28-947-4295,29,Male,Middle,Widowed,Bachelor's,High,mozdok,beauty & personal care,325.42,11,In-Store,2,4,2.0,Low,Not Sensitive,1,1,High,Desktop,Other,2024-10-20,True,False,Impulsive,Express,7,10
+84-765-0748,34,Female,Middle,Widowed,High School,High,hoolt,jewelry & accessories,351.36,2,In-Store,5,3,2.0,High,Very Sensitive,2,6,High,Desktop,Other,2024-02-09,False,True,Need-based,Standard,7,2
+54-207-8349,40,Male,High,Single,Bachelor's,Middle,san luis,baby products,333.63,8,Mixed,4,5,2.0,High,Very Sensitive,2,2,High,Smartphone,Other,2024-12-05,False,False,Need-based,Express,14,12
+20-419-0341,42,Female,High,Married,Bachelor's,Middle,pergan,beauty & personal care,469.9,4,Mixed,2,5,1.0,Low,Not Sensitive,1,7,High,Desktop,Cash,2024-06-28,False,False,Planned,No Preference,7,6
+52-005-9914,28,Male,High,Married,Bachelor's,High,kanoni,mobile accessories,207.52,4,In-Store,3,4,1.0,Low,Not Sensitive,1,8,High,Desktop,Debit Card,2024-08-06,False,False,Impulsive,No Preference,2,8
+34-846-7805,49,Male,High,Single,Bachelor's,High,gromadka,toys & games,125.89,7,In-Store,3,3,2.0,Low,Not Sensitive,1,6,Medium,Desktop,Debit Card,2024-11-22,False,False,Wants-based,No Preference,13,11
+26-596-5461,46,Female,High,Single,Master's,Middle,payapa,electronics,170.77,9,Online,5,2,1.0,Medium,Somewhat Sensitive,2,1,Low,Smartphone,Credit Card,2024-08-04,False,False,Impulsive,No Preference,4,8
+20-157-8631,44,Female,High,Divorced,Master's,High,rat burana,electronics,63.91,2,Online,1,4,2.0,High,Not Sensitive,0,6,Medium,Smartphone,Cash,2024-01-12,False,True,Planned,No Preference,12,1
+91-199-9097,29,Male,High,Married,High School,Middle,trhové sviny,clothing,340.55,7,In-Store,4,5,0.0,Low,Not Sensitive,0,7,High,Desktop,Credit Card,2024-11-19,False,True,Planned,Express,1,11
+55-846-2579,47,Male,Middle,Divorced,Bachelor's,High,kiev,software & apps,378.14,6,Mixed,2,2,1.0,Medium,Very Sensitive,1,6,High,Smartphone,PayPal,2024-09-04,False,False,Wants-based,Standard,7,9
+83-455-7266,37,Female,Middle,Married,Bachelor's,Middle,créteil,toys & games,235.84,9,Mixed,5,2,0.0,High,Very Sensitive,2,3,High,Desktop,Cash,2024-08-03,False,False,Planned,No Preference,14,8
+67-599-9267,47,Male,High,Widowed,High School,Middle,lomintsevskiy,arts & crafts,164.44,5,In-Store,5,1,2.0,Low,Somewhat Sensitive,1,10,High,Smartphone,Other,2024-04-08,False,False,Impulsive,No Preference,5,4
+41-501-9276,24,Male,High,Married,Bachelor's,High,monchegorsk,sports & outdoors,455.81,3,Online,2,3,1.0,Low,Somewhat Sensitive,1,6,Medium,Smartphone,Debit Card,2024-04-21,False,False,Wants-based,Express,6,4
+99-509-4653,36,Male,High,Widowed,Master's,High,olavarría,health care,298.32,7,In-Store,3,5,1.0,Low,Somewhat Sensitive,2,8,High,Tablet,Other,2024-06-17,True,False,Wants-based,Standard,12,6
+31-284-5722,36,Female,High,Single,Bachelor's,High,jianshan,hotels,351.71,7,In-Store,2,2,0.0,Medium,Very Sensitive,1,6,Medium,Tablet,Other,2024-03-19,True,False,Need-based,Standard,8,3
+88-000-9227,49,Male,Middle,Divorced,Bachelor's,Middle,shreveport,toys & games,393.48,11,In-Store,2,2,0.0,High,Very Sensitive,1,10,High,Tablet,Other,2024-08-13,True,True,Need-based,Standard,3,8
+52-726-9328,19,Genderfluid,High,Single,High School,High,pingzhuang,office supplies,241.72,6,Mixed,5,2,1.0,Medium,Not Sensitive,0,8,High,Desktop,Debit Card,2024-05-29,False,True,Planned,Express,2,5
+60-198-5417,27,Female,High,Single,Bachelor's,High,celso ramos,software & apps,280.2,3,In-Store,4,2,0.0,Medium,Somewhat Sensitive,2,7,High,Desktop,Other,2024-12-03,False,False,Need-based,No Preference,13,12
+00-107-4749,36,Female,Middle,Single,Master's,Middle,merlo,health supplements,178.04,5,Mixed,1,1,2.0,High,Somewhat Sensitive,2,10,High,Smartphone,Credit Card,2024-09-19,True,True,Impulsive,Express,11,9
+88-428-8409,37,Male,High,Married,Master's,Middle,ziniaré,packages),347.99,5,Mixed,4,4,1.0,Low,Somewhat Sensitive,0,1,High,Desktop,PayPal,2024-03-22,True,False,Planned,Standard,6,3
+21-313-7424,45,Female,Middle,Single,Master's,High,zduńska wola,office supplies,343.81,3,In-Store,3,5,0.0,High,Somewhat Sensitive,0,7,Medium,Desktop,Credit Card,2024-02-22,False,True,Need-based,Standard,3,2
+79-973-7862,47,Female,Middle,Married,Master's,Middle,mount ayliff,animal feed,105.29,7,In-Store,2,5,0.0,Low,Very Sensitive,0,1,High,Desktop,Cash,2024-12-25,False,True,Need-based,Express,4,12
+81-814-3498,32,Male,Middle,Single,High School,Middle,pīrgaaj,hotels,483.66,3,Online,1,4,1.0,Medium,Not Sensitive,2,1,Medium,Desktop,Other,2024-08-27,False,False,Impulsive,Standard,9,8
+34-375-8138,48,Male,Middle,Married,Bachelor's,Middle,zbraslavice,home appliances,69.41,8,Mixed,5,3,0.0,High,Somewhat Sensitive,1,9,High,Tablet,Cash,2024-01-28,False,False,Wants-based,Standard,5,1
+05-067-9686,20,Genderfluid,High,Single,Master's,Middle,xilu,toys & games,207.18,11,Online,1,3,0.0,Low,Somewhat Sensitive,1,5,High,Tablet,PayPal,2024-11-16,False,False,Wants-based,Standard,8,11
+61-951-7929,32,Male,Middle,Divorced,High School,High,bamut,health supplements,454.15,11,In-Store,2,1,1.0,High,Not Sensitive,1,8,High,Smartphone,Cash,2024-12-08,True,True,Planned,Express,13,12
+53-667-0793,25,Male,High,Widowed,High School,High,la tour-du-pin,groceries,113.01,11,In-Store,5,2,2.0,Low,Very Sensitive,1,1,High,Tablet,Credit Card,2024-05-15,False,True,Impulsive,Express,4,5
+61-212-1117,42,Male,Middle,Divorced,Bachelor's,Middle,pader palwo,packages),419.13,4,Mixed,3,5,1.0,High,Not Sensitive,0,1,High,Smartphone,Cash,2024-08-03,False,True,Wants-based,Express,6,8
+09-443-7536,37,Female,High,Single,Bachelor's,High,maurisu,jewelry & accessories,183.86,5,Mixed,1,1,2.0,Medium,Not Sensitive,1,4,Low,Smartphone,Debit Card,2024-10-07,False,True,Wants-based,Standard,3,10
+27-463-5671,21,Genderfluid,Middle,Widowed,Master's,Middle,gorzyce,packages),53.87,10,In-Store,4,3,0.0,Medium,Very Sensitive,0,10,High,Tablet,Cash,2024-06-25,True,False,Planned,No Preference,2,6
+53-380-3968,43,Female,High,Widowed,Bachelor's,High,qingyun,food & beverages,427.82,9,In-Store,5,5,0.0,Medium,Somewhat Sensitive,1,2,Medium,Desktop,PayPal,2024-04-04,True,False,Wants-based,No Preference,14,4
+42-969-0735,29,Female,High,Divorced,Bachelor's,Middle,jiuxian,packages),282.82,6,In-Store,5,3,2.0,Medium,Very Sensitive,2,7,High,Desktop,Other,2024-02-29,False,True,Wants-based,Standard,3,2
+12-440-5464,28,Male,Middle,Divorced,Master's,Middle,ndungu,electronics,215.31,7,Online,5,5,2.0,Medium,Somewhat Sensitive,1,8,Medium,Smartphone,Other,2024-04-09,False,True,Impulsive,No Preference,7,4
+33-467-2534,43,Male,Middle,Widowed,Master's,High,emiliano zapata,furniture,183.66,11,Online,3,1,1.0,Low,Very Sensitive,0,10,Medium,Tablet,Credit Card,2024-04-18,True,True,Planned,No Preference,6,4
+35-418-0288,48,Female,High,Divorced,High School,Middle,spasskoye,baby products,198.73,10,In-Store,1,5,2.0,High,Very Sensitive,1,5,High,Desktop,Other,2024-02-02,True,False,Impulsive,Standard,4,2
+33-787-2143,26,Female,Middle,Married,High School,High,gierłoż,travel & leisure (flights,265.72,5,Mixed,5,4,0.0,High,Very Sensitive,0,9,High,Tablet,Debit Card,2024-04-22,True,True,Planned,Express,13,4
+58-528-6262,42,Male,Middle,Married,Master's,High,sobue,software & apps,138.35,2,Online,4,5,2.0,Low,Not Sensitive,0,2,Low,Smartphone,Other,2024-07-14,True,True,Wants-based,No Preference,8,7
+31-060-2716,27,Male,Middle,Divorced,Bachelor's,Middle,high point,groceries,441.87,3,Mixed,1,2,1.0,High,Somewhat Sensitive,0,10,Medium,Smartphone,PayPal,2024-09-10,True,False,Wants-based,No Preference,13,9
+81-515-5823,40,Female,Middle,Married,Master's,Middle,qiankeng,clothing,178.29,4,Mixed,4,3,2.0,Low,Very Sensitive,2,10,High,Desktop,Cash,2024-07-29,False,True,Planned,No Preference,8,7
+90-858-0453,23,Male,Middle,Widowed,High School,High,pandean,sports & outdoors,77.08,10,Mixed,2,1,0.0,High,Not Sensitive,0,8,High,Tablet,PayPal,2024-10-15,True,True,Impulsive,Standard,1,10
+28-874-8938,46,Male,High,Married,High School,High,phong điền,office supplies,266.9,11,Mixed,4,2,2.0,Low,Not Sensitive,1,8,Medium,Desktop,PayPal,2024-07-01,False,True,Wants-based,Express,13,7
+89-625-5542,38,Female,Middle,Divorced,Bachelor's,High,mirów,electronics,269.84,4,In-Store,5,4,0.0,Low,Not Sensitive,2,9,Low,Tablet,Credit Card,2024-05-04,True,True,Wants-based,No Preference,2,5
+07-966-8728,23,Male,Middle,Married,Master's,High,franceville,home appliances,334.22,8,Online,2,2,2.0,High,Very Sensitive,2,8,High,Tablet,Cash,2024-03-02,False,False,Need-based,Standard,1,3
+94-408-2581,40,Female,Middle,Married,High School,High,bordeaux,travel & leisure (flights,474.56,8,In-Store,1,5,2.0,Low,Not Sensitive,1,6,High,Smartphone,PayPal,2024-04-17,True,False,Planned,Standard,12,4
+55-301-9368,34,Male,High,Married,Master's,High,zamora,electronics,360.91,4,Mixed,3,5,1.0,High,Somewhat Sensitive,0,8,High,Desktop,Credit Card,2024-08-30,True,True,Planned,No Preference,4,8
+72-336-1992,44,Female,Middle,Widowed,Bachelor's,High,jubaoshan,groceries,373.49,6,Online,4,1,0.0,Medium,Very Sensitive,0,10,Low,Tablet,Cash,2024-04-23,True,True,Impulsive,Standard,1,4
+06-008-2805,32,Female,High,Married,Master's,Middle,shādegān,sports & outdoors,462.3,5,Mixed,3,3,2.0,High,Not Sensitive,2,4,Medium,Tablet,Cash,2024-11-25,True,True,Impulsive,Standard,4,11
+77-178-6086,42,Female,Middle,Single,Master's,Middle,gueltat zemmour,toys & games,332.67,8,In-Store,1,4,2.0,Medium,Somewhat Sensitive,1,2,High,Smartphone,Other,2024-12-11,False,True,Impulsive,Express,4,12
+28-832-2885,22,Female,High,Divorced,Master's,Middle,mosal’sk,home appliances,235.39,9,Online,5,4,1.0,High,Not Sensitive,0,6,High,Smartphone,Credit Card,2024-05-25,False,True,Planned,No Preference,6,5
+75-210-7391,44,Female,Middle,Married,High School,Middle,kokstad,packages),269.78,7,In-Store,2,3,1.0,Medium,Somewhat Sensitive,2,7,Medium,Desktop,Other,2024-07-25,True,True,Need-based,No Preference,5,7
+60-470-3563,29,Male,Middle,Married,Bachelor's,Middle,malasin,gardening & outdoors,498.33,2,Online,3,5,2.0,Medium,Very Sensitive,1,9,Medium,Smartphone,PayPal,2024-05-08,True,True,Wants-based,Express,1,5
+24-241-7171,30,Female,High,Single,High School,High,huaqiu,health supplements,182.94,7,Mixed,1,5,2.0,High,Not Sensitive,2,7,Low,Desktop,Other,2024-05-28,True,True,Need-based,Express,12,5
+53-784-1855,19,Female,Middle,Divorced,Master's,High,loket,health supplements,121.7,7,Mixed,4,3,0.0,High,Very Sensitive,2,5,High,Smartphone,Credit Card,2024-06-24,True,True,Planned,Standard,8,6
+83-561-3374,45,Female,High,Widowed,Master's,Middle,santa maria do souto,software & apps,489.27,4,Mixed,1,4,1.0,High,Somewhat Sensitive,1,3,High,Tablet,Debit Card,2024-01-13,False,False,Wants-based,Standard,3,1
+96-121-0629,38,Male,Middle,Married,Bachelor's,Middle,yanshang,software & apps,303.93,6,Mixed,3,2,0.0,High,Not Sensitive,1,10,Low,Smartphone,Debit Card,2024-03-13,True,False,Need-based,No Preference,2,3
+00-275-9990,24,Female,Middle,Married,Bachelor's,Middle,tempuran,food & beverages,302.74,11,Mixed,1,5,0.0,High,Very Sensitive,0,6,High,Smartphone,PayPal,2024-06-28,True,True,Wants-based,Express,5,6
+36-593-2907,42,Genderqueer,High,Single,Bachelor's,High,karafao,beauty & personal care,157.21,11,Online,3,3,0.0,Medium,Not Sensitive,0,3,High,Tablet,Debit Card,2024-04-30,True,False,Wants-based,Express,5,4
+22-692-3470,46,Female,High,Widowed,High School,High,são cristóvão,sports & outdoors,159.45,2,Online,3,2,2.0,Medium,Very Sensitive,0,5,High,Smartphone,Debit Card,2024-06-14,True,False,Impulsive,Standard,14,6
+90-322-7329,44,Female,High,Widowed,High School,Middle,buensuseso,luxury goods,312.93,2,In-Store,2,2,1.0,High,Very Sensitive,0,7,High,Smartphone,PayPal,2024-08-04,True,True,Wants-based,No Preference,3,8
+28-395-9872,38,Male,High,Married,Master's,Middle,blantyre,hotels,65.68,4,In-Store,4,4,0.0,Medium,Not Sensitive,0,8,Medium,Smartphone,Other,2024-05-07,False,False,Impulsive,Standard,12,5
+79-297-1061,44,Male,Middle,Single,Master's,Middle,kozel’shchyna,software & apps,61.86,5,In-Store,4,5,2.0,High,Not Sensitive,2,8,High,Smartphone,Cash,2024-11-15,False,True,Need-based,Standard,9,11
+93-649-9356,18,Female,High,Single,Master's,Middle,cibuah,electronics,343.77,6,Mixed,5,4,2.0,High,Not Sensitive,2,4,Medium,Desktop,Credit Card,2024-02-16,True,False,Impulsive,No Preference,3,2
+27-543-7069,37,Male,Middle,Divorced,Master's,High,cockburn town,home appliances,107.21,2,Online,4,2,1.0,High,Not Sensitive,2,9,Medium,Desktop,Other,2024-08-05,True,True,Planned,Standard,6,8
+96-079-9597,31,Genderfluid,High,Single,Master's,Middle,maslog,home appliances,148.98,12,Online,5,1,2.0,High,Very Sensitive,0,8,Low,Tablet,Debit Card,2024-08-11,True,True,Wants-based,Standard,13,8
+38-940-4942,22,Female,High,Widowed,Master's,Middle,faqqū‘ah,health care,490.41,4,Mixed,3,4,0.0,Low,Somewhat Sensitive,0,2,High,Tablet,Other,2024-12-15,False,True,Planned,Express,3,12
+82-014-2564,33,Male,High,Married,High School,Middle,yelyzavethradka,groceries,461.34,4,In-Store,3,1,0.0,High,Somewhat Sensitive,1,9,Low,Desktop,Cash,2024-03-06,False,True,Wants-based,Express,7,3
+70-699-5799,20,Female,High,Single,Master's,High,jackson,office supplies,338.89,7,In-Store,4,2,1.0,Low,Somewhat Sensitive,2,6,High,Desktop,Credit Card,2024-05-21,True,True,Wants-based,Express,3,5
+53-240-2040,26,Male,High,Married,High School,High,itaguaí,gardening & outdoors,222.63,3,Mixed,1,1,0.0,Medium,Somewhat Sensitive,2,2,High,Tablet,Cash,2024-03-23,False,True,Impulsive,Express,6,3
+27-742-2776,26,Male,High,Married,High School,High,fteliá,toys & games,71.95,2,Mixed,3,5,2.0,High,Very Sensitive,2,10,High,Desktop,Debit Card,2024-09-22,False,True,Planned,No Preference,13,9
+55-620-7906,21,Male,High,Divorced,High School,Middle,kiambu,software & apps,264.52,9,Online,3,3,1.0,High,Not Sensitive,0,10,High,Smartphone,Debit Card,2024-04-02,True,True,Planned,No Preference,6,4
+04-213-4617,43,Male,High,Divorced,High School,High,xibër-murrizë,food & beverages,414.8,9,Mixed,2,3,2.0,Low,Very Sensitive,2,9,High,Desktop,PayPal,2024-01-30,False,True,Planned,No Preference,7,1
+79-384-7469,50,Male,Middle,Single,Bachelor's,High,xudat,groceries,50.79,12,Mixed,5,1,0.0,Medium,Somewhat Sensitive,0,2,Medium,Desktop,Other,2024-05-28,True,False,Planned,Standard,3,5
+30-839-5589,42,Female,Middle,Married,High School,Middle,yaodu,hotels,264.3,10,In-Store,5,4,1.0,Low,Not Sensitive,2,2,High,Smartphone,PayPal,2024-08-20,True,True,Planned,No Preference,5,8
+76-848-9229,29,Male,High,Married,Bachelor's,Middle,saint-gratien,animal feed,122.46,12,Mixed,2,3,0.0,High,Not Sensitive,0,3,Low,Tablet,Credit Card,2024-02-15,False,True,Wants-based,Standard,6,2
+98-559-6096,20,Male,Middle,Widowed,High School,Middle,totora,software & apps,238.01,8,In-Store,2,2,0.0,High,Somewhat Sensitive,0,9,Low,Desktop,Cash,2024-07-13,False,True,Need-based,Standard,5,7
+56-810-2066,40,Non-binary,High,Married,Master's,Middle,göteborg,home appliances,490.34,4,In-Store,5,2,2.0,High,Not Sensitive,2,7,High,Tablet,Other,2024-04-17,False,True,Need-based,No Preference,2,4
+55-580-7707,38,Male,High,Divorced,Bachelor's,Middle,čáslav,jewelry & accessories,245.98,4,Mixed,5,1,1.0,High,Not Sensitive,0,1,Medium,Desktop,PayPal,2024-11-29,False,False,Planned,Standard,10,11
+18-605-0795,45,Polygender,Middle,Widowed,High School,High,rudnogorsk,hotels,390.83,9,Online,5,5,0.0,Medium,Somewhat Sensitive,0,5,High,Desktop,Cash,2024-10-28,False,True,Impulsive,No Preference,8,10
+86-268-2904,49,Male,High,Widowed,High School,Middle,pindiga,jewelry & accessories,158.84,6,Online,2,1,1.0,High,Not Sensitive,1,8,Low,Desktop,Cash,2024-07-12,True,True,Need-based,Express,5,7
+75-847-7630,37,Male,Middle,Single,High School,Middle,adela,baby products,439.24,8,Mixed,3,3,1.0,High,Somewhat Sensitive,2,9,Medium,Tablet,Other,2024-07-26,False,False,Wants-based,Standard,10,7
+76-910-2337,23,Polygender,Middle,Widowed,Master's,High,krajan baru,toys & games,92.43,12,Mixed,4,1,0.0,Medium,Somewhat Sensitive,2,9,High,Smartphone,Other,2024-12-05,False,True,Need-based,Standard,6,12
+56-719-7145,48,Female,High,Married,Master's,Middle,jinqiao,clothing,333.15,9,Mixed,1,5,1.0,High,Very Sensitive,1,8,High,Smartphone,Other,2024-08-12,False,False,Impulsive,Standard,14,8
+14-025-2335,19,Male,Middle,Divorced,Master's,Middle,barg-e matāl,luxury goods,64.22,9,Online,1,1,2.0,High,Somewhat Sensitive,1,9,Medium,Smartphone,PayPal,2024-01-02,True,False,Impulsive,No Preference,10,1
+10-300-8072,46,Female,High,Single,High School,High,argenteuil,home appliances,290.53,3,Online,3,2,1.0,Low,Very Sensitive,0,6,High,Desktop,Debit Card,2024-11-04,True,False,Planned,No Preference,10,11
+73-698-2326,39,Male,Middle,Divorced,Bachelor's,High,daying,baby products,251.8,6,Mixed,5,1,2.0,High,Very Sensitive,1,8,Low,Smartphone,Debit Card,2024-07-05,True,True,Impulsive,No Preference,11,7
+01-023-2094,27,Polygender,Middle,Divorced,Master's,Middle,ngrejo,sports & outdoors,480.52,3,Online,5,4,2.0,Low,Somewhat Sensitive,1,5,High,Smartphone,Cash,2024-04-30,False,False,Planned,No Preference,13,4
+65-359-4645,28,Female,Middle,Married,High School,High,xieba,packages),461.71,10,Mixed,3,1,0.0,Low,Not Sensitive,0,9,High,Smartphone,Cash,2024-02-16,False,False,Planned,Standard,11,2
+33-405-7978,50,Female,High,Married,High School,Middle,sigli,software & apps,288.34,12,Mixed,5,2,2.0,High,Very Sensitive,0,8,Low,Tablet,Cash,2024-03-20,False,False,Need-based,Express,6,3
+09-783-7921,19,Female,High,Divorced,Bachelor's,High,aristóbulo del valle,gardening & outdoors,194.08,3,In-Store,5,5,1.0,Low,Not Sensitive,0,2,High,Smartphone,PayPal,2024-10-27,True,True,Wants-based,Standard,13,10
+76-561-2427,27,Agender,Middle,Widowed,High School,High,cane,travel & leisure (flights,198.45,11,Online,3,5,1.0,High,Not Sensitive,2,8,High,Tablet,PayPal,2024-05-04,True,False,Wants-based,No Preference,5,5
+82-467-3300,23,Male,High,Married,Master's,Middle,podhum,baby products,216.45,5,Mixed,5,2,0.0,Medium,Very Sensitive,2,7,Low,Tablet,Credit Card,2024-10-31,False,False,Need-based,No Preference,3,10
+92-946-7398,19,Female,High,Widowed,Bachelor's,High,vilar,baby products,358.72,5,In-Store,3,5,1.0,Low,Very Sensitive,0,8,Low,Tablet,Credit Card,2024-02-06,True,True,Impulsive,Standard,12,2
+59-891-2990,22,Female,Middle,Widowed,Bachelor's,High,portela,luxury goods,367.56,9,Online,4,5,1.0,High,Not Sensitive,0,8,Low,Smartphone,Other,2024-07-18,False,False,Need-based,Standard,14,7
+22-579-3978,40,Male,Middle,Divorced,High School,High,arendal,clothing,88.78,10,Online,5,3,0.0,High,Very Sensitive,1,7,Medium,Desktop,PayPal,2024-01-06,False,False,Planned,Standard,13,1
+22-352-0576,48,Male,Middle,Married,Bachelor's,Middle,nabīnagar,food & beverages,465.85,10,Online,5,3,2.0,High,Somewhat Sensitive,2,10,Medium,Desktop,PayPal,2024-04-04,True,False,Wants-based,Standard,7,4
+28-676-0614,49,Male,Middle,Married,High School,High,la ravoire,clothing,262.61,3,In-Store,2,5,1.0,Medium,Somewhat Sensitive,0,10,Medium,Smartphone,Other,2024-02-28,False,True,Wants-based,Standard,6,2
+07-211-9364,45,Agender,Middle,Widowed,Master's,Middle,dostoyevka,home appliances,91.24,8,In-Store,4,3,0.0,High,Somewhat Sensitive,0,4,Low,Tablet,Cash,2024-10-28,True,False,Wants-based,Standard,4,10
+98-238-6733,42,Female,High,Married,High School,High,liuzhou,luxury goods,425.69,5,In-Store,2,5,0.0,High,Very Sensitive,0,4,Medium,Tablet,Credit Card,2024-06-21,False,True,Impulsive,No Preference,4,6
+72-006-3769,41,Female,High,Married,Bachelor's,High,são mateus do maranhão,packages),446.11,9,Mixed,3,1,1.0,Medium,Very Sensitive,0,10,Medium,Desktop,PayPal,2024-06-06,True,True,Wants-based,Express,11,6
+75-845-3143,23,Bigender,High,Single,High School,High,rumbek,software & apps,490.11,8,Online,3,4,2.0,Low,Not Sensitive,1,1,Low,Smartphone,Other,2024-12-24,False,False,Planned,Standard,14,12
+26-028-2671,44,Female,High,Divorced,High School,Middle,cigedang,sports & outdoors,403.57,6,Online,2,2,2.0,High,Not Sensitive,2,2,High,Smartphone,Other,2024-11-14,False,False,Impulsive,Express,1,11
+55-876-7407,42,Female,High,Married,Bachelor's,Middle,muaralabuh,packages),442.15,10,Mixed,2,3,1.0,High,Not Sensitive,2,1,High,Smartphone,Credit Card,2024-12-18,False,True,Need-based,No Preference,9,12
+47-720-9520,49,Female,Middle,Widowed,Bachelor's,High,chełmiec,sports & outdoors,78.71,5,Online,4,3,1.0,High,Somewhat Sensitive,1,10,Low,Smartphone,PayPal,2024-04-10,True,True,Planned,No Preference,4,4
+42-207-5005,45,Female,Middle,Widowed,High School,High,santa marta,furniture,491.51,2,Mixed,2,5,0.0,Medium,Very Sensitive,1,1,High,Smartphone,PayPal,2024-12-06,True,False,Need-based,No Preference,7,12
+47-266-2261,36,Female,Middle,Single,Bachelor's,Middle,brändö,furniture,457.39,12,In-Store,1,1,1.0,High,Not Sensitive,1,5,High,Desktop,Credit Card,2024-10-29,True,False,Impulsive,Standard,9,10
+77-642-7686,38,Female,High,Divorced,High School,High,liangshuihe,food & beverages,178.61,12,Online,5,1,2.0,High,Not Sensitive,0,3,High,Smartphone,Credit Card,2024-07-10,True,False,Impulsive,No Preference,8,7
+37-468-8133,44,Male,Middle,Single,High School,Middle,cimara,health care,492.51,7,Online,1,4,1.0,Low,Not Sensitive,0,2,Medium,Desktop,PayPal,2024-01-30,True,True,Wants-based,Standard,4,1
+00-335-5034,37,Agender,High,Married,Bachelor's,High,sanxing,home appliances,411.4,3,In-Store,1,3,0.0,High,Somewhat Sensitive,2,9,High,Smartphone,PayPal,2024-08-12,True,False,Impulsive,Standard,6,8
+95-148-1769,36,Male,Middle,Divorced,Master's,High,linao,clothing,96.52,11,In-Store,5,3,2.0,Low,Not Sensitive,1,3,High,Tablet,Cash,2024-03-17,False,False,Planned,Standard,11,3
+72-324-1243,34,Male,High,Married,High School,Middle,bairan,mobile accessories,65.45,6,In-Store,2,4,1.0,High,Very Sensitive,0,2,Medium,Smartphone,Credit Card,2024-09-21,True,True,Impulsive,No Preference,3,9
+62-687-5354,23,Male,Middle,Single,High School,Middle,abaetetuba,health care,255.86,3,Online,4,5,2.0,High,Very Sensitive,0,1,Low,Tablet,PayPal,2024-03-25,True,False,Planned,No Preference,4,3
+54-634-0814,35,Male,High,Divorced,Bachelor's,High,pasirjaya,furniture,74.69,10,In-Store,5,3,1.0,Low,Somewhat Sensitive,0,6,Medium,Desktop,PayPal,2024-11-12,False,True,Need-based,No Preference,3,11
+64-769-5737,45,Male,Middle,Widowed,Master's,Middle,acheng,home appliances,430.75,8,Mixed,3,4,2.0,Low,Very Sensitive,1,5,High,Tablet,Cash,2024-04-06,False,False,Need-based,No Preference,6,4
+62-892-2088,38,Male,High,Widowed,Master's,High,huakoulongtan,software & apps,370.17,2,Mixed,5,4,2.0,Medium,Not Sensitive,1,9,Low,Tablet,Cash,2024-11-23,False,True,Need-based,Express,1,11
+53-951-2529,25,Male,Middle,Divorced,Master's,High,burgastai,electronics,384.26,6,Mixed,4,2,1.0,High,Not Sensitive,0,9,Medium,Smartphone,PayPal,2024-07-11,False,True,Need-based,No Preference,11,7
+00-264-3797,26,Male,Middle,Married,Master's,Middle,chavarría,home appliances,128.01,2,Mixed,4,2,1.0,Medium,Somewhat Sensitive,0,1,High,Smartphone,Debit Card,2024-04-17,True,False,Need-based,No Preference,10,4
+88-445-9235,46,Female,High,Married,High School,High,demuk,luxury goods,301.4,4,Online,5,3,0.0,Medium,Somewhat Sensitive,0,5,High,Desktop,Debit Card,2024-09-14,False,True,Planned,Standard,5,9
+65-539-9955,18,Female,High,Single,High School,High,sertolovo,health supplements,397.25,6,Mixed,5,2,1.0,Low,Not Sensitive,1,10,High,Desktop,Cash,2024-08-08,False,True,Wants-based,No Preference,2,8
+89-730-1134,46,Male,Middle,Divorced,High School,Middle,jixian,gardening & outdoors,96.18,3,Mixed,3,4,0.0,High,Somewhat Sensitive,1,9,Medium,Smartphone,Cash,2024-05-05,False,False,Planned,Express,10,5
+74-051-7865,19,Female,High,Divorced,Bachelor's,High,deqing,baby products,390.44,4,Mixed,5,1,0.0,Medium,Very Sensitive,0,4,High,Desktop,Other,2024-02-15,True,False,Need-based,Standard,4,2
+40-450-4266,37,Female,Middle,Single,Bachelor's,Middle,sala,health care,61.5,11,Mixed,4,2,0.0,Medium,Very Sensitive,0,1,High,Smartphone,Other,2024-01-26,True,True,Planned,Express,8,1
+78-796-5651,35,Female,Middle,Divorced,High School,High,dłutów,office supplies,234.44,6,In-Store,3,5,2.0,Medium,Very Sensitive,0,1,High,Desktop,Other,2024-05-23,False,True,Impulsive,Express,5,5
+78-163-4800,43,Male,Middle,Single,Master's,Middle,regimin,toys & games,318.84,6,Online,1,1,2.0,Low,Very Sensitive,0,4,High,Tablet,Other,2024-04-20,False,True,Wants-based,Standard,10,4
+90-272-5701,28,Male,Middle,Single,Master's,High,semiletka,toys & games,327.32,6,Mixed,4,5,0.0,High,Somewhat Sensitive,0,4,High,Tablet,Other,2024-06-09,True,True,Impulsive,Express,13,6
+14-118-5229,25,Male,Middle,Divorced,Master's,High,dayr sharaf,books,475.64,3,Online,3,4,1.0,Low,Very Sensitive,1,2,Medium,Smartphone,PayPal,2024-02-15,True,True,Planned,Standard,9,2
+24-662-2119,47,Male,High,Widowed,Master's,Middle,adani,hotels,68.59,9,Mixed,3,4,0.0,Medium,Somewhat Sensitive,2,5,High,Smartphone,PayPal,2024-04-18,False,True,Wants-based,Standard,5,4
+61-794-8438,45,Polygender,Middle,Divorced,Bachelor's,Middle,rakhiv,health care,133.04,12,Online,1,3,2.0,High,Not Sensitive,2,6,High,Desktop,Cash,2024-07-07,True,True,Impulsive,Standard,11,7
+21-959-5766,24,Non-binary,High,Married,High School,Middle,ma'an,luxury goods,196.63,9,Online,4,2,2.0,Medium,Somewhat Sensitive,1,6,Low,Tablet,Other,2024-12-15,True,False,Need-based,No Preference,7,12
+42-518-2602,30,Male,Middle,Divorced,Bachelor's,High,navoiy,home appliances,473.96,12,In-Store,2,1,1.0,Medium,Somewhat Sensitive,2,9,High,Tablet,PayPal,2024-07-28,True,False,Impulsive,Express,14,7
+35-850-8676,24,Female,High,Married,High School,Middle,sishilichengzi,luxury goods,472.52,8,Online,2,4,0.0,Low,Somewhat Sensitive,2,8,Medium,Tablet,Cash,2024-01-24,False,True,Planned,No Preference,14,1
+07-958-2231,27,Female,Middle,Married,Bachelor's,Middle,tigaherang,baby products,335.8,9,Mixed,3,5,1.0,High,Somewhat Sensitive,2,7,Low,Smartphone,Debit Card,2024-02-10,True,False,Wants-based,Standard,5,2
+78-503-0416,25,Male,Middle,Single,High School,High,villa dolores,luxury goods,85.57,12,In-Store,2,1,1.0,Low,Very Sensitive,2,4,Medium,Tablet,Debit Card,2024-08-31,True,True,Planned,No Preference,9,8
+46-167-7999,44,Bigender,Middle,Single,Master's,Middle,poá,beauty & personal care,108.5,11,Mixed,5,5,0.0,High,Very Sensitive,1,2,Medium,Smartphone,PayPal,2024-07-16,False,False,Wants-based,No Preference,10,7
+93-989-8649,26,Male,Middle,Divorced,Bachelor's,Middle,shibushi,food & beverages,172.5,8,Online,1,3,0.0,Medium,Somewhat Sensitive,0,8,Low,Desktop,Credit Card,2024-07-19,True,False,Impulsive,No Preference,7,7
+98-130-8811,18,Female,High,Single,High School,Middle,tilburg,electronics,212.8,6,Mixed,3,2,2.0,High,Very Sensitive,1,7,High,Tablet,Credit Card,2024-05-17,True,True,Planned,Standard,1,5
+18-614-2070,47,Female,Middle,Married,Bachelor's,High,ugra,baby products,324.41,7,Mixed,4,4,1.0,High,Not Sensitive,0,5,Medium,Tablet,Debit Card,2024-04-29,True,True,Need-based,No Preference,4,4
+80-277-3242,36,Male,High,Widowed,High School,Middle,montreuil,travel & leisure (flights,342.39,8,In-Store,1,5,2.0,Low,Very Sensitive,2,3,High,Desktop,Other,2024-01-04,False,False,Need-based,Standard,9,1
+44-949-9040,23,Female,High,Divorced,Bachelor's,High,garibaldi,health care,446.86,9,In-Store,2,1,2.0,High,Very Sensitive,0,2,Medium,Desktop,PayPal,2024-11-07,False,False,Wants-based,No Preference,5,11
+04-545-9162,49,Male,High,Divorced,Master's,High,tiang,electronics,463.15,3,Mixed,1,1,1.0,High,Somewhat Sensitive,1,9,High,Smartphone,Debit Card,2024-04-25,True,True,Need-based,Standard,9,4
+51-320-2801,27,Female,High,Divorced,Bachelor's,High,mouquim,groceries,122.99,12,In-Store,1,5,1.0,High,Very Sensitive,1,8,High,Desktop,Cash,2024-10-03,True,False,Planned,No Preference,1,10
+50-510-5119,43,Male,High,Widowed,Master's,High,montecristi,beauty & personal care,322.4,7,Mixed,4,2,1.0,Medium,Very Sensitive,2,3,Medium,Tablet,Cash,2024-08-07,True,True,Need-based,Express,2,8
+63-964-6954,19,Female,High,Married,High School,Middle,prince albert,health care,73.19,5,Mixed,2,5,1.0,Low,Not Sensitive,2,8,High,Smartphone,PayPal,2024-04-11,False,True,Need-based,No Preference,3,4
+55-569-9247,41,Female,Middle,Married,Master's,High,göteborg,toys & games,279.08,10,Online,4,2,1.0,High,Not Sensitive,2,7,Medium,Smartphone,Credit Card,2024-04-25,False,True,Wants-based,No Preference,3,4
+02-911-0447,29,Female,Middle,Single,High School,Middle,zaječov,travel & leisure (flights,478.85,10,In-Store,4,2,2.0,High,Not Sensitive,2,2,High,Desktop,Cash,2024-04-28,False,False,Planned,No Preference,4,4
+77-626-7240,25,Male,High,Widowed,Master's,High,liushun,food & beverages,86.39,5,Mixed,4,5,1.0,High,Somewhat Sensitive,1,1,Medium,Desktop,Debit Card,2024-09-09,False,False,Need-based,Standard,7,9
+75-915-9803,45,Male,High,Widowed,Bachelor's,Middle,sancha,baby products,192.35,11,Mixed,3,5,2.0,High,Not Sensitive,2,1,High,Smartphone,Credit Card,2024-05-08,True,False,Impulsive,Express,11,5
+78-905-2660,36,Female,Middle,Divorced,Bachelor's,High,damnoen saduak,beauty & personal care,235.32,7,Online,2,1,1.0,Medium,Very Sensitive,1,10,High,Desktop,PayPal,2024-06-09,False,True,Impulsive,Express,11,6
+02-677-6735,21,Female,High,Widowed,High School,High,cianorte,electronics,212.63,8,Online,4,2,1.0,Low,Very Sensitive,0,4,High,Desktop,Debit Card,2024-08-27,False,True,Need-based,No Preference,6,8
+20-460-9796,47,Female,Middle,Widowed,Master's,High,liuzuo,food & beverages,246.63,8,In-Store,2,3,1.0,High,Somewhat Sensitive,2,3,High,Tablet,Credit Card,2024-04-01,True,False,Impulsive,Express,10,4
+57-587-4005,26,Female,Middle,Widowed,Bachelor's,High,pameungpeuk,toys & games,228.47,9,Online,3,3,1.0,High,Very Sensitive,1,7,High,Desktop,Credit Card,2024-08-29,False,True,Impulsive,Express,12,8
+99-477-8256,25,Female,Middle,Single,Master's,High,kāshmar,gardening & outdoors,343.77,6,Online,4,3,2.0,Low,Somewhat Sensitive,2,9,High,Desktop,Cash,2024-09-18,True,True,Wants-based,Express,6,9
+03-992-3728,26,Bigender,Middle,Married,Bachelor's,High,‘arad,groceries,339.32,9,In-Store,2,4,0.0,Medium,Very Sensitive,1,4,High,Tablet,Other,2024-09-05,False,False,Need-based,No Preference,7,9
+24-878-4507,34,Male,High,Divorced,Bachelor's,Middle,lenart v slov. goricah,clothing,327.05,9,Mixed,5,4,0.0,Low,Somewhat Sensitive,2,3,High,Desktop,Cash,2024-08-06,False,True,Need-based,No Preference,7,8
+22-106-8347,48,Male,High,Divorced,Master's,Middle,bigaa,toys & games,334.45,2,In-Store,2,5,0.0,Medium,Not Sensitive,2,9,High,Tablet,Credit Card,2024-06-18,True,False,Impulsive,No Preference,6,6
+81-479-0790,19,Male,High,Single,Bachelor's,Middle,guadalupe,food & beverages,366.16,12,Mixed,4,4,2.0,Medium,Somewhat Sensitive,1,5,Low,Desktop,Credit Card,2024-08-26,False,False,Need-based,No Preference,4,8
+03-023-9932,37,Female,High,Widowed,Bachelor's,Middle,xiaruyue,groceries,481.78,8,In-Store,5,2,0.0,Medium,Very Sensitive,2,4,Low,Tablet,Debit Card,2024-04-24,True,True,Wants-based,Express,1,4
+36-632-2460,23,Female,High,Widowed,Bachelor's,Middle,gweedore,gardening & outdoors,131.48,8,Mixed,3,5,0.0,High,Somewhat Sensitive,2,1,Low,Tablet,Credit Card,2024-08-08,True,True,Wants-based,No Preference,12,8
+32-799-7704,34,Female,High,Widowed,Master's,High,przelewice,health care,402.86,11,In-Store,3,5,1.0,High,Not Sensitive,0,2,High,Desktop,Cash,2024-09-05,False,False,Impulsive,Standard,8,9
+09-369-0588,42,Male,High,Single,Bachelor's,Middle,dalumangcob,gardening & outdoors,333.18,6,In-Store,1,1,0.0,Medium,Very Sensitive,2,5,Low,Smartphone,Other,2024-04-16,True,False,Planned,Express,8,4
+87-727-6434,28,Female,High,Widowed,Master's,Middle,cravo norte,arts & crafts,73.23,8,Online,2,2,2.0,Low,Very Sensitive,1,2,Low,Smartphone,Credit Card,2024-07-17,True,True,Need-based,No Preference,6,7
+18-793-9543,28,Male,High,Divorced,Master's,Middle,montería,furniture,450.47,11,Online,5,2,2.0,High,Not Sensitive,2,3,High,Smartphone,Credit Card,2024-03-18,True,True,Wants-based,Express,10,3
+63-625-5757,33,Male,Middle,Single,High School,High,mikun’,food & beverages,175.74,5,Online,5,4,1.0,Medium,Not Sensitive,0,6,High,Tablet,Cash,2024-07-18,False,True,Impulsive,No Preference,6,7
+93-413-4758,31,Female,Middle,Single,Master's,High,samamiya,hotels,182.6,4,Online,5,2,0.3,Low,Not Sensitive,2,9,High,Tablet,PayPal,2024-05-31,False,True,Wants-based,Express,5,5
+15-663-7994,20,Female,Middle,Widowed,Bachelor's,High,tanahmerah,jewelry & accessories,497.8,2,Online,3,5,0.2,High,Somewhat Sensitive,1,2,Medium,Smartphone,Other,2024-01-21,True,False,Wants-based,No Preference,9,1
+29-319-4519,32,Male,High,Divorced,High School,High,örebro,food & beverages,171.17,4,In-Store,1,3,0.0,High,Somewhat Sensitive,0,4,Medium,Desktop,Debit Card,2024-06-15,False,True,Wants-based,Standard,12,6
+40-347-2903,27,Female,Middle,Single,Bachelor's,High,kefar yona,jewelry & accessories,425.82,3,In-Store,4,5,1.0,Low,Not Sensitive,1,6,High,Smartphone,Cash,2024-04-19,True,True,Wants-based,Standard,11,4
+18-452-1635,19,Female,Middle,Widowed,Bachelor's,Middle,pasto,sports & outdoors,210.58,10,In-Store,5,1,2.0,Low,Somewhat Sensitive,1,3,Low,Tablet,Debit Card,2024-09-12,True,True,Planned,No Preference,8,9
+47-710-5471,50,Male,Middle,Single,High School,Middle,huangtan,beauty & personal care,199.64,11,Online,5,4,1.0,High,Somewhat Sensitive,1,5,High,Desktop,PayPal,2024-09-04,False,True,Planned,Express,8,9
+88-167-7129,40,Polygender,High,Married,Bachelor's,Middle,il’inskiy,packages),162.22,10,In-Store,5,5,0.2,High,Somewhat Sensitive,1,1,Medium,Desktop,Other,2024-04-28,True,True,Wants-based,No Preference,8,4
+86-771-9082,20,Male,High,Married,Bachelor's,High,ugljevik,sports & outdoors,401.75,8,Online,3,4,0.3,High,Somewhat Sensitive,1,8,High,Smartphone,PayPal,2024-12-08,False,True,Wants-based,Standard,6,12
+46-678-4172,24,Female,Middle,Married,Master's,Middle,na chaluai,luxury goods,365.88,12,Online,3,3,2.0,Medium,Very Sensitive,0,9,High,Smartphone,Other,2024-11-05,True,False,Need-based,Express,7,11
+14-249-1256,46,Male,Middle,Single,High School,Middle,marolambo,beauty & personal care,58.29,6,Mixed,2,3,2.0,Medium,Somewhat Sensitive,1,7,Low,Tablet,Other,2024-02-13,False,True,Impulsive,Standard,14,2
+75-617-1460,50,Male,High,Married,Master's,High,wiwilí,health supplements,66.86,3,Mixed,1,1,1.0,Medium,Very Sensitive,0,10,Medium,Desktop,Other,2024-01-25,True,True,Wants-based,Express,9,1
+10-247-0192,29,Female,High,Single,Bachelor's,Middle,cali,groceries,279.34,5,Mixed,3,1,0.0,Medium,Very Sensitive,2,6,Low,Tablet,PayPal,2024-08-22,False,True,Wants-based,No Preference,11,8
+94-120-9525,34,Genderfluid,High,Divorced,Bachelor's,High,tamana,electronics,358.5,3,Online,3,4,2.0,Medium,Very Sensitive,2,3,High,Tablet,Cash,2024-11-14,False,True,Impulsive,Standard,8,11
+22-234-9315,44,Female,High,Widowed,Bachelor's,High,miyazu,jewelry & accessories,360.92,7,Online,2,1,2.0,High,Very Sensitive,0,9,Low,Smartphone,PayPal,2024-11-10,False,True,Impulsive,Standard,8,11
+37-560-7247,38,Genderqueer,Middle,Married,Master's,High,gryfów śląski,groceries,374.36,4,Online,2,2,0.0,High,Somewhat Sensitive,1,9,High,Smartphone,Other,2024-10-03,False,False,Wants-based,Standard,1,10
+91-857-0797,22,Genderfluid,High,Widowed,High School,Middle,pinagsibaan,baby products,435.37,11,Online,4,2,1.0,Low,Very Sensitive,0,3,High,Tablet,Credit Card,2024-08-30,True,True,Planned,Standard,4,8
+19-344-0102,44,Male,High,Single,Master's,High,jardin,home appliances,459.3,9,Online,4,4,1.0,High,Somewhat Sensitive,2,5,Medium,Desktop,Other,2024-10-09,False,True,Planned,No Preference,1,10
+48-609-7715,43,Female,High,Divorced,Master's,Middle,aguilares,jewelry & accessories,426.89,2,Mixed,5,1,1.0,High,Not Sensitive,1,3,Low,Smartphone,PayPal,2024-11-02,True,False,Wants-based,Express,10,11
+13-571-6506,25,Male,Middle,Divorced,Master's,High,muslyumovo,animal feed,365.37,6,Mixed,1,2,1.0,Low,Very Sensitive,1,5,Low,Smartphone,PayPal,2024-07-02,True,True,Wants-based,Express,7,7
+47-073-6440,21,Female,Middle,Divorced,Master's,High,taiyuan,mobile accessories,487.25,4,Online,3,2,1.0,High,Very Sensitive,0,4,High,Desktop,Cash,2024-10-08,False,False,Wants-based,Standard,1,10
+50-303-1693,29,Female,Middle,Married,High School,High,chatturat,baby products,187.22,10,Online,5,3,0.0,Medium,Very Sensitive,1,4,Low,Desktop,Credit Card,2024-06-04,False,False,Wants-based,Standard,4,6
+69-157-9577,41,Male,High,Divorced,Master's,High,paisha,toys & games,396.82,7,Mixed,3,4,1.0,High,Somewhat Sensitive,1,9,High,Desktop,Credit Card,2024-08-13,True,True,Need-based,No Preference,9,8
+09-513-4923,38,Genderfluid,High,Divorced,Master's,High,kadugadung,travel & leisure (flights,246.74,10,Online,2,3,0.0,Medium,Not Sensitive,1,6,High,Desktop,PayPal,2024-03-27,False,False,Need-based,Express,8,3
+82-975-8569,26,Male,High,Widowed,Bachelor's,High,paris 15,luxury goods,128.74,12,Mixed,5,1,1.0,Medium,Somewhat Sensitive,1,8,High,Desktop,PayPal,2024-01-06,False,True,Planned,Standard,1,1
+70-774-7728,41,Female,Middle,Widowed,Master's,Middle,dualing,toys & games,339.63,2,In-Store,3,3,2.0,Medium,Very Sensitive,2,1,Low,Tablet,PayPal,2024-08-26,True,False,Impulsive,No Preference,6,8
+13-015-8097,46,Female,High,Single,Bachelor's,High,adelaide,sports & outdoors,223.58,11,Mixed,4,3,0.0,High,Very Sensitive,0,6,High,Tablet,PayPal,2024-05-20,False,False,Impulsive,No Preference,11,5
+68-391-7279,39,Genderqueer,High,Widowed,Bachelor's,Middle,pingshi,gardening & outdoors,446.92,5,Mixed,1,1,1.0,Medium,Very Sensitive,2,6,High,Smartphone,PayPal,2024-07-19,True,False,Planned,Express,10,7
+28-764-3337,43,Male,Middle,Divorced,Bachelor's,Middle,renshan,electronics,175.65,11,Mixed,4,3,2.0,Low,Not Sensitive,1,7,High,Tablet,Other,2024-12-08,False,True,Wants-based,Express,8,12
+00-285-9607,44,Genderfluid,Middle,Married,Bachelor's,Middle,sobinka,clothing,491.49,10,Mixed,1,1,0.0,Low,Somewhat Sensitive,2,7,High,Desktop,PayPal,2024-05-28,False,False,Planned,Standard,1,5
+04-832-3559,26,Male,Middle,Widowed,Bachelor's,Middle,narol,beauty & personal care,88.4,5,In-Store,5,2,0.0,Medium,Not Sensitive,0,4,Medium,Desktop,Cash,2024-05-26,True,False,Need-based,No Preference,4,5
+27-613-5005,29,Male,Middle,Widowed,Master's,High,fresno,office supplies,430.9,8,Online,4,5,1.0,High,Not Sensitive,0,6,High,Tablet,Credit Card,2024-06-06,False,False,Wants-based,Standard,11,6
+49-825-3438,50,Male,High,Widowed,High School,High,vabalninkas,mobile accessories,435.23,2,In-Store,2,4,0.0,High,Somewhat Sensitive,2,2,Medium,Smartphone,Cash,2024-02-27,False,True,Impulsive,Express,13,2
+31-783-9785,19,Female,High,Divorced,Master's,Middle,jambuwerkrajan,toys & games,218.65,3,Online,4,2,2.0,Low,Very Sensitive,0,9,Medium,Smartphone,Credit Card,2024-07-17,True,True,Impulsive,Standard,4,7
+58-059-8187,27,Male,High,Widowed,High School,Middle,ozubulu,health supplements,207.66,10,In-Store,2,3,1.0,High,Very Sensitive,2,2,Medium,Desktop,Other,2024-07-08,False,True,Wants-based,Standard,8,7
+74-882-6648,34,Female,High,Married,High School,High,nakhchivan,arts & crafts,141.09,7,In-Store,3,4,0.0,High,Very Sensitive,2,3,High,Desktop,Debit Card,2024-06-19,False,True,Wants-based,Express,1,6
+03-180-9200,39,Male,High,Divorced,Bachelor's,Middle,curumaní,packages),142.7,6,In-Store,3,2,1.0,High,Very Sensitive,0,4,High,Desktop,Credit Card,2024-05-17,False,True,Impulsive,No Preference,11,5
+46-578-1425,44,Male,High,Divorced,Master's,High,praia,animal feed,64.09,10,Online,5,5,0.0,High,Somewhat Sensitive,0,6,Low,Desktop,Credit Card,2024-10-20,True,False,Need-based,Express,7,10
+13-588-5783,20,Female,Middle,Married,High School,Middle,são cristóvão,toys & games,126.26,2,Online,4,5,1.0,High,Somewhat Sensitive,1,6,High,Smartphone,Debit Card,2024-09-19,True,False,Planned,Standard,13,9
+25-085-7917,42,Female,Middle,Single,High School,High,pallisa,hotels,195.05,5,In-Store,2,1,2.0,Medium,Not Sensitive,0,10,High,Smartphone,Other,2024-05-21,True,False,Impulsive,No Preference,11,5
+66-085-1226,22,Female,Middle,Married,Master's,High,san pascual,groceries,432.84,7,Mixed,4,5,2.0,High,Very Sensitive,0,1,High,Tablet,Debit Card,2024-02-05,False,False,Wants-based,No Preference,4,2
+37-037-1765,30,Male,High,Married,Bachelor's,Middle,‘aşīrah ash shamālīyah,jewelry & accessories,404.12,6,In-Store,1,3,1.0,High,Very Sensitive,0,4,Low,Smartphone,Debit Card,2024-02-29,False,False,Impulsive,Express,11,2
+48-630-6410,39,Male,High,Divorced,Master's,High,dom pedrito,groceries,438.26,10,In-Store,3,4,1.0,High,Somewhat Sensitive,1,3,Medium,Smartphone,Debit Card,2024-07-04,True,False,Planned,Express,10,7
+50-471-0212,19,Female,High,Single,Bachelor's,High,san sebastián de yalí,jewelry & accessories,233.02,4,Mixed,3,3,1.0,Medium,Not Sensitive,0,3,Medium,Smartphone,Cash,2024-10-29,False,False,Impulsive,Standard,8,10
+48-642-5768,26,Female,Middle,Widowed,Bachelor's,Middle,shchëkino,packages),273.41,7,Online,3,5,2.0,Low,Very Sensitive,0,9,Medium,Tablet,Other,2024-10-17,True,False,Planned,Standard,2,10
+15-152-9751,21,Female,High,Married,High School,Middle,turkestan,furniture,338.96,10,Online,1,4,2.0,High,Somewhat Sensitive,1,9,High,Desktop,Debit Card,2024-11-04,True,True,Wants-based,Standard,4,11
+23-451-9920,37,Male,Middle,Divorced,Master's,High,rzeczenica,luxury goods,75.91,12,Mixed,3,5,2.0,Low,Very Sensitive,0,6,High,Desktop,PayPal,2024-11-21,True,True,Planned,No Preference,1,11
+09-775-4058,23,Male,High,Married,High School,High,perzów,mobile accessories,425.21,12,Online,2,4,2.0,Low,Somewhat Sensitive,0,4,High,Desktop,Other,2024-03-25,True,True,Planned,Express,12,3
+43-595-0966,46,Male,Middle,Married,Master's,Middle,sabon gari-nangere,software & apps,268.8,2,In-Store,1,3,0.0,High,Very Sensitive,1,7,High,Desktop,Debit Card,2024-04-20,False,False,Need-based,Standard,12,4
+56-592-0089,35,Female,Middle,Divorced,Master's,High,hengshui,health care,170.71,10,Mixed,5,3,0.0,Low,Somewhat Sensitive,1,9,Low,Desktop,Credit Card,2024-04-14,True,True,Planned,No Preference,7,4
+29-374-1297,33,Non-binary,Middle,Widowed,High School,Middle,nantes,animal feed,444.05,10,Online,5,4,0.0,Low,Not Sensitive,1,8,Medium,Desktop,PayPal,2024-06-04,True,True,Wants-based,Standard,8,6
+80-728-6133,47,Male,Middle,Divorced,High School,Middle,tamorot,gardening & outdoors,255.1,5,Mixed,5,1,2.0,High,Very Sensitive,1,1,Low,Desktop,PayPal,2024-01-28,True,False,Planned,No Preference,14,1
+58-502-7490,32,Male,High,Widowed,Bachelor's,High,sinchao,health supplements,236.44,6,Mixed,4,4,0.0,Medium,Very Sensitive,2,2,High,Smartphone,PayPal,2024-05-15,False,False,Impulsive,Standard,6,5
+23-537-0742,20,Male,Middle,Widowed,Bachelor's,High,anding,furniture,201.69,11,Mixed,4,5,0.0,High,Very Sensitive,2,8,Low,Tablet,Other,2024-07-19,True,False,Planned,No Preference,3,7
+22-483-3115,37,Female,High,Single,Bachelor's,Middle,rukem,arts & crafts,390.51,6,Online,3,2,0.0,Medium,Very Sensitive,0,2,High,Desktop,Cash,2024-04-15,False,False,Wants-based,Express,6,4
+57-372-5969,35,Non-binary,High,Divorced,Master's,High,bogovarovo,clothing,442.29,9,Mixed,1,2,0.0,Medium,Somewhat Sensitive,1,2,Low,Tablet,PayPal,2024-09-11,False,False,Planned,Express,13,9
+37-283-9076,18,Female,Middle,Single,High School,High,valbo,furniture,89.6,7,In-Store,5,3,2.0,High,Not Sensitive,1,5,Low,Desktop,Cash,2024-03-10,False,False,Planned,Standard,8,3
+39-075-3518,27,Male,Middle,Widowed,High School,High,jaguaruana,sports & outdoors,166.74,6,Mixed,2,5,0.0,High,Not Sensitive,0,6,Low,Desktop,Other,2024-01-14,False,False,Impulsive,No Preference,1,1
+84-315-7189,29,Female,High,Married,Bachelor's,Middle,ţāqchah khānah,mobile accessories,299.28,12,Mixed,4,5,1.0,High,Somewhat Sensitive,0,9,High,Smartphone,Debit Card,2024-05-29,False,False,Wants-based,Standard,3,5
+75-964-5589,24,Male,High,Widowed,Master's,High,lipovci,sports & outdoors,404.57,5,Mixed,4,3,0.0,Medium,Not Sensitive,2,7,High,Smartphone,Debit Card,2024-08-31,False,True,Need-based,Express,14,8
+06-594-3417,27,Male,High,Single,Bachelor's,High,panagyurishte,software & apps,344.81,10,In-Store,3,1,2.0,Low,Somewhat Sensitive,1,9,High,Desktop,Other,2024-12-23,True,True,Wants-based,Express,14,12
+08-297-3351,34,Male,High,Single,Master's,High,thị trấn than uyên,health care,217.84,10,Online,2,2,2.0,High,Very Sensitive,0,8,High,Tablet,Cash,2024-01-16,True,True,Wants-based,Standard,11,1
+05-546-5128,21,Male,Middle,Divorced,Bachelor's,Middle,clichy,sports & outdoors,445.34,9,In-Store,5,2,1.0,Low,Somewhat Sensitive,1,3,High,Tablet,Cash,2024-03-04,True,True,Impulsive,No Preference,3,3
+79-759-6726,18,Male,High,Widowed,High School,High,kłoczew,home appliances,151.73,3,In-Store,2,4,1.0,Medium,Very Sensitive,1,3,High,Smartphone,Other,2024-09-24,False,True,Wants-based,Express,11,9
+12-851-1771,50,Bigender,High,Married,High School,High,zhukovo,electronics,123.73,9,Online,1,4,0.0,High,Not Sensitive,2,5,High,Smartphone,Credit Card,2024-10-07,False,True,Need-based,No Preference,10,10
+79-960-1714,31,Male,Middle,Single,Master's,High,nyköping,travel & leisure (flights,370.54,2,In-Store,3,3,0.0,Low,Very Sensitive,1,9,Low,Smartphone,Credit Card,2024-03-25,True,False,Impulsive,No Preference,7,3
+30-417-6981,45,Male,High,Married,Master's,High,jianmin,baby products,152.87,3,In-Store,1,5,2.0,High,Very Sensitive,1,8,High,Tablet,Debit Card,2024-08-20,False,False,Impulsive,Express,11,8
+91-532-5399,29,Male,Middle,Single,Master's,Middle,bucaramanga,health supplements,295.75,4,Mixed,1,1,0.0,High,Somewhat Sensitive,1,10,Low,Tablet,Credit Card,2024-12-07,True,True,Need-based,Standard,8,12
+89-997-9041,36,Male,High,Widowed,High School,Middle,kudanding,office supplies,358.11,11,Mixed,5,1,0.0,High,Very Sensitive,0,3,High,Desktop,Credit Card,2024-09-03,False,False,Need-based,Standard,11,9
+26-235-6745,27,Female,High,Widowed,Master's,High,kyoto,jewelry & accessories,63.6,12,Mixed,5,1,0.0,High,Not Sensitive,2,1,High,Desktop,PayPal,2024-02-09,False,True,Wants-based,No Preference,6,2
+99-080-9462,24,Male,High,Single,High School,Middle,saraburi,books,419.53,3,Mixed,1,5,2.0,High,Not Sensitive,2,10,Medium,Tablet,Other,2024-03-27,False,False,Wants-based,Express,6,3
+87-056-8987,49,Agender,High,Widowed,High School,Middle,negeriagung,groceries,491.92,10,In-Store,5,3,0.0,Medium,Very Sensitive,1,1,Low,Desktop,Credit Card,2024-12-29,False,False,Wants-based,Standard,2,12
+06-160-8063,21,Bigender,Middle,Divorced,High School,High,latacunga,sports & outdoors,114.44,4,Online,5,3,2.0,Low,Not Sensitive,1,9,High,Desktop,Credit Card,2024-10-20,False,False,Planned,Express,1,10
+73-434-2308,19,Female,Middle,Married,Master's,High,guanzhou,mobile accessories,388.82,10,Mixed,2,3,0.0,Low,Very Sensitive,0,8,Low,Desktop,Other,2024-09-03,False,False,Need-based,No Preference,6,9
+84-260-6464,23,Female,Middle,Married,Bachelor's,High,tabuc pontevedra,mobile accessories,58.32,7,In-Store,1,5,0.0,Low,Not Sensitive,1,6,Low,Smartphone,PayPal,2024-03-13,True,True,Need-based,Standard,8,3
+00-149-4481,28,Female,High,Divorced,Master's,High,kabale,groceries,464.76,2,Mixed,5,1,0.0,Low,Very Sensitive,0,3,Low,Desktop,Debit Card,2024-02-04,False,True,Need-based,No Preference,3,2
+05-710-6109,27,Female,High,Divorced,Master's,High,malveira,home appliances,116.92,7,Mixed,2,3,2.0,High,Very Sensitive,2,3,Low,Desktop,Debit Card,2024-03-31,True,False,Impulsive,No Preference,14,3
+84-724-8407,47,Female,High,Divorced,Bachelor's,Middle,veiga,jewelry & accessories,396.76,8,Online,3,3,1.0,High,Very Sensitive,2,4,High,Tablet,Cash,2024-07-17,True,True,Planned,Express,8,7
+45-795-1873,20,Agender,High,Widowed,Master's,Middle,jagistay,packages),393.35,7,Mixed,3,4,2.0,High,Not Sensitive,0,4,High,Tablet,Credit Card,2024-06-16,True,True,Need-based,No Preference,12,6
+06-647-3248,26,Female,High,Single,Master's,High,yuannan,electronics,114.03,7,Mixed,4,3,0.0,Medium,Not Sensitive,1,10,High,Tablet,Credit Card,2024-04-13,True,True,Planned,No Preference,6,4
+06-767-5206,49,Male,High,Single,Bachelor's,Middle,mount darwin,health supplements,109.97,4,In-Store,4,4,1.0,High,Very Sensitive,1,5,High,Tablet,Credit Card,2024-08-12,True,False,Wants-based,No Preference,1,8
+94-288-4423,39,Female,High,Widowed,Master's,High,qal‘eh-ye khvājeh,beauty & personal care,310.23,12,In-Store,1,4,0.0,High,Somewhat Sensitive,0,6,High,Desktop,PayPal,2024-12-17,True,False,Impulsive,Express,3,12
+49-891-9711,22,Male,Middle,Divorced,Master's,Middle,veiga,travel & leisure (flights,383.13,3,Mixed,4,5,0.0,Medium,Not Sensitive,2,6,High,Desktop,Cash,2024-09-25,False,False,Need-based,No Preference,7,9
+08-806-0588,25,Male,High,Single,High School,Middle,al qarārah,health supplements,434.86,11,In-Store,2,5,2.0,High,Somewhat Sensitive,0,4,Medium,Smartphone,Other,2024-06-24,True,False,Impulsive,Express,11,6
+94-746-2001,30,Female,Middle,Married,Bachelor's,Middle,fandriana,office supplies,489.1,9,Mixed,3,4,1.0,Low,Somewhat Sensitive,2,4,Medium,Smartphone,Credit Card,2024-11-18,True,False,Need-based,Standard,13,11
+38-943-5744,19,Polygender,High,Married,Bachelor's,High,carregueira,jewelry & accessories,288.15,3,Online,1,4,1.0,High,Somewhat Sensitive,1,4,Medium,Tablet,Cash,2024-08-06,True,False,Impulsive,Standard,13,8
+98-535-8497,35,Male,High,Divorced,Master's,Middle,lincheng,clothing,105.87,12,Mixed,3,2,1.0,Low,Not Sensitive,1,1,Medium,Tablet,Cash,2024-09-15,False,False,Planned,Express,4,9
+33-243-8793,45,Male,Middle,Widowed,High School,High,semenivka,luxury goods,163.4,3,In-Store,3,5,1.0,High,Somewhat Sensitive,2,10,High,Desktop,Cash,2024-07-08,True,False,Planned,Standard,7,7
+99-581-5577,20,Male,High,Single,High School,High,yläne,gardening & outdoors,422.92,6,Mixed,4,1,2.0,High,Somewhat Sensitive,0,6,Low,Desktop,Debit Card,2024-10-17,False,True,Planned,No Preference,6,10
+64-180-2404,48,Male,Middle,Divorced,High School,High,cendagah,gardening & outdoors,361.48,10,Online,1,4,1.0,Medium,Somewhat Sensitive,2,9,High,Tablet,Cash,2024-06-16,True,True,Wants-based,Express,13,6
+73-097-0986,23,Male,Middle,Single,Master's,High,fīrūzābād,hotels,270.82,2,In-Store,4,2,0.0,High,Somewhat Sensitive,1,8,Low,Tablet,Other,2024-10-30,True,False,Wants-based,Standard,13,10
+88-051-0567,49,Female,High,Widowed,High School,High,trondheim,toys & games,372.26,11,In-Store,1,5,2.0,High,Very Sensitive,1,8,High,Smartphone,PayPal,2024-08-13,False,True,Wants-based,Express,6,8
+44-715-9594,23,Female,Middle,Widowed,Bachelor's,High,yakovlevo,electronics,208.59,3,Mixed,1,1,2.0,Medium,Somewhat Sensitive,0,4,High,Desktop,PayPal,2024-09-03,True,False,Impulsive,Express,1,9
+84-188-6577,39,Male,Middle,Widowed,High School,High,katav-ivanovsk,gardening & outdoors,163.22,8,Online,5,3,0.0,High,Somewhat Sensitive,1,3,High,Smartphone,PayPal,2024-07-01,False,True,Wants-based,No Preference,8,7
+19-116-4723,45,Male,High,Married,High School,High,voznesenskoye,animal feed,364.98,7,In-Store,4,1,0.0,Low,Very Sensitive,0,1,High,Desktop,Cash,2024-05-11,True,False,Wants-based,Standard,8,5
+21-783-9242,31,Genderqueer,High,Divorced,Master's,High,voskhod,groceries,142.43,3,In-Store,2,5,2.0,High,Very Sensitive,1,9,High,Desktop,PayPal,2024-09-28,True,False,Planned,Express,8,9
+95-528-2313,19,Female,Middle,Married,Bachelor's,High,gudja,electronics,449.72,3,Mixed,3,3,0.0,High,Somewhat Sensitive,1,9,High,Smartphone,Other,2024-02-18,True,True,Wants-based,Express,3,2
+94-682-4886,27,Male,Middle,Single,Bachelor's,High,gawul,gardening & outdoors,241.56,12,Mixed,3,2,0.0,High,Not Sensitive,0,5,High,Tablet,PayPal,2024-11-28,True,False,Need-based,Express,2,11
+55-944-9669,32,Bigender,Middle,Divorced,Master's,High,sobeok,clothing,249.73,5,Mixed,1,4,2.0,Low,Very Sensitive,1,4,Low,Desktop,Cash,2024-11-15,True,False,Wants-based,No Preference,1,11
+32-314-2958,24,Male,Middle,Married,Master's,High,nanhuang,home appliances,437.3,7,Mixed,2,4,0.0,High,Somewhat Sensitive,0,7,High,Tablet,Cash,2024-07-24,True,True,Impulsive,No Preference,1,7
+67-697-2331,22,Male,Middle,Married,Master's,High,tanudan,groceries,277.29,4,Mixed,1,4,1.0,High,Somewhat Sensitive,2,8,Low,Smartphone,Credit Card,2024-01-27,True,True,Wants-based,No Preference,4,1
+28-855-1639,46,Male,High,Single,High School,Middle,jiaozuo,electronics,445.93,6,Online,5,5,2.0,High,Somewhat Sensitive,2,4,High,Smartphone,Debit Card,2024-05-15,False,True,Need-based,No Preference,13,5
+38-069-8615,37,Female,Middle,Married,Bachelor's,Middle,takāb,software & apps,242.79,6,Mixed,2,4,0.0,High,Somewhat Sensitive,1,7,High,Smartphone,Other,2024-01-20,True,False,Impulsive,Express,7,1
+58-233-5963,34,Male,High,Single,Bachelor's,High,gualeguay,travel & leisure (flights,393.09,8,Online,5,3,2.0,Medium,Somewhat Sensitive,0,3,Medium,Tablet,Cash,2024-04-11,False,True,Planned,Standard,1,4
+02-004-0620,32,Male,Middle,Single,Master's,High,lagoa seca,groceries,167.61,2,Online,3,5,1.0,High,Not Sensitive,2,2,Low,Desktop,Other,2024-11-10,True,False,Need-based,No Preference,13,11
+78-822-9328,44,Male,High,Divorced,High School,Middle,bugarama,gardening & outdoors,324.22,2,In-Store,4,2,0.0,High,Somewhat Sensitive,1,6,Medium,Desktop,PayPal,2024-04-18,False,False,Wants-based,Express,14,4
+73-359-1998,24,Female,Middle,Divorced,Bachelor's,Middle,dicamay,mobile accessories,159.3,11,Mixed,5,4,0.0,Medium,Somewhat Sensitive,0,6,High,Tablet,PayPal,2024-04-24,False,True,Impulsive,Express,2,4
+84-459-7736,22,Genderqueer,Middle,Widowed,Master's,Middle,xiluodu,luxury goods,324.39,5,Online,2,2,0.0,High,Very Sensitive,1,6,Medium,Desktop,PayPal,2024-11-19,True,False,Need-based,Express,1,11
+07-395-5818,37,Agender,High,Single,High School,High,ḩabābah,clothing,198.89,2,In-Store,2,2,0.0,High,Not Sensitive,0,4,Low,Tablet,Credit Card,2024-01-12,False,False,Impulsive,Standard,1,1
+07-560-6637,41,Female,Middle,Divorced,Master's,High,lobuk,clothing,287.18,7,In-Store,4,5,0.0,High,Not Sensitive,0,1,High,Tablet,Debit Card,2024-03-11,True,False,Planned,No Preference,8,3
+61-926-1691,32,Male,High,Divorced,High School,Middle,waiwukak,office supplies,162.24,7,In-Store,5,3,1.0,High,Very Sensitive,2,6,Low,Smartphone,PayPal,2024-10-11,False,False,Wants-based,Express,7,10
+68-129-1060,37,Female,High,Divorced,Bachelor's,High,abaeté,arts & crafts,92.97,6,In-Store,5,5,0.0,Medium,Very Sensitive,0,7,Low,Desktop,Other,2024-12-15,False,True,Impulsive,Standard,7,12
+04-052-5592,41,Male,Middle,Widowed,High School,Middle,xiaqiao,food & beverages,144.39,12,In-Store,5,3,2.0,High,Very Sensitive,0,4,Low,Desktop,Cash,2024-06-11,True,True,Impulsive,Standard,12,6
+41-215-6092,37,Female,High,Single,High School,High,zubūbah,books,253.37,12,In-Store,2,5,0.0,High,Very Sensitive,0,9,Low,Tablet,Credit Card,2024-05-08,False,True,Planned,Express,6,5
+89-833-7175,43,Male,Middle,Widowed,High School,High,kęsowo,animal feed,209.62,12,Mixed,1,2,1.0,Medium,Very Sensitive,0,7,Medium,Tablet,Other,2024-10-12,True,False,Planned,Standard,9,10
+08-117-9893,49,Male,High,Single,High School,Middle,colombo,baby products,411.62,6,Mixed,2,1,0.0,Medium,Somewhat Sensitive,2,7,Medium,Tablet,PayPal,2024-10-05,True,False,Wants-based,Express,12,10
+24-109-2173,27,Female,High,Single,Bachelor's,High,messíni,food & beverages,388.01,2,Online,1,5,1.0,High,Very Sensitive,1,2,High,Tablet,PayPal,2024-11-19,False,True,Wants-based,Standard,10,11
+79-939-2140,41,Male,Middle,Widowed,High School,High,yishui,health care,50.78,6,Online,5,1,1.0,Low,Somewhat Sensitive,1,8,High,Tablet,Debit Card,2024-01-12,False,True,Need-based,Standard,9,1
+95-999-0984,33,Male,High,Divorced,Bachelor's,Middle,nanyaojie,packages),159.82,2,In-Store,2,1,1.0,High,Very Sensitive,2,8,Medium,Tablet,Cash,2024-12-09,True,True,Planned,No Preference,10,12
+64-799-3174,46,Male,Middle,Divorced,Master's,Middle,buzen,travel & leisure (flights,79.43,3,In-Store,1,5,0.0,Medium,Somewhat Sensitive,2,7,High,Smartphone,PayPal,2024-01-15,False,False,Wants-based,No Preference,6,1
+27-018-2262,42,Female,Middle,Married,Bachelor's,Middle,bom jesus do itabapoana,travel & leisure (flights,131.36,4,In-Store,4,4,2.0,High,Somewhat Sensitive,1,6,High,Smartphone,Debit Card,2024-11-21,False,False,Wants-based,Express,3,11
+38-881-0766,27,Male,Middle,Widowed,High School,Middle,centenario,beauty & personal care,299.75,12,Mixed,2,5,0.3,Low,Very Sensitive,0,4,Low,Desktop,Credit Card,2024-07-05,False,True,Need-based,No Preference,7,7
+17-344-8603,29,Male,High,Divorced,Bachelor's,Middle,al jīzah,animal feed,319.38,9,In-Store,4,1,0.0,Low,Not Sensitive,1,6,High,Tablet,PayPal,2024-11-15,True,True,Need-based,No Preference,8,11
+51-387-9144,38,Male,High,Single,Master's,Middle,thị trấn cẩm thủy,electronics,476.48,8,Online,5,2,1.0,High,Somewhat Sensitive,2,10,High,Desktop,PayPal,2024-07-06,False,True,Impulsive,Express,3,7
+42-101-8525,21,Male,Middle,Widowed,Bachelor's,Middle,curahkalak tengah,gardening & outdoors,301.01,9,Mixed,2,1,2.0,High,Not Sensitive,2,8,Medium,Smartphone,Other,2024-08-23,False,True,Need-based,Express,13,8
+69-157-6752,18,Male,Middle,Single,Bachelor's,Middle,ebu,electronics,378.71,5,Online,4,1,2.0,Medium,Somewhat Sensitive,2,5,High,Desktop,Other,2024-08-30,True,True,Planned,Express,14,8
+27-843-5553,44,Non-binary,Middle,Single,Bachelor's,Middle,tío pujio,mobile accessories,314.32,6,Online,1,4,2.0,High,Very Sensitive,2,5,Low,Smartphone,Credit Card,2024-03-16,True,False,Impulsive,Standard,7,3
+04-468-5487,22,Male,Middle,Married,High School,High,créteil,office supplies,210.9,12,In-Store,2,1,2.0,High,Somewhat Sensitive,1,1,High,Tablet,Debit Card,2024-08-17,False,False,Impulsive,Standard,12,8
+08-584-8296,18,Female,Middle,Divorced,High School,High,shaxi,food & beverages,218.26,4,Mixed,3,1,2.0,Low,Very Sensitive,0,8,High,Smartphone,Debit Card,2024-02-27,False,False,Wants-based,Standard,12,2
+81-014-4502,24,Female,Middle,Widowed,Master's,Middle,kelīshād va sūdarjān,animal feed,424.18,5,Mixed,4,4,1.0,High,Not Sensitive,2,4,Medium,Smartphone,Debit Card,2024-02-14,False,True,Need-based,Express,5,2
+65-167-9819,28,Male,High,Divorced,High School,Middle,punta gorda,luxury goods,430.75,11,Online,1,3,1.0,Low,Somewhat Sensitive,0,8,High,Tablet,Credit Card,2024-06-24,True,False,Planned,No Preference,6,6
+19-925-2376,24,Male,High,Single,Bachelor's,Middle,segodim,mobile accessories,162.95,11,In-Store,1,2,2.0,High,Very Sensitive,1,8,Low,Desktop,Cash,2024-07-21,False,True,Impulsive,Express,14,7
+03-669-7519,40,Female,Middle,Married,Master's,High,yinying,health supplements,209.68,2,Online,3,1,1.0,High,Not Sensitive,0,1,Medium,Smartphone,Other,2024-06-30,False,True,Impulsive,Express,8,6
+00-520-4376,50,Male,High,Widowed,Bachelor's,Middle,harembo,beauty & personal care,97.97,2,In-Store,5,5,1.0,Low,Somewhat Sensitive,0,10,High,Desktop,Credit Card,2024-10-03,True,False,Planned,No Preference,1,10
+62-701-1037,49,Male,Middle,Widowed,Master's,High,lazarevac,books,192.51,9,Mixed,2,5,2.0,Medium,Very Sensitive,0,2,Medium,Smartphone,Credit Card,2024-08-23,True,False,Need-based,Standard,9,8
+87-806-4478,35,Male,Middle,Widowed,Master's,Middle,al jīzah,electronics,151.81,8,Online,3,4,0.0,Medium,Not Sensitive,1,10,High,Tablet,Debit Card,2024-01-13,False,False,Planned,No Preference,1,1
+04-809-8989,25,Female,High,Married,High School,Middle,zhongcun,furniture,239.28,8,Online,1,4,1.0,Medium,Somewhat Sensitive,2,5,Medium,Tablet,Other,2024-11-08,False,True,Impulsive,No Preference,10,11
+39-867-1989,40,Female,High,Widowed,High School,High,gaopeng,mobile accessories,306.17,4,In-Store,3,5,1.0,Medium,Somewhat Sensitive,0,6,Medium,Tablet,PayPal,2024-01-29,False,True,Wants-based,Express,8,1
+45-584-7333,40,Female,High,Widowed,Master's,High,tabonok,electronics,370.38,11,In-Store,1,2,1.0,High,Not Sensitive,1,1,High,Desktop,Other,2024-03-04,True,True,Wants-based,No Preference,9,3
+85-885-6579,50,Male,Middle,Single,Bachelor's,Middle,tirana,arts & crafts,346.58,6,Mixed,5,1,1.0,High,Somewhat Sensitive,0,9,Low,Tablet,Other,2024-06-03,False,False,Impulsive,Express,7,6
+65-457-2840,24,Male,Middle,Single,High School,Middle,maralal,software & apps,292.64,5,In-Store,1,1,1.0,High,Somewhat Sensitive,2,10,Medium,Tablet,Credit Card,2024-12-06,True,False,Wants-based,Standard,1,12
+82-726-1255,30,Female,Middle,Married,Bachelor's,High,xinjiang,travel & leisure (flights,102.91,12,Mixed,2,1,1.0,Medium,Very Sensitive,1,10,High,Desktop,PayPal,2024-03-26,True,False,Impulsive,Express,13,3
+90-602-3583,32,Female,High,Widowed,Bachelor's,Middle,mocho,home appliances,283.78,4,Mixed,2,4,1.2,High,Somewhat Sensitive,0,6,High,Smartphone,Debit Card,2024-08-09,True,False,Need-based,Express,10,8
+02-711-1034,48,Female,High,Widowed,High School,Middle,likhoy,beauty & personal care,51.44,2,In-Store,1,3,2.0,High,Not Sensitive,0,1,High,Tablet,Other,2024-05-17,True,False,Planned,No Preference,5,5
+27-347-7437,44,Female,High,Married,Bachelor's,High,mineiros,luxury goods,405.7,12,Online,1,3,1.0,Low,Very Sensitive,2,10,Low,Tablet,Credit Card,2024-02-17,True,True,Wants-based,Standard,14,2
+95-675-7816,19,Female,High,Widowed,Master's,Middle,noisy-le-grand,groceries,311.74,11,Mixed,1,4,2.0,Low,Somewhat Sensitive,2,10,Medium,Smartphone,PayPal,2024-01-17,True,False,Impulsive,Express,11,1
+87-418-1400,39,Male,Middle,Widowed,Bachelor's,High,taoyuan,clothing,293.43,9,In-Store,4,4,1.0,Medium,Very Sensitive,0,5,High,Desktop,Cash,2024-07-05,False,True,Need-based,Standard,7,7
+73-991-0066,35,Female,High,Single,Bachelor's,Middle,san marcos de colón,baby products,418.51,6,Online,4,4,2.0,Low,Somewhat Sensitive,2,2,High,Desktop,Credit Card,2024-05-01,False,True,Need-based,Standard,3,5
+62-273-8089,39,Male,Middle,Single,Master's,Middle,pokrovka,health care,85.03,9,In-Store,5,4,1.0,Medium,Not Sensitive,0,9,High,Smartphone,Credit Card,2024-10-06,True,True,Wants-based,Express,8,10
+51-220-3072,31,Male,Middle,Married,Master's,High,shuntian,mobile accessories,164.94,4,In-Store,4,4,2.0,High,Somewhat Sensitive,2,2,Low,Desktop,PayPal,2024-07-18,True,True,Wants-based,Express,6,7
+17-648-0171,38,Female,High,Widowed,Bachelor's,Middle,joão câmara,groceries,89.32,11,Online,1,1,0.3,Low,Somewhat Sensitive,1,3,High,Desktop,Other,2024-04-23,True,False,Wants-based,No Preference,12,4
+11-975-9054,33,Male,Middle,Married,High School,High,cunha,clothing,388.26,2,Mixed,3,1,1.0,High,Not Sensitive,0,7,High,Smartphone,Credit Card,2024-04-02,False,False,Planned,No Preference,5,4
+75-518-2831,33,Male,Middle,Divorced,Master's,Middle,fengyi,jewelry & accessories,106.69,5,Online,3,4,1.3,Medium,Very Sensitive,2,10,High,Desktop,PayPal,2024-09-20,False,True,Wants-based,Standard,14,9
+13-297-9777,42,Agender,Middle,Married,Bachelor's,High,myshkin,packages),301.16,10,Online,4,3,2.0,High,Very Sensitive,2,9,Medium,Tablet,Cash,2024-07-26,False,False,Need-based,Standard,1,7
+81-604-7906,49,Male,Middle,Divorced,High School,High,tewulike,hotels,61.71,6,Mixed,2,5,1.0,Low,Very Sensitive,2,7,Low,Tablet,Cash,2024-10-03,False,False,Impulsive,No Preference,12,10
+87-518-0375,46,Non-binary,Middle,Divorced,High School,High,bistrinci,sports & outdoors,83.33,11,In-Store,1,5,1.0,Medium,Very Sensitive,1,6,Low,Desktop,Debit Card,2024-02-27,True,True,Planned,Express,1,2
+53-437-2629,42,Male,High,Single,Bachelor's,Middle,chenguang,books,411.81,4,Mixed,1,3,1.0,High,Somewhat Sensitive,1,1,High,Smartphone,Cash,2024-04-08,True,True,Planned,Standard,1,4
+46-681-0764,44,Female,Middle,Married,Master's,High,muara,luxury goods,114.93,3,In-Store,4,3,1.0,High,Somewhat Sensitive,0,4,High,Desktop,Other,2024-08-23,True,True,Impulsive,Standard,4,8
+43-990-6454,33,Female,High,Divorced,Master's,Middle,qorveh,jewelry & accessories,438.42,11,Online,3,2,2.0,Medium,Very Sensitive,0,4,Low,Tablet,Cash,2024-09-10,True,False,Planned,Express,4,9
+55-570-3804,36,Male,Middle,Widowed,Master's,Middle,bom despacho,luxury goods,189.97,2,In-Store,2,3,1.0,High,Somewhat Sensitive,0,3,Medium,Smartphone,Credit Card,2024-03-06,True,False,Need-based,Standard,8,3
+29-067-4901,35,Male,High,Divorced,Master's,Middle,arhust,health supplements,227.03,12,Online,2,2,0.0,High,Very Sensitive,2,10,Low,Desktop,PayPal,2024-07-07,True,True,Planned,Standard,2,7
+93-957-6269,26,Male,High,Divorced,Bachelor's,Middle,thaton,home appliances,278.49,4,Mixed,5,5,0.0,Low,Somewhat Sensitive,1,5,Low,Smartphone,Credit Card,2024-09-08,True,True,Need-based,Express,8,9
+81-225-6647,43,Female,High,Widowed,Bachelor's,High,changbai,animal feed,120.56,5,Online,4,3,2.0,High,Not Sensitive,2,7,Low,Tablet,Debit Card,2024-06-03,False,False,Need-based,Express,7,6
+64-706-7841,25,Male,High,Divorced,Bachelor's,Middle,kragan,gardening & outdoors,320.94,11,Online,3,3,2.0,High,Not Sensitive,2,10,High,Smartphone,Cash,2024-11-08,False,False,Impulsive,No Preference,10,11
+47-178-9529,37,Female,High,Divorced,Master's,Middle,bida,jewelry & accessories,217.72,3,In-Store,4,4,2.0,Medium,Not Sensitive,1,4,High,Tablet,Debit Card,2024-10-16,False,True,Wants-based,No Preference,14,10
+63-808-3641,25,Male,High,Widowed,Bachelor's,Middle,pointe michel,home appliances,222.61,3,Online,1,2,1.0,Medium,Very Sensitive,1,1,High,Desktop,PayPal,2024-07-03,False,True,Need-based,Standard,3,7
+85-738-8909,40,Female,Middle,Divorced,High School,Middle,juyuan,beauty & personal care,102.73,3,Mixed,4,5,0.3,High,Not Sensitive,2,5,High,Tablet,Debit Card,2024-07-18,False,False,Wants-based,Express,14,7
+40-224-1057,40,Female,Middle,Married,Bachelor's,High,sabugo,sports & outdoors,426.87,2,In-Store,4,2,2.0,High,Not Sensitive,0,4,Medium,Smartphone,Debit Card,2024-03-14,False,False,Wants-based,No Preference,3,3
+24-853-1635,20,Female,Middle,Widowed,High School,Middle,huangjin,jewelry & accessories,473.28,5,Online,5,5,1.0,Medium,Very Sensitive,1,9,High,Smartphone,Cash,2024-12-09,False,False,Need-based,Standard,13,12
+61-627-1822,39,Male,High,Widowed,Bachelor's,High,huquan,jewelry & accessories,446.03,9,In-Store,2,1,2.0,Low,Somewhat Sensitive,2,7,High,Tablet,Other,2024-06-26,True,True,Need-based,Express,12,6
+89-392-5002,19,Female,High,Single,Bachelor's,High,xinqiao,arts & crafts,287.95,3,Mixed,2,3,2.0,High,Very Sensitive,2,7,High,Tablet,PayPal,2024-11-12,True,True,Planned,Standard,11,11
+71-573-6085,31,Female,Middle,Widowed,Master's,High,trzemeszno,luxury goods,132.52,6,Mixed,1,2,0.0,Medium,Somewhat Sensitive,2,10,Low,Smartphone,Debit Card,2024-12-20,True,True,Impulsive,Express,12,12
+91-810-3612,36,Female,Middle,Married,Bachelor's,Middle,dashkawka,sports & outdoors,379.2,7,Online,5,1,0.0,Medium,Very Sensitive,2,2,High,Smartphone,Debit Card,2024-05-28,True,True,Need-based,No Preference,7,5
+07-323-0255,31,Genderfluid,Middle,Married,High School,High,sakura,groceries,447.53,4,Online,2,1,2.0,High,Somewhat Sensitive,1,6,High,Smartphone,PayPal,2024-10-13,True,True,Wants-based,No Preference,3,10
+81-054-5343,45,Female,High,Divorced,Bachelor's,Middle,lianghu,office supplies,138.44,4,Mixed,5,1,1.0,High,Very Sensitive,1,2,High,Smartphone,Cash,2024-02-22,False,True,Wants-based,Express,1,2
+14-854-9545,45,Agender,Middle,Single,High School,Middle,karabash,home appliances,440.62,8,Mixed,2,2,2.0,High,Very Sensitive,1,3,Medium,Tablet,Debit Card,2024-02-01,True,True,Need-based,Express,6,2
+52-150-4629,23,Female,High,Divorced,Master's,High,maomiaoji,sports & outdoors,145.98,4,In-Store,1,2,1.0,Low,Very Sensitive,2,5,High,Desktop,Other,2024-09-16,False,False,Need-based,No Preference,1,9
+48-918-4473,28,Male,Middle,Married,High School,High,pingtian,software & apps,405.66,11,Online,5,2,1.0,Medium,Somewhat Sensitive,1,3,High,Tablet,Cash,2024-04-27,True,False,Impulsive,Express,11,4
+06-764-5496,26,Female,High,Single,High School,Middle,tišina,clothing,419.98,7,In-Store,4,4,0.0,High,Very Sensitive,0,10,Medium,Desktop,PayPal,2024-04-28,True,True,Impulsive,No Preference,14,4
+67-036-4295,50,Female,Middle,Divorced,Master's,High,montceau-les-mines,arts & crafts,260.14,5,Online,3,2,1.0,High,Somewhat Sensitive,1,7,Low,Smartphone,Other,2024-09-01,True,True,Need-based,Standard,7,9
+35-880-9374,36,Female,Middle,Widowed,Bachelor's,High,karengan,arts & crafts,368.91,10,In-Store,1,3,2.0,High,Not Sensitive,2,10,High,Desktop,Debit Card,2024-03-21,False,False,Need-based,No Preference,7,3
+08-614-6177,32,Male,Middle,Widowed,Master's,Middle,sungai raya,home appliances,100.32,2,In-Store,5,1,1.0,Low,Very Sensitive,0,1,Medium,Tablet,Credit Card,2024-12-11,False,True,Planned,Express,8,12
+35-879-0014,34,Male,High,Married,Master's,Middle,zwedru,food & beverages,107.82,7,Mixed,5,3,2.0,High,Very Sensitive,2,10,Low,Smartphone,Credit Card,2024-12-04,False,True,Wants-based,No Preference,2,12
+91-570-2695,50,Male,Middle,Married,High School,Middle,ţahţā,baby products,83.88,11,Online,4,2,1.0,Medium,Not Sensitive,0,6,Low,Desktop,Other,2024-02-24,True,True,Planned,Express,4,2
+54-193-3526,24,Female,Middle,Widowed,Bachelor's,Middle,masaran,travel & leisure (flights,81.25,9,Online,1,2,1.0,Low,Very Sensitive,2,8,Medium,Desktop,Cash,2024-05-24,True,True,Planned,No Preference,10,5
+55-237-7991,49,Male,Middle,Widowed,Master's,High,huangtang,home appliances,125.8,12,In-Store,4,4,2.0,High,Somewhat Sensitive,0,8,High,Desktop,PayPal,2024-05-18,False,True,Planned,No Preference,1,5
+90-569-7391,18,Female,Middle,Single,Bachelor's,Middle,skoútari,health supplements,197.9,11,Mixed,2,4,2.0,Medium,Not Sensitive,1,4,Low,Desktop,Debit Card,2024-04-02,True,True,Wants-based,Standard,5,4
+88-395-8741,44,Male,High,Divorced,High School,Middle,jelat,travel & leisure (flights,299.09,8,In-Store,1,1,2.0,High,Very Sensitive,2,7,High,Tablet,Debit Card,2024-06-24,False,False,Impulsive,Standard,14,6
+06-638-0433,41,Male,High,Married,High School,Middle,doibang,travel & leisure (flights,79.3,10,Online,3,2,1.0,Low,Somewhat Sensitive,2,4,High,Smartphone,Debit Card,2024-09-03,False,False,Planned,No Preference,2,9
+84-208-7045,33,Male,High,Divorced,High School,High,kazimierz dolny,books,55.73,12,In-Store,4,3,0.3,Medium,Not Sensitive,1,3,High,Tablet,PayPal,2024-05-19,False,True,Need-based,Express,3,5
+71-568-0867,46,Male,High,Single,Bachelor's,High,margasari,software & apps,256.44,8,In-Store,4,1,2.0,High,Somewhat Sensitive,1,6,Medium,Tablet,Other,2024-08-04,False,False,Wants-based,Express,3,8
+18-925-1867,23,Female,High,Married,Bachelor's,High,garça,toys & games,337.21,12,Online,1,5,1.0,Low,Somewhat Sensitive,0,9,High,Smartphone,Debit Card,2024-10-24,True,True,Planned,Express,11,10
+69-394-1424,35,Female,High,Single,Master's,Middle,muff,software & apps,494.97,12,In-Store,5,4,2.0,Low,Not Sensitive,1,5,Low,Tablet,Debit Card,2024-08-16,False,False,Planned,No Preference,7,8
+91-695-8237,31,Female,Middle,Widowed,High School,High,kryva hora,arts & crafts,238.58,6,Online,3,2,2.0,Medium,Very Sensitive,2,9,Medium,Tablet,PayPal,2024-06-11,True,True,Wants-based,Standard,8,6
+68-458-0904,20,Female,High,Single,Bachelor's,High,pyra,sports & outdoors,131.9,8,Mixed,3,5,0.0,High,Not Sensitive,2,4,Medium,Tablet,Credit Card,2024-11-01,True,True,Planned,No Preference,4,11
+28-862-5550,49,Female,Middle,Married,Bachelor's,High,general lavalle,food & beverages,403.03,12,Mixed,1,5,1.0,Medium,Somewhat Sensitive,0,1,High,Tablet,Other,2024-08-22,True,True,Wants-based,Standard,2,8
+85-666-7449,26,Female,High,Widowed,Bachelor's,High,zhongzhang,health supplements,338.6,10,In-Store,1,3,2.0,Medium,Somewhat Sensitive,1,3,Medium,Desktop,Other,2024-08-24,False,False,Planned,No Preference,9,8
+30-987-7421,36,Male,Middle,Widowed,High School,High,estacion,furniture,365.38,11,Online,1,4,0.0,High,Somewhat Sensitive,0,9,Medium,Desktop,Cash,2024-08-01,False,False,Wants-based,Express,14,8
+39-107-6852,21,Male,Middle,Married,High School,High,xinglongchang,sports & outdoors,433.99,11,Mixed,3,2,1.0,High,Not Sensitive,0,2,High,Desktop,Credit Card,2024-02-09,False,False,Need-based,No Preference,8,2
+85-467-6564,35,Female,Middle,Widowed,High School,Middle,san nicolas,health care,495.95,5,In-Store,4,2,0.0,High,Very Sensitive,1,7,High,Smartphone,Other,2024-04-10,False,False,Planned,No Preference,6,4
+82-692-9306,41,Male,High,Married,High School,Middle,ropa,baby products,356.22,7,In-Store,2,5,0.0,Medium,Very Sensitive,1,7,High,Smartphone,Credit Card,2024-06-10,False,True,Planned,Express,6,6
+18-593-8611,22,Genderqueer,High,Single,High School,Middle,san diego,health supplements,156.4,7,In-Store,4,5,2.0,Low,Somewhat Sensitive,1,7,Low,Desktop,Credit Card,2024-11-07,False,True,Need-based,Standard,4,11
+93-093-0556,42,Male,Middle,Single,Master's,Middle,pan-an,sports & outdoors,454.36,3,In-Store,4,5,1.0,Low,Very Sensitive,1,8,Medium,Tablet,Cash,2024-09-16,True,False,Planned,No Preference,12,9
+59-080-5779,50,Male,High,Single,Bachelor's,High,shu,software & apps,486.07,11,Mixed,5,1,0.0,Medium,Somewhat Sensitive,2,6,High,Tablet,Credit Card,2024-01-16,False,False,Planned,Standard,12,1
+64-915-2968,30,Female,High,Divorced,High School,Middle,týn nad vltavou,packages),427.86,11,Mixed,4,3,1.0,Medium,Not Sensitive,0,6,Medium,Desktop,Debit Card,2024-03-03,True,True,Need-based,Express,8,3
+94-495-3402,49,Female,High,Divorced,Master's,High,mojogajeh,beauty & personal care,235.13,10,Online,5,4,1.0,Medium,Very Sensitive,2,3,High,Smartphone,Other,2024-03-29,True,False,Planned,No Preference,6,3
+84-458-6432,40,Female,Middle,Divorced,Bachelor's,Middle,mawu,groceries,361.27,4,Online,3,3,1.0,High,Not Sensitive,0,5,High,Tablet,Credit Card,2024-09-15,True,False,Need-based,Standard,2,9
+46-452-3822,38,Female,Middle,Single,Bachelor's,Middle,genting,furniture,195.83,10,Mixed,1,2,2.0,High,Not Sensitive,1,7,High,Desktop,Debit Card,2024-01-25,True,False,Need-based,No Preference,13,1
+54-877-5699,21,Male,High,Married,Master's,High,madan,sports & outdoors,340.31,10,Online,5,1,1.0,Low,Somewhat Sensitive,0,5,Low,Desktop,Other,2024-09-18,False,True,Impulsive,No Preference,14,9
+15-146-4456,40,Male,High,Divorced,Master's,High,hexiangqiao,animal feed,489.67,5,Mixed,5,5,1.0,High,Very Sensitive,1,5,Medium,Tablet,Debit Card,2024-12-21,False,False,Wants-based,Standard,11,12
+76-620-2994,26,Male,High,Divorced,Master's,Middle,na muen,mobile accessories,482.5,11,Mixed,1,1,1.0,High,Very Sensitive,2,1,High,Smartphone,Cash,2024-09-28,True,True,Need-based,No Preference,13,9
+60-834-3348,32,Female,Middle,Married,Master's,Middle,gafargaon,jewelry & accessories,433.14,10,In-Store,3,1,2.0,Medium,Not Sensitive,2,3,High,Tablet,Debit Card,2024-07-09,False,False,Impulsive,No Preference,5,7
+77-742-5663,47,Female,Middle,Widowed,High School,High,qingban,jewelry & accessories,375.7,6,Online,3,1,2.0,Low,Very Sensitive,2,10,Medium,Tablet,Other,2024-09-27,True,False,Wants-based,No Preference,10,9
+05-167-0833,21,Male,Middle,Single,Master's,Middle,labège,travel & leisure (flights,381.3,12,Online,2,1,1.0,High,Very Sensitive,0,4,Low,Desktop,Credit Card,2024-01-09,False,False,Planned,Express,7,1
+86-182-9556,34,Male,High,Widowed,High School,High,port elizabeth,electronics,210.21,4,Mixed,4,1,2.0,High,Very Sensitive,0,10,High,Desktop,PayPal,2024-07-05,False,True,Need-based,No Preference,14,7
+14-415-2802,29,Male,Middle,Widowed,Master's,High,sauri,health supplements,408.81,8,Mixed,5,4,2.0,Low,Very Sensitive,1,3,Medium,Desktop,Debit Card,2024-07-16,False,True,Wants-based,Express,12,7
+49-469-9163,20,Female,Middle,Divorced,Bachelor's,High,desakolot,jewelry & accessories,118.65,10,Mixed,1,3,0.0,Low,Very Sensitive,0,2,Low,Smartphone,Credit Card,2024-01-09,True,True,Impulsive,Standard,13,1
+67-937-6624,50,Male,High,Divorced,Bachelor's,Middle,huambo,software & apps,166.45,7,Mixed,5,2,2.0,Low,Very Sensitive,2,1,High,Smartphone,Cash,2024-08-13,True,False,Planned,Express,12,8
+91-761-9492,29,Female,Middle,Divorced,Master's,High,luoting,travel & leisure (flights,385.32,10,Online,1,1,1.0,Low,Very Sensitive,0,1,Medium,Smartphone,PayPal,2024-09-05,True,True,Impulsive,Standard,9,9
+19-184-7665,25,Non-binary,Middle,Married,Bachelor's,High,stepnogorsk,mobile accessories,293.99,10,Mixed,3,4,0.0,High,Somewhat Sensitive,2,7,High,Tablet,Credit Card,2024-09-29,False,True,Wants-based,No Preference,5,9
+19-383-9741,37,Male,Middle,Widowed,High School,Middle,zarechnyy,toys & games,161.41,9,Mixed,1,4,0.0,Low,Very Sensitive,1,8,High,Desktop,PayPal,2024-04-07,True,False,Impulsive,Standard,3,4
+15-625-4047,39,Male,Middle,Single,Master's,Middle,la unión,groceries,130.92,2,Online,1,2,1.0,High,Very Sensitive,2,2,High,Tablet,Cash,2024-12-18,True,True,Impulsive,No Preference,9,12
+81-820-4735,48,Female,Middle,Divorced,Bachelor's,High,banjar medura,toys & games,468.6,4,Mixed,3,4,2.0,Medium,Somewhat Sensitive,0,6,High,Desktop,PayPal,2024-06-14,False,True,Need-based,No Preference,2,6
+71-436-6908,47,Male,High,Divorced,Bachelor's,Middle,arnprior,toys & games,237.57,5,Online,3,3,0.0,Medium,Somewhat Sensitive,0,3,Medium,Smartphone,Cash,2024-04-25,True,True,Need-based,No Preference,11,4
+73-145-5784,50,Female,Middle,Divorced,High School,High,donglu,furniture,395.18,5,In-Store,2,2,1.0,High,Not Sensitive,0,5,High,Smartphone,Other,2024-07-20,True,True,Need-based,Standard,6,7
+50-637-1630,42,Polygender,High,Married,High School,Middle,inderka,electronics,427.94,12,Mixed,5,4,1.3,High,Not Sensitive,1,2,High,Smartphone,Other,2024-03-29,False,False,Impulsive,No Preference,10,3
+44-938-7475,28,Female,High,Single,Bachelor's,High,tochio-honchō,hotels,81.23,9,Mixed,2,5,2.0,High,Not Sensitive,1,10,Medium,Tablet,Cash,2024-03-26,False,True,Wants-based,Standard,6,3
+55-279-3045,23,Male,Middle,Single,High School,Middle,pasadena,hotels,257.43,5,Online,4,2,0.0,Low,Somewhat Sensitive,1,7,Low,Desktop,Other,2024-04-14,True,True,Need-based,Standard,13,4
+59-997-3903,42,Male,High,Divorced,High School,High,barishāl,arts & crafts,305.73,7,Mixed,2,5,1.0,Medium,Not Sensitive,2,8,Medium,Tablet,Cash,2024-12-14,True,False,Planned,Express,14,12
+12-029-9344,32,Male,High,Single,Bachelor's,High,kihurio,toys & games,249.82,10,In-Store,5,3,1.0,High,Not Sensitive,2,6,Medium,Tablet,PayPal,2024-08-12,True,False,Wants-based,No Preference,10,8
+41-130-2570,33,Male,Middle,Divorced,Bachelor's,High,oekero,animal feed,332.79,11,Online,3,5,2.0,High,Not Sensitive,2,1,High,Tablet,PayPal,2024-08-29,False,False,Wants-based,No Preference,4,8
+25-285-7453,32,Male,High,Single,Bachelor's,Middle,cluses,arts & crafts,78.9,3,In-Store,4,1,1.0,Low,Not Sensitive,0,1,Medium,Tablet,Debit Card,2024-09-07,False,True,Planned,Standard,10,9
+47-225-8686,29,Male,High,Widowed,High School,High,wrząsowice,health care,122.55,9,Mixed,2,4,0.3,Low,Not Sensitive,2,3,Medium,Desktop,Credit Card,2024-06-28,False,False,Impulsive,Express,4,6
+33-519-4214,25,Non-binary,High,Divorced,Bachelor's,Middle,hengfeng,mobile accessories,307.61,6,Mixed,1,1,0.0,Low,Somewhat Sensitive,0,9,Medium,Smartphone,PayPal,2024-09-12,True,True,Need-based,No Preference,10,9
+03-991-2098,41,Female,High,Divorced,Bachelor's,Middle,bor,software & apps,152.33,2,In-Store,1,5,1.0,High,Not Sensitive,1,6,High,Smartphone,Debit Card,2024-01-19,False,True,Impulsive,No Preference,8,1
+30-735-8744,24,Female,Middle,Divorced,Bachelor's,High,nawu,mobile accessories,465.07,8,Online,2,4,0.0,Medium,Not Sensitive,1,2,High,Desktop,Cash,2024-03-02,False,False,Wants-based,No Preference,8,3
+13-848-5757,32,Female,High,Single,Master's,Middle,longotea,sports & outdoors,498.23,10,Online,5,2,0.0,High,Very Sensitive,0,7,Medium,Smartphone,Other,2024-01-08,True,False,Planned,No Preference,9,1
+21-300-2001,41,Female,Middle,Widowed,High School,Middle,ḩabīl al jabr,luxury goods,491.18,3,Mixed,4,4,1.0,High,Very Sensitive,0,6,High,Smartphone,Cash,2024-08-27,False,False,Impulsive,No Preference,14,8
+38-587-1781,18,Male,Middle,Divorced,Bachelor's,Middle,gueset,health care,149.42,3,Mixed,1,1,2.0,Medium,Very Sensitive,0,6,High,Desktop,Cash,2024-01-03,True,False,Wants-based,Express,5,1
+66-557-1474,25,Male,Middle,Single,Master's,Middle,līkak,furniture,82.13,9,Online,5,1,0.0,Medium,Somewhat Sensitive,2,6,High,Tablet,Debit Card,2024-04-09,True,True,Need-based,Express,6,4
+03-422-8710,49,Male,Middle,Divorced,Bachelor's,High,yuanguping,sports & outdoors,425.18,4,Mixed,2,1,0.0,Medium,Very Sensitive,1,8,Medium,Tablet,PayPal,2024-03-19,True,False,Wants-based,Standard,10,3
+39-731-8532,39,Male,High,Married,Master's,Middle,colón,arts & crafts,176.12,8,Online,2,3,1.2,Medium,Somewhat Sensitive,1,10,Low,Desktop,Credit Card,2024-06-15,True,True,Impulsive,Standard,14,6
+80-830-3184,47,Female,High,Single,High School,Middle,lyon,jewelry & accessories,70.3,6,Online,3,5,0.0,High,Very Sensitive,1,8,Medium,Desktop,Cash,2024-03-03,True,True,Need-based,Standard,3,3
+97-505-8416,43,Male,Middle,Married,Bachelor's,Middle,chamical,luxury goods,319.39,7,Mixed,4,5,0.0,High,Very Sensitive,1,10,High,Desktop,Credit Card,2024-11-17,False,True,Planned,Standard,3,11
+98-585-4742,38,Female,High,Widowed,High School,High,ágios andréas,home appliances,113.51,11,Mixed,4,1,1.0,High,Not Sensitive,2,2,Low,Desktop,Credit Card,2024-02-14,True,True,Planned,Express,8,2
+51-302-9537,40,Female,High,Single,Bachelor's,Middle,cibeusi,animal feed,492.74,2,Mixed,1,5,2.0,Low,Very Sensitive,1,3,High,Tablet,Other,2024-02-29,True,False,Need-based,Express,13,2
+88-313-2633,33,Male,Middle,Divorced,Master's,Middle,itsandzéni,furniture,143.8,9,In-Store,2,2,2.0,Low,Somewhat Sensitive,0,7,High,Tablet,Debit Card,2024-02-22,True,False,Wants-based,No Preference,11,2
+61-286-0069,18,Agender,Middle,Widowed,Bachelor's,Middle,kosh-agach,arts & crafts,158.54,5,Online,2,1,1.0,Low,Not Sensitive,2,7,High,Smartphone,Debit Card,2024-03-31,False,False,Planned,Express,5,3
+35-907-0586,39,Female,High,Married,Bachelor's,High,kuafeu,furniture,213.39,6,Online,3,4,2.0,Medium,Not Sensitive,2,5,Medium,Desktop,Cash,2024-10-27,False,True,Planned,Standard,4,10
+30-522-1574,31,Male,Middle,Divorced,Bachelor's,High,xincheng,health supplements,127.18,2,In-Store,5,5,1.0,Medium,Somewhat Sensitive,0,2,Medium,Desktop,Debit Card,2024-12-21,False,False,Planned,Standard,4,12
+43-715-8777,27,Male,Middle,Divorced,Master's,High,minneapolis,luxury goods,476.63,9,In-Store,3,5,2.0,Medium,Not Sensitive,2,2,High,Desktop,Debit Card,2024-11-19,True,False,Impulsive,No Preference,1,11
+94-692-4313,31,Female,High,Single,Bachelor's,Middle,péfki,animal feed,56.02,3,Online,5,3,1.0,High,Very Sensitive,1,6,High,Desktop,PayPal,2024-09-13,False,True,Need-based,Standard,12,9
+96-915-4091,36,Female,High,Widowed,Bachelor's,Middle,ḩawallī,electronics,398.97,3,Online,2,3,1.0,High,Not Sensitive,2,3,High,Tablet,Debit Card,2024-09-26,False,False,Impulsive,No Preference,9,9
+67-073-5578,27,Female,Middle,Divorced,High School,Middle,são mateus do maranhão,groceries,53.45,6,Mixed,2,3,1.0,High,Somewhat Sensitive,1,9,High,Tablet,Debit Card,2024-07-14,False,False,Need-based,Standard,11,7
+27-010-9462,21,Agender,Middle,Married,Bachelor's,High,imielin,groceries,61.19,2,Mixed,4,5,1.0,High,Not Sensitive,2,6,High,Desktop,PayPal,2024-08-12,True,True,Wants-based,No Preference,3,8
+19-689-4556,50,Female,Middle,Married,High School,Middle,przeworsk,luxury goods,471.31,4,Mixed,1,5,2.0,High,Very Sensitive,0,8,High,Smartphone,Other,2024-12-17,False,True,Impulsive,Express,7,12
+53-143-6147,49,Female,High,Divorced,High School,High,amsterdam nieuw west,health care,179.19,10,In-Store,3,1,1.0,Low,Not Sensitive,2,7,High,Tablet,PayPal,2024-03-21,False,False,Impulsive,Express,12,3
+02-725-7664,43,Female,High,Divorced,High School,Middle,klishkivtsi,food & beverages,294.61,6,In-Store,2,1,0.0,High,Very Sensitive,0,2,High,Desktop,PayPal,2024-10-03,False,True,Wants-based,Express,4,10
+54-439-4748,35,Non-binary,High,Widowed,Bachelor's,High,borova,health care,375.45,6,Online,3,4,0.0,High,Not Sensitive,1,8,Medium,Smartphone,Other,2024-04-14,False,True,Impulsive,Express,1,4
+66-949-9895,21,Male,Middle,Widowed,Master's,High,vendargues,electronics,83.5,12,In-Store,2,4,0.0,High,Not Sensitive,2,7,Low,Smartphone,Cash,2024-01-25,True,True,Need-based,Standard,10,1
+20-648-1010,34,Male,High,Married,High School,Middle,zilang,home appliances,109.88,7,Online,4,4,1.0,Low,Very Sensitive,1,3,Medium,Smartphone,Credit Card,2024-01-05,False,True,Impulsive,Standard,11,1
+79-939-5393,21,Female,High,Married,High School,High,camalote,office supplies,182.54,11,Mixed,5,5,1.0,Medium,Somewhat Sensitive,1,1,High,Tablet,Cash,2024-08-21,False,False,Need-based,Standard,13,8
+89-249-8369,23,Female,High,Widowed,Bachelor's,High,julayjilah,furniture,465.48,3,Mixed,3,3,2.0,Medium,Very Sensitive,1,8,Medium,Tablet,Cash,2024-06-21,False,False,Wants-based,No Preference,1,6
+85-366-1482,31,Female,Middle,Married,High School,Middle,badajoz,health care,224.52,8,Mixed,3,3,2.0,Low,Not Sensitive,1,5,High,Desktop,Credit Card,2024-11-29,True,False,Impulsive,Express,1,11
+34-874-7357,21,Male,High,Widowed,Master's,Middle,fort wayne,beauty & personal care,281.37,12,Online,2,3,2.0,Low,Very Sensitive,0,2,Low,Smartphone,Debit Card,2024-01-02,False,True,Impulsive,Express,14,1
+11-820-5039,22,Female,Middle,Married,Bachelor's,Middle,galán,office supplies,125.68,2,Online,1,4,1.0,High,Not Sensitive,1,8,Medium,Smartphone,Debit Card,2024-06-21,True,False,Need-based,Express,9,6
+73-846-1423,38,Female,High,Single,High School,High,saint joseph,beauty & personal care,178.21,7,In-Store,1,5,2.0,Low,Somewhat Sensitive,2,8,High,Desktop,PayPal,2024-05-24,False,False,Planned,No Preference,9,5
+90-363-8040,27,Male,High,Divorced,Bachelor's,Middle,"hospitalet de llobregat, l'",health care,483.23,7,Online,2,4,2.0,Medium,Somewhat Sensitive,0,5,High,Smartphone,PayPal,2024-12-19,True,False,Impulsive,Express,9,12
+65-533-1660,18,Male,Middle,Married,Master's,High,palma de mallorca,home appliances,415.3,11,In-Store,4,2,1.0,Low,Very Sensitive,1,9,High,Tablet,PayPal,2024-09-25,False,True,Impulsive,Standard,2,9
+98-376-8787,36,Male,High,Married,Master's,Middle,pho duc,electronics,85.52,7,Mixed,1,5,0.0,Medium,Somewhat Sensitive,1,3,Low,Smartphone,Other,2024-10-31,False,True,Planned,No Preference,7,10
+18-938-9896,44,Female,Middle,Widowed,High School,High,łeba,packages),422.31,2,In-Store,3,4,1.0,Medium,Very Sensitive,0,6,High,Smartphone,Other,2024-08-09,True,True,Impulsive,No Preference,3,8
+04-829-7037,48,Bigender,High,Married,High School,High,yaguaraparo,arts & crafts,70.42,11,Online,4,5,1.0,High,Not Sensitive,2,7,Low,Desktop,Other,2024-10-01,False,True,Need-based,Express,14,10
+93-455-0576,23,Female,Middle,Widowed,Master's,Middle,novoorsk,toys & games,437.4,6,Mixed,1,4,1.0,High,Somewhat Sensitive,2,5,Low,Tablet,Credit Card,2024-06-16,False,False,Planned,Express,1,6
+84-637-9188,35,Male,Middle,Divorced,Bachelor's,Middle,wuyang,jewelry & accessories,207.11,4,Mixed,1,4,2.0,High,Not Sensitive,0,1,Low,Tablet,Other,2024-03-28,True,False,Need-based,No Preference,2,3
+81-111-7832,50,Female,High,Widowed,Bachelor's,Middle,pelasgía,animal feed,378.87,2,Online,5,2,2.0,High,Very Sensitive,2,2,Medium,Desktop,Debit Card,2024-06-16,True,False,Planned,No Preference,9,6
+77-401-8183,30,Female,High,Divorced,High School,High,phúc thọ,baby products,349.0,10,Mixed,3,5,1.0,Low,Not Sensitive,1,5,Low,Desktop,PayPal,2024-01-15,False,True,Planned,No Preference,10,1
+01-484-8220,38,Male,Middle,Married,Bachelor's,Middle,vsevolozhsk,hotels,330.27,3,In-Store,3,2,1.0,High,Not Sensitive,1,9,High,Smartphone,Other,2024-02-10,True,False,Impulsive,No Preference,9,2
+11-121-0709,42,Male,Middle,Married,Master's,Middle,kara suu,health supplements,410.29,10,Online,2,4,1.0,Low,Not Sensitive,2,4,High,Smartphone,Credit Card,2024-09-02,True,False,Planned,Express,1,9
+36-649-0081,24,Female,High,Divorced,Master's,Middle,beigucheng,hotels,400.86,7,Online,3,3,1.0,High,Very Sensitive,1,7,Low,Smartphone,Credit Card,2024-09-12,True,False,Planned,No Preference,5,9
+61-176-8712,27,Female,High,Married,Master's,Middle,cerro,beauty & personal care,225.12,11,In-Store,3,2,1.0,Medium,Somewhat Sensitive,0,1,High,Desktop,Cash,2024-08-31,True,False,Planned,Express,6,8
+75-526-2611,36,Female,High,Widowed,Master's,High,yamaga,beauty & personal care,273.48,12,Online,5,3,2.0,Low,Very Sensitive,0,5,Medium,Smartphone,Other,2024-01-22,True,False,Wants-based,Express,5,1
+72-339-1854,19,Bigender,High,Single,Master's,Middle,sacramento,furniture,363.84,11,Online,3,2,1.0,Low,Not Sensitive,0,3,Medium,Desktop,Cash,2024-08-30,True,False,Impulsive,Express,5,8
+80-360-6324,24,Female,High,Single,Bachelor's,Middle,foso,packages),302.6,9,Online,1,4,2.0,Medium,Very Sensitive,2,10,High,Desktop,Debit Card,2024-07-23,False,True,Impulsive,Standard,2,7
+24-591-4327,35,Male,High,Divorced,High School,High,nowe brzesko,animal feed,317.09,6,Online,1,1,1.0,High,Not Sensitive,2,2,High,Desktop,Other,2024-04-11,True,False,Impulsive,Standard,4,4
+58-487-8848,38,Female,High,Married,High School,High,konārak,beauty & personal care,193.32,9,Mixed,4,3,0.0,High,Very Sensitive,0,8,High,Tablet,PayPal,2024-07-11,False,True,Wants-based,Express,6,7
+61-453-3503,34,Male,High,Widowed,High School,High,qingshandi,software & apps,282.24,6,Online,2,3,2.0,High,Not Sensitive,1,7,Medium,Desktop,Credit Card,2024-09-16,True,True,Need-based,No Preference,1,9
+63-680-7694,29,Female,High,Divorced,Master's,Middle,mbala,hotels,154.19,6,Online,5,4,1.0,Medium,Very Sensitive,2,1,High,Tablet,PayPal,2024-09-22,True,True,Need-based,No Preference,1,9
+51-431-7150,41,Female,Middle,Widowed,Bachelor's,Middle,shiqiao,furniture,84.15,10,In-Store,1,3,1.0,High,Not Sensitive,2,1,High,Desktop,PayPal,2024-11-03,True,True,Impulsive,Standard,1,11
+23-039-9347,41,Male,Middle,Divorced,High School,High,yatsuomachi-higashikumisaka,health supplements,214.69,7,In-Store,4,4,0.0,Medium,Not Sensitive,1,7,High,Tablet,Credit Card,2024-05-15,True,True,Wants-based,Standard,9,5
+18-832-6916,32,Male,High,Married,Bachelor's,High,czarna dąbrówka,animal feed,61.21,12,Mixed,5,5,0.0,High,Not Sensitive,0,5,Low,Smartphone,Credit Card,2024-11-24,True,False,Planned,Standard,13,11
+29-438-8126,36,Female,Middle,Single,High School,High,pasirmadang,packages),462.48,11,Online,1,3,0.0,Medium,Very Sensitive,2,2,Low,Smartphone,Debit Card,2024-03-31,False,False,Planned,Express,12,3
+68-201-1633,33,Male,Middle,Married,Bachelor's,High,maño,software & apps,449.18,3,Mixed,5,3,2.0,Medium,Somewhat Sensitive,0,8,High,Tablet,Credit Card,2024-03-21,True,True,Wants-based,Standard,10,3
+07-314-2945,25,Female,Middle,Married,Master's,Middle,tiwi,mobile accessories,314.36,7,In-Store,3,5,2.0,Medium,Very Sensitive,1,4,High,Desktop,Cash,2024-07-03,True,False,Impulsive,Express,1,7
+64-490-6975,46,Female,Middle,Married,Bachelor's,Middle,ahar,jewelry & accessories,367.7,3,Mixed,3,5,2.0,High,Somewhat Sensitive,2,3,High,Desktop,Credit Card,2024-03-17,True,True,Need-based,No Preference,3,3
+91-789-3191,41,Female,High,Single,High School,Middle,dake,sports & outdoors,229.97,7,Mixed,3,4,0.0,High,Very Sensitive,2,9,High,Desktop,Other,2024-11-21,False,True,Need-based,Standard,6,11
+83-714-9649,28,Female,Middle,Widowed,Bachelor's,Middle,harstad,home appliances,226.53,3,Online,3,1,1.0,High,Not Sensitive,1,10,Medium,Desktop,PayPal,2024-08-02,True,False,Wants-based,No Preference,13,8
+33-203-4230,23,Male,High,Divorced,Master's,Middle,perbaungan,software & apps,218.32,2,Mixed,5,3,0.0,High,Not Sensitive,2,7,Low,Desktop,PayPal,2024-09-24,False,False,Need-based,Express,3,9
+90-918-2833,48,Female,High,Widowed,High School,High,soroti,furniture,132.67,7,In-Store,2,5,1.0,Low,Very Sensitive,2,3,Low,Smartphone,Other,2024-12-18,True,False,Impulsive,Express,1,12
+53-409-1176,26,Male,High,Single,Master's,High,caruaru,arts & crafts,416.96,7,In-Store,5,1,1.0,High,Not Sensitive,0,1,High,Tablet,Other,2024-05-25,False,False,Planned,Express,7,5
+52-491-3386,39,Female,High,Married,Master's,Middle,kamiennik,arts & crafts,459.51,7,In-Store,1,2,2.0,High,Not Sensitive,0,5,Medium,Tablet,Debit Card,2024-01-05,True,False,Need-based,No Preference,11,1
+10-870-3357,45,Male,Middle,Married,High School,High,boundiali,sports & outdoors,487.96,2,Mixed,5,3,2.0,Low,Very Sensitive,0,2,High,Desktop,PayPal,2024-03-15,True,True,Need-based,No Preference,12,3
+41-816-7753,22,Male,Middle,Divorced,High School,High,götene,toys & games,150.11,7,Mixed,4,4,1.5,Low,Very Sensitive,0,3,High,Smartphone,Credit Card,2024-07-23,True,False,Wants-based,Standard,8,7
+68-296-5978,36,Male,High,Married,High School,Middle,kadumelati,hotels,218.87,5,Mixed,4,3,0.0,Medium,Very Sensitive,0,4,Medium,Smartphone,Cash,2024-09-18,True,False,Planned,No Preference,11,9
+03-874-9055,29,Female,Middle,Married,Bachelor's,High,amparo,mobile accessories,437.06,7,In-Store,3,5,2.0,Low,Very Sensitive,0,6,Low,Smartphone,Cash,2024-03-09,False,False,Impulsive,Express,11,3
+28-123-8406,33,Male,High,Married,Bachelor's,High,shimen,beauty & personal care,122.58,2,In-Store,5,4,1.5,Low,Not Sensitive,2,5,High,Tablet,Other,2024-01-29,True,False,Impulsive,Express,12,1
+01-089-2223,35,Male,High,Married,Master's,Middle,philadelphia,food & beverages,195.07,8,Online,3,1,1.0,High,Somewhat Sensitive,0,6,High,Smartphone,Debit Card,2024-07-22,False,False,Impulsive,No Preference,10,7
+23-758-1012,39,Female,Middle,Single,High School,High,myingyan,books,190.06,9,In-Store,5,1,1.0,High,Somewhat Sensitive,1,2,Low,Smartphone,Other,2024-02-03,True,True,Planned,Standard,12,2
+34-788-8387,38,Female,Middle,Single,High School,Middle,qingqu,groceries,485.76,10,In-Store,3,4,0.0,Medium,Somewhat Sensitive,0,4,High,Desktop,Debit Card,2024-06-03,True,True,Wants-based,No Preference,4,6
+53-865-9342,27,Female,High,Single,Bachelor's,High,poste de flacq,books,242.57,7,In-Store,1,1,1.0,Low,Not Sensitive,0,10,Low,Smartphone,PayPal,2024-10-05,True,False,Wants-based,No Preference,1,10
+79-052-8470,35,Male,Middle,Widowed,High School,High,ţawr al bāḩah,arts & crafts,303.13,2,Online,1,1,1.0,High,Not Sensitive,0,7,Medium,Desktop,Debit Card,2024-01-04,False,True,Need-based,Standard,10,1
+86-359-7320,43,Female,Middle,Widowed,Master's,Middle,phu loc,toys & games,136.1,5,In-Store,3,5,2.0,Low,Very Sensitive,0,2,High,Tablet,Debit Card,2024-02-27,False,True,Planned,Express,14,2
+27-111-2242,40,Bigender,High,Single,Bachelor's,Middle,jembangan,electronics,249.02,11,Mixed,3,2,0.3,Medium,Not Sensitive,1,1,Medium,Smartphone,PayPal,2024-10-01,True,True,Planned,Express,14,10
+84-538-0238,19,Male,Middle,Divorced,High School,Middle,harhorin,office supplies,466.74,7,In-Store,3,4,0.2,Medium,Not Sensitive,2,3,High,Tablet,Debit Card,2024-12-11,True,True,Need-based,Express,5,12
+04-660-2742,46,Agender,High,Married,High School,High,meijiang,animal feed,229.3,6,In-Store,4,5,2.0,High,Somewhat Sensitive,0,6,High,Smartphone,Other,2024-11-25,False,False,Planned,Express,6,11
+96-496-9833,30,Female,High,Single,High School,High,lañgub,packages),450.52,8,Online,2,2,0.2,High,Somewhat Sensitive,0,6,Low,Desktop,PayPal,2024-01-13,True,True,Need-based,No Preference,8,1
+27-672-6081,35,Male,High,Divorced,Bachelor's,Middle,bangbayang,groceries,246.44,4,Mixed,3,1,1.0,Medium,Somewhat Sensitive,0,3,Medium,Smartphone,Debit Card,2024-09-17,False,True,Wants-based,No Preference,5,9
+66-033-0540,34,Male,High,Widowed,High School,Middle,stěbořice,home appliances,93.52,2,Online,1,5,1.0,High,Somewhat Sensitive,1,2,High,Desktop,PayPal,2024-08-12,False,True,Planned,No Preference,12,8
+99-643-9845,28,Female,Middle,Married,High School,High,banturkrajan,groceries,137.75,6,Online,3,3,2.0,High,Very Sensitive,0,1,Medium,Smartphone,Cash,2024-09-09,False,True,Need-based,No Preference,4,9
+27-571-9402,44,Female,Middle,Married,Master's,Middle,são torcato,home appliances,78.64,5,Mixed,3,4,2.0,High,Somewhat Sensitive,0,3,High,Tablet,PayPal,2024-05-26,True,False,Planned,Standard,12,5
+10-430-5821,25,Male,High,Divorced,Master's,Middle,kapan,software & apps,214.82,9,Mixed,5,4,0.3,High,Very Sensitive,1,9,Medium,Tablet,Other,2024-11-09,True,False,Planned,No Preference,11,11
+36-835-7445,45,Male,Middle,Married,Bachelor's,High,văn giang,mobile accessories,57.39,3,Mixed,2,5,0.25,High,Somewhat Sensitive,0,10,Medium,Desktop,Credit Card,2024-07-19,False,False,Impulsive,Standard,3,7
+41-602-4042,47,Female,High,Single,High School,Middle,oslo,beauty & personal care,363.91,10,Online,1,1,0.3,Medium,Very Sensitive,0,2,Low,Smartphone,Cash,2024-01-07,True,True,Planned,Standard,9,1
+63-743-6962,39,Male,Middle,Single,High School,Middle,tanushimarumachi-toyoki,travel & leisure (flights,304.79,12,In-Store,2,4,2.0,Low,Somewhat Sensitive,1,9,High,Desktop,Other,2024-01-07,True,True,Wants-based,Standard,10,1
+66-772-9922,32,Male,High,Divorced,High School,Middle,kazo,jewelry & accessories,363.98,4,Online,4,4,1.0,High,Somewhat Sensitive,2,7,High,Tablet,PayPal,2024-05-27,True,True,Planned,Express,1,5
+23-246-5927,47,Male,Middle,Widowed,Bachelor's,High,rawa mazowiecka,books,249.6,7,Mixed,4,1,1.0,Low,Somewhat Sensitive,2,7,High,Smartphone,Debit Card,2024-05-11,True,False,Wants-based,Standard,11,5
+74-022-7557,19,Male,High,Married,Bachelor's,Middle,wŏnsan,electronics,345.04,12,In-Store,1,5,1.0,Low,Somewhat Sensitive,0,8,Medium,Tablet,Credit Card,2024-10-16,True,True,Planned,Express,13,10
+78-214-5658,48,Female,Middle,Single,High School,High,villavicencio,arts & crafts,59.15,3,In-Store,4,2,1.0,High,Not Sensitive,0,1,High,Desktop,Debit Card,2024-04-19,False,False,Need-based,Standard,8,4
+25-286-8786,27,Male,High,Single,Master's,High,berlin,home appliances,461.81,12,Mixed,4,3,0.0,Medium,Very Sensitive,0,8,Low,Desktop,Other,2024-06-07,True,False,Wants-based,No Preference,8,6
+55-955-9889,31,Female,High,Divorced,Bachelor's,High,wailang,health care,280.88,4,Mixed,3,4,1.0,High,Not Sensitive,0,2,High,Smartphone,Credit Card,2024-05-05,True,True,Planned,No Preference,2,5
+34-237-3943,44,Male,Middle,Married,Master's,Middle,fangshan,luxury goods,283.7,8,Mixed,2,5,1.0,Medium,Not Sensitive,1,3,Low,Smartphone,Cash,2024-02-29,False,False,Impulsive,Express,8,2
+19-386-9088,24,Female,High,Widowed,High School,Middle,tallahassee,luxury goods,411.95,10,In-Store,5,3,1.0,High,Not Sensitive,0,4,High,Smartphone,PayPal,2024-12-18,True,True,Impulsive,Standard,5,12
+16-583-2801,32,Female,Middle,Widowed,Master's,Middle,anchorage,gardening & outdoors,476.11,5,In-Store,1,4,1.0,High,Very Sensitive,2,10,High,Desktop,Debit Card,2024-10-29,True,False,Wants-based,Standard,1,10
+83-752-5439,28,Female,Middle,Married,Master's,High,mulhouse,gardening & outdoors,399.24,7,In-Store,4,2,1.0,Medium,Very Sensitive,1,2,Medium,Smartphone,Debit Card,2024-06-21,False,False,Need-based,Standard,10,6
+25-485-2023,26,Male,Middle,Divorced,Master's,Middle,tangkilsari,jewelry & accessories,90.79,12,In-Store,4,1,2.0,Medium,Somewhat Sensitive,0,2,Medium,Tablet,Other,2024-09-16,False,False,Planned,No Preference,6,9
+90-822-7664,38,Female,Middle,Married,Master's,Middle,san carlos,animal feed,229.56,9,Online,1,2,1.0,High,Somewhat Sensitive,0,9,Low,Tablet,PayPal,2024-01-14,True,True,Need-based,No Preference,11,1
+22-039-6819,28,Female,Middle,Divorced,High School,Middle,queluz,sports & outdoors,160.47,7,Mixed,1,5,0.0,High,Not Sensitive,0,3,High,Smartphone,Debit Card,2024-03-17,True,False,Wants-based,No Preference,6,3
+50-395-1941,30,Genderqueer,High,Married,High School,High,särkisalo,software & apps,104.74,6,Online,2,4,2.0,High,Very Sensitive,0,4,Low,Smartphone,PayPal,2024-09-22,False,False,Impulsive,No Preference,1,9
+99-771-9310,37,Female,High,Widowed,Master's,Middle,vitoria-gasteiz,food & beverages,399.95,10,In-Store,2,1,0.0,Low,Not Sensitive,1,2,High,Smartphone,Cash,2024-03-07,True,False,Need-based,Express,10,3
+18-518-0140,47,Female,High,Divorced,Bachelor's,Middle,coro,baby products,337.33,8,In-Store,1,4,1.0,High,Somewhat Sensitive,0,5,Medium,Desktop,Debit Card,2024-11-25,False,False,Planned,Express,10,11
+57-000-8646,41,Female,High,Widowed,Master's,Middle,purwa,jewelry & accessories,204.83,6,In-Store,5,1,0.0,High,Very Sensitive,1,5,Medium,Smartphone,Debit Card,2024-04-22,True,False,Wants-based,Standard,5,4
+81-926-9297,22,Female,Middle,Widowed,Master's,High,gävle,packages),193.94,11,Mixed,4,1,0.0,High,Not Sensitive,0,3,High,Desktop,Other,2024-08-09,False,False,Wants-based,Standard,9,8
+53-070-2625,46,Male,High,Married,Master's,Middle,embu guaçu,mobile accessories,460.37,10,Online,5,4,2.0,Low,Very Sensitive,2,7,High,Desktop,Credit Card,2024-07-13,True,True,Wants-based,Express,12,7
+63-217-7638,34,Non-binary,Middle,Single,Bachelor's,Middle,colima,arts & crafts,297.29,9,Online,5,4,2.0,High,Not Sensitive,0,9,Low,Smartphone,Cash,2024-01-01,True,True,Need-based,Standard,3,1
+64-120-6212,31,Male,Middle,Single,Bachelor's,Middle,fubin,books,389.47,4,In-Store,5,3,2.0,Low,Not Sensitive,1,9,High,Desktop,Credit Card,2024-02-11,True,True,Wants-based,Standard,6,2
+01-404-3425,38,Male,High,Single,Master's,High,talshand,home appliances,370.05,11,Mixed,5,3,0.0,Medium,Very Sensitive,1,10,High,Smartphone,Cash,2024-10-30,True,True,Impulsive,No Preference,10,10
+68-971-6148,45,Male,High,Single,Master's,Middle,palampal,jewelry & accessories,462.24,2,Mixed,4,5,0.0,Low,Not Sensitive,2,1,High,Smartphone,Other,2024-03-19,True,True,Wants-based,Express,13,3
+22-053-4627,30,Female,High,Married,High School,High,kamárai,food & beverages,472.53,11,Online,4,1,1.0,Medium,Somewhat Sensitive,2,7,Medium,Smartphone,Debit Card,2024-04-30,False,False,Wants-based,Express,4,4
+09-258-0424,45,Female,Middle,Married,High School,Middle,ettelbruck,home appliances,407.29,3,In-Store,5,5,0.0,Low,Not Sensitive,0,5,Low,Tablet,Other,2024-11-25,False,False,Planned,Express,3,11
+56-782-9001,18,Male,High,Married,Bachelor's,High,cawayan,mobile accessories,135.65,8,Online,4,1,1.0,Low,Very Sensitive,0,9,High,Desktop,Other,2024-02-16,False,False,Impulsive,Standard,14,2
+05-506-7216,36,Male,High,Single,Bachelor's,Middle,don carlos,animal feed,352.35,4,Online,2,2,0.0,Low,Very Sensitive,1,1,Low,Smartphone,Credit Card,2024-06-20,False,False,Planned,Express,14,6
+47-356-9730,25,Female,High,Single,High School,High,seleuš,books,441.73,12,Online,1,4,2.0,Low,Somewhat Sensitive,0,8,Medium,Smartphone,Credit Card,2024-02-04,True,False,Planned,Standard,8,2
+42-898-6421,21,Female,High,Divorced,High School,Middle,cervantes,luxury goods,105.95,12,Mixed,1,4,2.0,Low,Very Sensitive,1,7,Medium,Desktop,Cash,2024-08-04,False,False,Impulsive,Standard,11,8
+17-364-8685,26,Male,High,Single,Master's,High,ebebiyin,groceries,351.54,11,Mixed,1,3,2.0,High,Somewhat Sensitive,0,8,High,Tablet,PayPal,2024-03-21,True,False,Planned,Express,12,3
+13-618-9438,40,Male,High,Divorced,Bachelor's,High,chuquitira,home appliances,321.26,12,Online,4,1,0.0,High,Very Sensitive,0,6,High,Desktop,Debit Card,2024-06-13,False,False,Need-based,Standard,14,6
+32-457-2982,47,Female,High,Divorced,High School,Middle,proletarsk,animal feed,421.5,11,Online,5,1,2.0,Low,Somewhat Sensitive,0,8,High,Desktop,PayPal,2024-04-04,True,True,Need-based,Express,3,4
+43-386-2489,27,Bigender,High,Widowed,High School,Middle,naghalin,food & beverages,253.29,6,Mixed,3,2,2.0,High,Somewhat Sensitive,1,4,High,Desktop,PayPal,2024-05-02,True,False,Planned,Standard,8,5
+67-438-2378,29,Female,Middle,Divorced,High School,High,honolulu,jewelry & accessories,217.62,3,Online,5,2,1.0,High,Very Sensitive,2,3,Low,Smartphone,PayPal,2024-02-14,False,True,Impulsive,No Preference,5,2
+65-431-1264,21,Male,Middle,Single,Bachelor's,High,dhalie,books,226.04,11,Online,4,1,1.0,High,Very Sensitive,0,9,Medium,Desktop,PayPal,2024-05-14,True,False,Wants-based,Express,12,5
+73-367-8478,41,Genderfluid,High,Single,Bachelor's,High,giesteira,packages),52.79,4,Online,2,2,0.0,Low,Not Sensitive,1,7,High,Tablet,Debit Card,2024-02-06,True,True,Impulsive,Express,4,2
+84-162-8799,43,Male,Middle,Widowed,High School,High,khilok,jewelry & accessories,385.08,7,In-Store,2,4,1.0,High,Somewhat Sensitive,1,1,Low,Tablet,Debit Card,2024-11-12,False,True,Impulsive,No Preference,1,11
+51-546-9992,33,Male,High,Widowed,Master's,Middle,cimara,hotels,181.1,2,Online,2,5,2.0,Low,Not Sensitive,2,7,Low,Tablet,Credit Card,2024-12-26,False,False,Impulsive,No Preference,5,12
+89-189-3295,23,Female,Middle,Single,Master's,Middle,vereshchagino,office supplies,246.41,7,In-Store,2,4,0.0,High,Somewhat Sensitive,2,8,Low,Smartphone,Cash,2024-10-01,True,False,Need-based,Standard,11,10
+45-776-7217,37,Female,Middle,Divorced,Bachelor's,High,binagadi,baby products,140.87,8,In-Store,3,3,2.0,Low,Not Sensitive,2,7,Medium,Tablet,Other,2024-03-03,True,False,Impulsive,No Preference,9,3
+71-354-5174,34,Female,High,Single,Master's,High,tsuen wan,software & apps,151.25,2,In-Store,2,5,0.0,Medium,Somewhat Sensitive,1,8,Medium,Tablet,Debit Card,2024-04-20,True,False,Planned,No Preference,10,4
+05-975-6985,27,Male,High,Divorced,Master's,Middle,banjar batanpoh,hotels,171.52,3,Mixed,5,5,2.0,Medium,Very Sensitive,1,9,Medium,Smartphone,Cash,2024-08-21,True,True,Planned,Standard,12,8
+42-859-2475,40,Male,Middle,Widowed,Master's,High,yenakiyeve,sports & outdoors,399.56,10,Online,4,2,1.0,Low,Not Sensitive,0,4,Medium,Desktop,Cash,2024-10-21,True,True,Need-based,No Preference,1,10
+34-094-1923,40,Female,Middle,Widowed,Master's,Middle,san ramon,sports & outdoors,173.46,4,Mixed,5,3,1.0,High,Not Sensitive,0,9,Medium,Smartphone,PayPal,2024-04-11,False,True,Wants-based,No Preference,2,4
+57-797-8139,43,Male,High,Widowed,Bachelor's,High,sakété,toys & games,332.14,10,Online,4,4,0.0,Low,Somewhat Sensitive,1,2,High,Desktop,PayPal,2024-02-09,True,True,Planned,No Preference,13,2
+21-048-8669,37,Non-binary,Middle,Single,Bachelor's,Middle,pantenan,food & beverages,247.05,8,In-Store,3,2,1.0,Low,Somewhat Sensitive,1,8,High,Desktop,Cash,2024-05-25,False,False,Wants-based,Standard,2,5
+30-038-8752,49,Male,High,Single,Bachelor's,High,antrukan,office supplies,365.88,10,Mixed,4,5,1.0,High,Somewhat Sensitive,1,1,Medium,Tablet,PayPal,2024-04-16,False,False,Wants-based,Express,9,4
+06-237-7338,27,Female,Middle,Married,Bachelor's,Middle,dhahab,toys & games,354.92,8,Mixed,5,4,0.0,High,Somewhat Sensitive,0,1,High,Tablet,Debit Card,2024-02-17,True,True,Wants-based,Express,13,2
+71-817-5422,19,Female,High,Single,High School,High,vetluga,jewelry & accessories,195.46,10,Mixed,5,3,2.0,High,Not Sensitive,0,10,Low,Tablet,Other,2024-07-07,True,False,Impulsive,Standard,9,7
+68-512-0568,40,Female,High,Married,Master's,Middle,wolfsberg,books,474.03,7,In-Store,3,1,1.0,Medium,Somewhat Sensitive,0,6,High,Desktop,Other,2024-08-03,True,True,Need-based,Standard,13,8
+18-633-9387,27,Male,Middle,Married,Bachelor's,High,san bautista,animal feed,106.96,6,In-Store,3,1,2.0,Low,Not Sensitive,0,7,Medium,Tablet,Debit Card,2024-03-09,True,True,Impulsive,Standard,3,3
+08-977-4418,29,Female,Middle,Married,Master's,High,reuleuet,electronics,371.84,9,In-Store,5,4,0.0,High,Not Sensitive,2,6,High,Tablet,Other,2024-07-28,False,True,Impulsive,Standard,2,7
+97-738-8095,45,Polygender,High,Single,Bachelor's,High,lonpao dajah,health supplements,461.16,8,Mixed,1,4,1.0,High,Not Sensitive,0,3,Medium,Smartphone,Other,2024-02-29,True,True,Planned,Express,14,2
+15-421-1255,24,Female,High,Single,High School,Middle,nanqiao,books,497.75,11,In-Store,4,1,2.0,High,Very Sensitive,2,1,Medium,Smartphone,Cash,2024-07-03,True,False,Wants-based,Express,13,7
+92-142-4328,45,Female,Middle,Married,Master's,Middle,san carlos,health care,492.83,5,Online,2,1,0.0,High,Very Sensitive,0,4,High,Tablet,Debit Card,2024-03-02,True,False,Need-based,No Preference,2,3
+06-357-6548,39,Female,Middle,Divorced,High School,Middle,ishikawa,groceries,295.54,8,Online,3,3,1.0,High,Very Sensitive,2,4,Low,Tablet,Cash,2024-07-27,False,False,Planned,Express,14,7
+59-261-4453,40,Male,High,Widowed,High School,High,oguma,furniture,494.81,9,Mixed,2,4,1.0,Medium,Very Sensitive,1,7,Medium,Tablet,PayPal,2024-05-26,True,True,Need-based,Standard,6,5
+35-644-3184,21,Female,High,Single,Master's,Middle,těšany,mobile accessories,160.25,7,Online,2,3,2.0,High,Very Sensitive,2,5,High,Desktop,PayPal,2024-03-04,True,True,Need-based,No Preference,12,3
+30-528-9105,42,Female,Middle,Married,Master's,High,aksha,gardening & outdoors,198.36,4,Online,1,1,2.0,High,Somewhat Sensitive,1,9,High,Desktop,Cash,2024-12-13,False,True,Wants-based,Standard,4,12
+14-709-8547,44,Female,Middle,Divorced,Bachelor's,High,lahan sai,furniture,82.39,12,In-Store,5,1,1.0,High,Somewhat Sensitive,0,8,High,Smartphone,Other,2024-02-24,False,False,Planned,Express,1,2
+80-508-9866,46,Female,Middle,Married,Master's,High,estância,hotels,290.56,3,In-Store,5,1,2.0,High,Somewhat Sensitive,1,1,High,Desktop,PayPal,2024-03-12,True,False,Wants-based,No Preference,4,3
+27-100-0661,29,Male,High,Divorced,Master's,High,las lomas,animal feed,206.79,5,In-Store,1,3,2.0,High,Very Sensitive,1,2,Low,Tablet,Credit Card,2024-08-21,False,False,Planned,Standard,4,8
+68-488-7343,19,Female,Middle,Married,High School,High,xiamayu,baby products,401.43,8,Mixed,4,2,0.0,High,Not Sensitive,0,6,High,Tablet,Other,2024-05-23,True,True,Need-based,No Preference,5,5
+63-304-1852,21,Male,High,Widowed,Master's,High,iñapari,sports & outdoors,188.17,9,Online,5,5,0.0,Medium,Not Sensitive,1,5,Low,Desktop,Debit Card,2024-05-26,True,False,Need-based,Standard,9,5
+53-843-5619,38,Female,High,Single,High School,High,orsay,gardening & outdoors,83.21,10,Online,4,3,2.0,Low,Somewhat Sensitive,0,4,High,Desktop,Other,2024-03-20,False,False,Impulsive,Standard,7,3
+44-786-7696,41,Bigender,Middle,Divorced,Master's,Middle,zhongying,gardening & outdoors,54.74,4,In-Store,1,2,0.0,High,Somewhat Sensitive,0,4,Low,Smartphone,PayPal,2024-10-03,True,True,Impulsive,No Preference,14,10
+45-631-4619,49,Female,High,Divorced,Master's,High,bayḩān,office supplies,371.12,8,Online,5,1,2.0,High,Somewhat Sensitive,1,7,Low,Smartphone,PayPal,2024-08-23,False,True,Wants-based,No Preference,8,8
+11-850-1953,32,Genderfluid,Middle,Single,High School,Middle,beizhakou,packages),293.64,3,In-Store,2,1,2.0,Low,Not Sensitive,2,8,High,Tablet,Credit Card,2024-09-17,True,False,Impulsive,Express,5,9
+20-421-2544,24,Male,High,Married,High School,High,kyŏngsŏng,books,185.83,11,In-Store,4,2,2.0,Low,Not Sensitive,2,9,Medium,Desktop,Other,2024-10-17,False,True,Impulsive,Standard,1,10
+37-100-8709,27,Male,High,Divorced,Master's,Middle,turinsk,office supplies,117.13,7,Mixed,1,1,2.0,High,Somewhat Sensitive,1,10,High,Smartphone,Credit Card,2024-08-08,True,True,Planned,Express,6,8
+78-361-5100,44,Female,Middle,Married,Master's,High,as sawdā,office supplies,52.24,11,In-Store,3,1,0.0,Low,Not Sensitive,2,4,High,Smartphone,Credit Card,2024-12-12,True,True,Impulsive,Standard,8,12
+67-676-5945,28,Female,High,Married,Bachelor's,High,legaspi,baby products,446.69,7,In-Store,4,5,2.0,Medium,Somewhat Sensitive,1,5,High,Smartphone,Cash,2024-06-12,False,True,Planned,No Preference,13,6
+67-639-5838,23,Male,Middle,Married,High School,Middle,shimorskoye,packages),216.84,5,In-Store,4,3,1.0,Low,Somewhat Sensitive,1,1,Low,Tablet,PayPal,2024-03-28,False,False,Planned,Express,5,3
+51-415-1931,42,Female,High,Divorced,High School,High,kościelec,electronics,75.27,7,Mixed,3,4,1.0,High,Not Sensitive,2,3,High,Desktop,PayPal,2024-12-27,True,True,Impulsive,Express,1,12
+96-764-3843,20,Male,Middle,Widowed,Master's,High,yongfu,office supplies,308.87,2,In-Store,3,4,1.0,High,Not Sensitive,2,2,High,Tablet,Cash,2024-02-24,True,True,Impulsive,Express,11,2
+16-730-2056,49,Male,High,Divorced,Master's,Middle,vinkkilä,travel & leisure (flights,169.77,5,In-Store,1,4,0.0,Medium,Very Sensitive,2,9,High,Desktop,Other,2024-06-15,True,True,Wants-based,Standard,7,6
+22-157-2494,19,Male,High,Divorced,High School,High,revolucion verde,toys & games,289.08,12,Online,2,1,0.0,High,Very Sensitive,1,10,Medium,Desktop,Other,2024-08-14,True,True,Wants-based,Standard,7,8
+29-341-6463,38,Female,Middle,Single,High School,High,newton,travel & leisure (flights,74.09,10,Mixed,1,4,2.0,High,Somewhat Sensitive,2,9,Low,Tablet,Other,2024-05-15,True,True,Impulsive,Standard,8,5
+64-906-4475,43,Male,High,Married,High School,Middle,nantang,travel & leisure (flights,201.53,5,Online,2,3,1.0,High,Not Sensitive,1,6,High,Tablet,Other,2024-06-01,False,True,Wants-based,No Preference,11,6
+36-340-8494,38,Male,Middle,Divorced,Bachelor's,High,perugia,arts & crafts,244.6,12,Online,4,4,2.0,Medium,Somewhat Sensitive,0,6,High,Tablet,Other,2024-08-25,False,False,Wants-based,Standard,3,8
+77-031-4898,21,Male,Middle,Widowed,Bachelor's,High,tancheng,software & apps,320.5,10,In-Store,3,4,2.0,Low,Somewhat Sensitive,0,9,Low,Tablet,Cash,2024-03-01,True,False,Need-based,Express,9,3
+86-097-9642,27,Male,Middle,Widowed,Master's,Middle,leon postigo,jewelry & accessories,91.63,3,In-Store,5,2,2.0,High,Not Sensitive,0,10,High,Tablet,Debit Card,2024-06-30,True,True,Wants-based,Standard,2,6
+64-090-3433,35,Male,Middle,Married,Master's,High,bollène,sports & outdoors,251.93,8,In-Store,3,2,1.0,High,Very Sensitive,2,3,High,Tablet,Debit Card,2024-01-02,False,False,Need-based,Standard,7,1
+96-140-1936,30,Male,Middle,Married,Bachelor's,Middle,baihe,luxury goods,477.35,4,Online,2,5,0.0,High,Very Sensitive,1,2,Low,Desktop,PayPal,2024-12-28,False,False,Need-based,No Preference,14,12
+38-830-6976,31,Male,High,Widowed,Master's,Middle,puqi,baby products,86.63,10,Mixed,3,1,2.0,Medium,Somewhat Sensitive,2,2,Low,Tablet,Cash,2024-09-02,True,False,Wants-based,Express,3,9
+82-864-1154,50,Bigender,High,Divorced,High School,High,pedraza,health care,474.42,4,In-Store,2,3,0.0,Medium,Not Sensitive,1,9,High,Desktop,Debit Card,2024-09-21,True,False,Need-based,No Preference,5,9
+79-711-6779,34,Female,High,Widowed,High School,High,hoolt,gardening & outdoors,429.24,7,Mixed,3,5,1.0,High,Not Sensitive,0,1,Low,Tablet,Debit Card,2024-03-27,False,False,Need-based,No Preference,10,3
+22-860-9860,24,Female,High,Married,High School,High,pasinan barat,home appliances,470.38,8,Mixed,2,4,0.0,Medium,Not Sensitive,2,3,High,Smartphone,Other,2024-11-11,True,True,Impulsive,Standard,9,11
+72-590-6161,32,Female,Middle,Single,Master's,High,saltpond,gardening & outdoors,495.8,4,Mixed,1,2,1.0,Low,Not Sensitive,0,7,High,Tablet,PayPal,2024-09-16,True,True,Wants-based,Standard,10,9
+76-213-5806,21,Female,High,Widowed,Bachelor's,Middle,rende,electronics,129.64,4,In-Store,3,1,2.0,High,Not Sensitive,1,3,Low,Desktop,Debit Card,2024-05-27,False,True,Need-based,Express,3,5
+66-894-5431,41,Male,Middle,Single,Master's,High,zarasai,mobile accessories,473.77,9,Online,3,1,2.0,Medium,Very Sensitive,2,9,High,Desktop,PayPal,2024-05-02,False,False,Wants-based,No Preference,13,5
+20-939-3906,40,Female,High,Married,High School,Middle,nanchangshan,electronics,130.84,4,Online,5,5,2.0,Medium,Very Sensitive,2,10,Low,Tablet,PayPal,2024-09-13,True,True,Need-based,Standard,13,9
+86-390-9555,48,Male,Middle,Single,Master's,High,pegões,groceries,436.54,12,Online,3,3,0.0,Medium,Very Sensitive,1,8,Low,Smartphone,Debit Card,2024-05-30,True,False,Wants-based,No Preference,9,5
+91-602-0761,25,Female,Middle,Widowed,Bachelor's,Middle,espírito santo do pinhal,animal feed,264.01,4,In-Store,3,4,0.0,High,Somewhat Sensitive,1,5,High,Desktop,Other,2024-10-21,True,False,Need-based,No Preference,2,10
+62-974-7965,30,Female,High,Divorced,Bachelor's,High,újezd,travel & leisure (flights,58.27,2,In-Store,5,4,1.0,Medium,Somewhat Sensitive,1,4,Medium,Smartphone,Cash,2024-10-15,False,True,Need-based,No Preference,13,10
+21-232-1397,25,Male,Middle,Single,Master's,High,bhadrapur,sports & outdoors,190.76,10,In-Store,5,5,2.0,High,Not Sensitive,1,3,High,Desktop,Other,2024-11-07,False,False,Planned,Express,11,11
+31-364-4144,40,Female,High,Widowed,Master's,High,kostrovo,animal feed,105.76,8,Online,4,4,2.0,High,Very Sensitive,1,8,Medium,Tablet,Credit Card,2024-01-18,False,False,Planned,Express,4,1
+99-945-7193,24,Female,Middle,Single,Master's,High,lemery,hotels,254.29,9,Mixed,5,4,0.0,Medium,Somewhat Sensitive,1,7,Low,Smartphone,Cash,2024-04-30,False,False,Impulsive,Express,3,4
+91-053-3261,49,Male,Middle,Divorced,Bachelor's,High,youcheng,sports & outdoors,435.52,9,Online,5,3,2.0,High,Not Sensitive,1,2,Medium,Desktop,Debit Card,2024-11-12,True,False,Impulsive,No Preference,11,11
+50-447-5171,50,Female,High,Married,Master's,Middle,napoli,office supplies,235.49,5,In-Store,4,3,1.0,High,Somewhat Sensitive,1,6,High,Smartphone,Cash,2024-05-13,True,False,Impulsive,Express,5,5
+89-754-7244,45,Male,High,Widowed,Master's,Middle,el caño,mobile accessories,161.34,3,Mixed,2,3,2.0,High,Very Sensitive,1,8,Medium,Tablet,Credit Card,2024-09-28,True,False,Impulsive,No Preference,4,9
+56-072-7011,19,Male,High,Single,Master's,High,heemstede,mobile accessories,167.67,11,In-Store,5,2,1.0,High,Very Sensitive,0,6,Medium,Smartphone,Credit Card,2024-03-18,False,True,Need-based,Express,5,3
+74-281-3421,50,Female,Middle,Widowed,High School,High,panyam,food & beverages,96.68,10,Mixed,5,2,2.0,High,Somewhat Sensitive,2,3,High,Smartphone,Credit Card,2024-04-13,True,False,Planned,No Preference,10,4
+86-068-2133,32,Male,High,Married,Master's,High,faraulep,gardening & outdoors,234.58,3,Mixed,5,5,2.0,Low,Very Sensitive,2,6,High,Desktop,PayPal,2024-04-23,True,False,Impulsive,Standard,1,4
+03-102-0288,21,Male,Middle,Married,Master's,Middle,san isidro,furniture,156.48,7,In-Store,5,1,0.0,Low,Not Sensitive,2,5,Medium,Desktop,Other,2024-03-13,False,True,Wants-based,No Preference,4,3
+74-033-1145,27,Polygender,High,Widowed,Bachelor's,Middle,mranggen,jewelry & accessories,489.66,11,Mixed,5,1,0.0,High,Not Sensitive,2,6,High,Tablet,Other,2024-01-18,True,False,Wants-based,Standard,3,1
+24-272-6205,39,Agender,High,Divorced,Master's,High,cigadog,packages),161.85,9,In-Store,5,3,0.0,High,Very Sensitive,0,4,Medium,Smartphone,Other,2024-04-25,True,False,Need-based,No Preference,10,4
+90-170-1951,34,Male,Middle,Widowed,Master's,High,caitang,electronics,204.47,7,Online,2,1,1.0,High,Very Sensitive,2,9,High,Smartphone,Credit Card,2024-08-15,True,True,Wants-based,No Preference,3,8
+73-259-8940,34,Female,Middle,Widowed,Bachelor's,Middle,masoyila,hotels,315.03,4,Online,1,5,0.0,High,Very Sensitive,1,6,Low,Tablet,PayPal,2024-11-10,True,False,Planned,Express,2,11
+77-796-5786,42,Male,Middle,Single,Master's,High,beiyuan,furniture,330.36,12,In-Store,5,5,1.0,Low,Very Sensitive,1,4,Low,Tablet,Other,2024-06-29,True,True,Need-based,No Preference,3,6
+23-949-1954,42,Male,Middle,Single,Bachelor's,Middle,kariya,toys & games,456.83,5,Online,2,5,0.0,High,Not Sensitive,0,9,High,Tablet,Credit Card,2024-06-20,False,False,Need-based,No Preference,13,6
+51-313-7293,31,Male,High,Widowed,Bachelor's,High,malakhovka,jewelry & accessories,236.05,6,In-Store,2,3,0.0,High,Very Sensitive,1,4,High,Desktop,Other,2024-11-16,False,True,Need-based,No Preference,13,11
+62-797-9254,35,Female,High,Widowed,High School,High,at-bashi,home appliances,289.28,9,Online,3,5,1.0,High,Somewhat Sensitive,2,7,Medium,Tablet,PayPal,2024-06-29,False,True,Wants-based,Express,13,6
+27-941-4995,27,Female,High,Married,High School,Middle,sankeyushu,packages),483.77,5,In-Store,1,2,0.0,High,Very Sensitive,0,5,High,Desktop,Credit Card,2024-07-20,False,False,Wants-based,No Preference,10,7
+01-799-2615,45,Male,Middle,Married,High School,Middle,limoges,furniture,64.5,7,In-Store,3,4,1.0,High,Somewhat Sensitive,1,7,High,Desktop,Credit Card,2024-07-28,True,False,Wants-based,No Preference,13,7
+82-133-0444,43,Male,High,Married,Bachelor's,Middle,hägersten,groceries,436.57,4,Mixed,5,3,1.0,High,Not Sensitive,2,10,Low,Desktop,Debit Card,2024-02-02,False,False,Wants-based,Standard,3,2
+43-920-9499,35,Bigender,Middle,Widowed,High School,Middle,tarata,food & beverages,364.48,2,Mixed,3,3,0.2,High,Very Sensitive,2,5,High,Smartphone,Other,2024-09-26,False,False,Planned,No Preference,13,9
+17-551-9779,33,Female,Middle,Widowed,Master's,High,marabahan,beauty & personal care,221.88,12,In-Store,1,4,2.0,Low,Somewhat Sensitive,1,6,High,Desktop,Other,2024-04-04,True,False,Need-based,Express,9,4
+49-037-2300,31,Female,Middle,Single,High School,Middle,eslāmābād,clothing,278.21,3,Mixed,5,1,2.0,Low,Somewhat Sensitive,0,7,Low,Tablet,Other,2024-10-22,True,False,Need-based,No Preference,14,10
+95-876-9757,31,Female,High,Married,Master's,High,emar,health supplements,344.43,7,Online,3,5,0.0,Medium,Not Sensitive,2,4,Medium,Desktop,Credit Card,2024-07-12,True,False,Impulsive,Standard,5,7
+47-947-4888,26,Male,High,Single,Master's,High,baisha,baby products,326.08,11,In-Store,4,3,2.0,Medium,Not Sensitive,2,6,Medium,Tablet,PayPal,2024-06-30,True,True,Impulsive,Express,8,6
+83-003-2165,49,Male,High,Married,Bachelor's,Middle,magdalena,gardening & outdoors,437.97,8,Online,4,2,0.0,High,Not Sensitive,0,7,Medium,Tablet,Debit Card,2024-04-02,True,True,Need-based,Express,12,4
+27-619-9264,23,Male,High,Single,Master's,High,göteborg,packages),391.87,3,Online,1,4,2.0,High,Very Sensitive,0,2,Medium,Desktop,Cash,2024-02-16,True,False,Planned,Standard,6,2
+49-476-1729,42,Male,High,Single,Master's,Middle,skórzec,travel & leisure (flights,333.41,3,Online,2,5,1.0,High,Very Sensitive,1,6,High,Tablet,PayPal,2024-01-31,False,False,Planned,Standard,3,1
+64-803-7087,32,Male,Middle,Single,Bachelor's,High,são joão dos inhamuns,groceries,251.54,9,Online,5,1,0.0,High,Not Sensitive,2,10,Low,Desktop,PayPal,2024-10-09,True,False,Impulsive,No Preference,1,10
+01-925-4021,37,Female,Middle,Single,High School,Middle,tambaksari,electronics,292.08,7,In-Store,3,2,1.0,High,Somewhat Sensitive,2,9,Low,Smartphone,Credit Card,2024-04-09,False,False,Need-based,Standard,11,4
+51-116-5937,25,Polygender,High,Widowed,Bachelor's,Middle,lazarat,travel & leisure (flights,204.29,11,In-Store,5,4,0.0,High,Not Sensitive,2,1,Medium,Smartphone,PayPal,2024-05-16,False,False,Impulsive,Express,12,5
+72-454-2741,49,Male,Middle,Single,High School,Middle,belene,packages),258.68,4,Online,4,2,1.0,Low,Somewhat Sensitive,0,9,High,Desktop,Credit Card,2024-10-22,False,False,Impulsive,No Preference,9,10
+96-484-1000,26,Male,Middle,Married,Bachelor's,High,xiangshan,gardening & outdoors,258.02,2,In-Store,3,2,1.0,Low,Very Sensitive,2,4,High,Desktop,PayPal,2024-11-08,True,True,Need-based,Express,13,11
+07-834-3350,29,Female,High,Single,Master's,Middle,san luis,gardening & outdoors,181.87,12,Mixed,4,1,1.0,Medium,Not Sensitive,2,4,High,Desktop,Debit Card,2024-09-01,False,True,Wants-based,No Preference,11,9
+11-802-5604,26,Male,High,Divorced,High School,Middle,zengfu,groceries,81.18,8,Online,4,5,1.0,Low,Not Sensitive,2,3,High,Tablet,Cash,2024-05-17,False,False,Impulsive,Express,3,5
+41-750-4105,23,Female,High,Divorced,Master's,High,tingsryd,books,382.94,8,In-Store,1,3,0.0,Medium,Not Sensitive,0,6,High,Desktop,Debit Card,2024-05-19,False,False,Need-based,Standard,3,5
+31-491-8457,47,Female,High,Single,Bachelor's,High,tipaz,beauty & personal care,402.82,7,Online,4,5,0.0,High,Somewhat Sensitive,2,2,Low,Smartphone,Debit Card,2024-01-25,False,False,Wants-based,No Preference,13,1
+86-257-9581,30,Male,High,Single,Bachelor's,Middle,wādī as salqā,gardening & outdoors,497.76,2,In-Store,1,2,2.0,High,Very Sensitive,2,3,Medium,Smartphone,Credit Card,2024-03-08,True,True,Wants-based,No Preference,4,3
+22-981-6595,26,Female,High,Single,High School,High,wasagu,furniture,227.58,5,Online,4,2,1.0,High,Not Sensitive,0,1,Low,Tablet,Credit Card,2024-07-13,True,False,Need-based,No Preference,11,7
+54-002-5845,35,Female,High,Divorced,Bachelor's,High,wangsi,electronics,263.57,2,Mixed,2,3,0.0,High,Somewhat Sensitive,1,9,High,Tablet,PayPal,2024-11-21,True,True,Impulsive,Express,8,11
+31-927-7787,40,Male,High,Married,High School,High,esmeralda,baby products,422.09,3,In-Store,4,1,1.0,High,Not Sensitive,0,9,Medium,Tablet,PayPal,2024-03-31,True,False,Need-based,Standard,7,3
+46-098-9737,35,Male,Middle,Married,Master's,High,chivilcoy,gardening & outdoors,411.83,2,In-Store,2,3,2.0,High,Not Sensitive,1,3,Medium,Tablet,PayPal,2024-04-28,True,True,Impulsive,Standard,10,4
+27-017-7173,21,Male,Middle,Single,Master's,Middle,são miguel do araguaia,software & apps,242.65,3,Mixed,5,3,0.2,High,Very Sensitive,2,8,High,Tablet,Cash,2024-07-09,False,True,Planned,No Preference,9,7
+53-102-9949,41,Male,Middle,Widowed,Master's,Middle,libei,sports & outdoors,298.93,6,Mixed,5,2,0.2,High,Somewhat Sensitive,2,1,High,Tablet,PayPal,2024-09-22,True,True,Planned,Express,2,9
+02-676-9312,44,Female,High,Single,Bachelor's,High,araci,mobile accessories,191.21,7,Mixed,5,4,1.0,Low,Very Sensitive,2,6,Low,Smartphone,Debit Card,2024-04-04,False,False,Need-based,No Preference,13,4
+28-969-7540,44,Female,High,Married,Master's,Middle,kuçovë,electronics,136.67,3,Online,3,1,1.0,Low,Somewhat Sensitive,0,2,High,Desktop,PayPal,2024-06-20,False,True,Impulsive,Standard,1,6
+30-083-9565,37,Male,Middle,Widowed,Master's,High,bokong timur,sports & outdoors,324.11,11,Online,3,3,2.0,High,Very Sensitive,0,2,Low,Smartphone,Cash,2024-03-22,False,False,Impulsive,No Preference,7,3
+30-975-0306,40,Female,High,Widowed,Bachelor's,High,gaowu,animal feed,105.64,6,Online,1,3,0.0,Low,Very Sensitive,2,1,High,Smartphone,Other,2024-04-06,True,True,Planned,No Preference,12,4
+14-364-4904,43,Male,High,Widowed,Master's,High,guéret,electronics,295.6,10,Online,1,2,1.0,High,Somewhat Sensitive,0,9,Low,Desktop,Credit Card,2024-05-20,True,True,Need-based,Standard,5,5
+08-652-2085,48,Male,Middle,Single,Master's,High,postřekov,animal feed,227.03,9,In-Store,4,4,2.0,Low,Not Sensitive,2,7,High,Tablet,Other,2024-04-09,True,True,Need-based,No Preference,4,4
+67-037-2087,32,Female,High,Divorced,Bachelor's,Middle,gobojango,hotels,485.77,10,Mixed,1,2,0.0,Low,Not Sensitive,2,6,High,Tablet,Cash,2024-12-04,False,False,Planned,No Preference,6,12
+09-737-8354,37,Female,Middle,Widowed,High School,High,tandahimba,animal feed,173.43,4,In-Store,3,3,0.0,Medium,Not Sensitive,2,1,Low,Desktop,PayPal,2024-05-27,True,True,Need-based,No Preference,14,5
+12-417-5609,29,Female,Middle,Widowed,High School,Middle,iwade,baby products,462.96,2,Online,4,2,0.0,High,Very Sensitive,2,6,High,Tablet,Cash,2024-07-01,True,False,Planned,No Preference,3,7
+25-096-6830,36,Male,High,Divorced,High School,Middle,la guata,mobile accessories,203.13,10,Online,4,3,2.0,High,Somewhat Sensitive,1,5,High,Tablet,Debit Card,2024-08-15,True,False,Impulsive,Standard,6,8
+91-558-5922,50,Female,High,Married,Master's,High,saint-brieuc,toys & games,443.11,9,In-Store,1,2,1.0,High,Very Sensitive,0,10,Low,Tablet,Other,2024-01-19,True,True,Wants-based,No Preference,1,1
+25-560-4506,31,Bigender,High,Divorced,High School,High,paya dapur,health supplements,254.83,2,Mixed,1,2,1.0,High,Somewhat Sensitive,1,2,Low,Desktop,Credit Card,2024-09-18,False,False,Wants-based,Standard,1,9
+33-609-0598,29,Female,High,Single,Master's,Middle,xinzha,luxury goods,336.89,4,Online,2,1,2.0,Medium,Very Sensitive,1,7,High,Smartphone,Credit Card,2024-06-17,False,False,Planned,Express,9,6
+45-337-1798,26,Male,Middle,Married,Bachelor's,Middle,al qārah,baby products,337.17,8,In-Store,5,5,0.0,Low,Not Sensitive,1,6,Medium,Tablet,Credit Card,2024-07-26,False,True,Wants-based,No Preference,3,7
+34-265-8558,22,Female,High,Single,High School,High,antipolo,food & beverages,429.24,2,Online,2,2,2.0,Medium,Very Sensitive,0,3,High,Desktop,Cash,2024-03-11,False,False,Planned,No Preference,13,3
+67-323-7406,35,Female,High,Married,High School,High,yuyangguan,electronics,197.7,7,Mixed,3,5,2.0,High,Somewhat Sensitive,1,6,Medium,Desktop,Cash,2024-09-27,False,False,Need-based,Standard,9,9
+40-149-8247,23,Male,Middle,Married,Bachelor's,Middle,qiman,home appliances,336.96,2,In-Store,5,2,2.0,High,Not Sensitive,0,7,Low,Tablet,PayPal,2024-09-05,True,True,Impulsive,No Preference,7,9
+37-361-8691,40,Female,High,Married,High School,High,maguwon,packages),489.81,11,Mixed,3,2,1.0,Low,Very Sensitive,0,1,High,Tablet,Credit Card,2024-12-22,False,False,Wants-based,No Preference,3,12
+17-763-9416,32,Female,High,Single,High School,Middle,tsibulev,software & apps,455.55,8,Mixed,4,4,1.0,High,Somewhat Sensitive,0,6,High,Desktop,PayPal,2024-10-29,False,False,Planned,No Preference,10,10
+56-453-8263,29,Male,Middle,Divorced,Master's,Middle,san antonio aguas calientes,mobile accessories,266.61,3,Online,3,1,1.0,Medium,Very Sensitive,2,8,High,Tablet,Debit Card,2024-06-06,True,False,Need-based,Standard,7,6
+19-560-0717,50,Polygender,Middle,Married,High School,High,pombas,travel & leisure (flights,460.88,5,Mixed,3,4,2.0,High,Not Sensitive,2,4,High,Tablet,Cash,2024-04-12,True,False,Impulsive,Standard,2,4
+40-199-1803,42,Male,High,Single,High School,Middle,ku‘aydinah,health supplements,361.4,2,In-Store,2,5,1.0,Medium,Somewhat Sensitive,0,5,Medium,Desktop,Credit Card,2024-12-21,False,True,Impulsive,No Preference,7,12
+09-332-0236,47,Female,Middle,Divorced,Master's,Middle,san marcos,baby products,51.86,4,Mixed,3,5,0.2,Medium,Not Sensitive,2,6,High,Tablet,Credit Card,2024-12-25,False,True,Need-based,No Preference,6,12
+83-982-5300,27,Male,Middle,Married,High School,Middle,chum phae,office supplies,310.16,5,Mixed,5,3,1.0,High,Somewhat Sensitive,0,4,High,Desktop,Cash,2024-12-01,False,False,Need-based,Standard,14,12
+46-662-1571,40,Female,Middle,Widowed,Master's,Middle,la laja,packages),300.73,8,Online,4,2,1.0,Low,Somewhat Sensitive,2,9,High,Desktop,Cash,2024-03-31,True,True,Need-based,No Preference,10,3
+20-699-9217,28,Female,High,Married,High School,Middle,san juan del cesar,packages),356.87,12,Mixed,1,4,0.0,High,Not Sensitive,1,9,Medium,Smartphone,Debit Card,2024-10-12,False,True,Impulsive,Standard,10,10
+26-150-0209,28,Male,Middle,Widowed,High School,Middle,taiyigong,clothing,82.37,6,Mixed,1,1,1.0,Medium,Not Sensitive,0,4,Medium,Smartphone,Credit Card,2024-12-25,False,False,Impulsive,Standard,2,12
+94-985-5336,29,Female,High,Divorced,Bachelor's,High,gävle,clothing,372.6,3,Mixed,4,5,1.0,High,Very Sensitive,2,6,Low,Tablet,PayPal,2024-01-11,True,True,Planned,Express,10,1
+97-715-3606,29,Female,Middle,Widowed,High School,High,tayabamba,animal feed,78.32,9,Online,2,4,2.0,Low,Somewhat Sensitive,2,10,Low,Smartphone,PayPal,2024-07-29,False,True,Need-based,Standard,7,7
+02-100-4320,32,Female,High,Single,Master's,High,majennang,baby products,71.72,12,Online,3,5,1.0,High,Somewhat Sensitive,2,5,Low,Tablet,PayPal,2024-01-11,True,True,Wants-based,Express,13,1
+16-070-0138,39,Female,High,Single,High School,High,njeru,luxury goods,241.1,12,In-Store,1,5,2.0,High,Not Sensitive,2,2,Medium,Desktop,Credit Card,2024-07-30,False,True,Planned,No Preference,8,7
+82-474-5074,22,Male,Middle,Married,Bachelor's,High,ambatolaona,travel & leisure (flights,96.86,9,Mixed,5,5,0.0,High,Not Sensitive,2,10,Medium,Desktop,Debit Card,2024-07-28,False,True,Wants-based,Standard,7,7
+36-444-5336,48,Male,Middle,Divorced,Master's,High,jianggang,food & beverages,276.25,11,In-Store,2,1,2.0,High,Not Sensitive,2,4,High,Smartphone,Cash,2024-11-11,True,True,Impulsive,Express,8,11
+54-680-5344,29,Male,Middle,Widowed,Master's,Middle,langkou,office supplies,318.45,10,In-Store,2,1,2.0,High,Somewhat Sensitive,2,4,High,Smartphone,Other,2024-10-25,False,True,Planned,No Preference,5,10
+16-364-8096,41,Female,High,Married,High School,High,horní suchá,animal feed,117.03,6,Online,3,2,0.0,High,Very Sensitive,2,9,Medium,Tablet,Cash,2024-09-20,False,False,Impulsive,Standard,5,9
+62-644-8183,50,Female,Middle,Married,Master's,High,haradok,toys & games,490.41,7,Online,3,5,1.0,Medium,Very Sensitive,1,10,Low,Tablet,Other,2024-10-22,True,False,Planned,Standard,5,10
+59-971-0799,48,Male,Middle,Divorced,Bachelor's,High,vichuga,health supplements,476.42,7,In-Store,1,1,1.0,High,Very Sensitive,0,2,High,Desktop,Debit Card,2024-09-09,True,False,Need-based,Standard,2,9
+64-031-2046,29,Female,High,Divorced,Master's,High,luci,beauty & personal care,392.27,5,Mixed,4,5,1.0,High,Not Sensitive,0,2,Low,Tablet,Other,2024-07-17,True,False,Wants-based,No Preference,7,7
+87-079-0237,36,Male,High,Single,Bachelor's,Middle,guolemude,hotels,207.24,9,Online,2,2,0.0,Low,Not Sensitive,0,6,High,Desktop,Debit Card,2024-05-12,True,False,Impulsive,No Preference,3,5
+78-091-8662,43,Male,High,Divorced,High School,Middle,prengtale,gardening & outdoors,141.63,3,Online,4,1,1.0,High,Somewhat Sensitive,1,8,Low,Smartphone,Cash,2024-10-11,True,True,Planned,Express,11,10
+62-720-2922,30,Male,High,Widowed,Bachelor's,High,cabanas,home appliances,244.47,5,Online,3,4,1.0,High,Very Sensitive,1,5,Low,Smartphone,Cash,2024-06-23,False,False,Impulsive,No Preference,4,6
+47-528-3961,24,Male,High,Married,Master's,High,faīẕābād,gardening & outdoors,251.63,9,Online,3,1,0.0,Low,Not Sensitive,0,2,High,Desktop,Credit Card,2024-08-23,True,True,Need-based,Express,10,8
+21-808-2293,30,Male,Middle,Divorced,Bachelor's,Middle,sukumo,toys & games,431.78,12,Online,1,3,1.0,Medium,Very Sensitive,1,8,Low,Smartphone,PayPal,2024-02-15,True,False,Impulsive,No Preference,7,2
+22-022-9256,37,Female,Middle,Married,Master's,High,fenglu,jewelry & accessories,303.09,2,Online,2,5,1.0,High,Very Sensitive,2,9,High,Tablet,Other,2024-01-10,False,False,Impulsive,No Preference,11,1
+96-772-7220,40,Male,High,Married,Bachelor's,High,tanjungbalai,travel & leisure (flights,341.24,9,Mixed,5,5,2.0,Low,Somewhat Sensitive,1,3,High,Tablet,Credit Card,2024-11-18,True,False,Need-based,Standard,4,11
+25-866-7286,30,Female,Middle,Divorced,Master's,High,carrefour,electronics,211.39,10,Online,4,5,1.0,Medium,Not Sensitive,0,1,Low,Desktop,Other,2024-05-10,True,False,Planned,Express,1,5
+72-694-4159,39,Female,Middle,Married,Bachelor's,Middle,tewulike,electronics,379.21,9,Mixed,1,5,1.0,Low,Somewhat Sensitive,1,1,High,Smartphone,PayPal,2024-09-18,True,True,Impulsive,No Preference,1,9
+10-079-8237,46,Female,High,Widowed,Master's,High,hejiang,mobile accessories,309.53,8,Mixed,2,1,1.0,High,Very Sensitive,2,6,High,Smartphone,Cash,2024-04-14,False,True,Planned,Standard,5,4
+47-460-8015,48,Male,Middle,Divorced,Master's,High,yaizu,books,359.45,6,Online,4,1,2.0,Low,Not Sensitive,1,8,Medium,Desktop,Other,2024-03-06,False,False,Impulsive,Standard,11,3
+06-061-0023,20,Female,High,Widowed,High School,Middle,kembé,hotels,479.62,8,In-Store,3,1,2.0,High,Not Sensitive,1,3,Low,Tablet,Other,2024-04-19,False,False,Planned,Express,10,4
+80-487-2550,34,Male,High,Married,Bachelor's,Middle,novokayakent,electronics,208.6,2,Mixed,5,1,2.0,High,Somewhat Sensitive,0,5,High,Smartphone,Credit Card,2024-02-29,True,True,Impulsive,Standard,3,2
+23-617-2637,50,Female,Middle,Single,Master's,High,hekou,software & apps,180.21,2,Mixed,5,5,0.0,High,Very Sensitive,1,1,Medium,Desktop,Cash,2024-01-22,False,True,Need-based,Express,14,1
+60-005-5187,25,Male,Middle,Single,High School,High,bailadores,electronics,197.9,3,Mixed,2,1,2.0,Medium,Not Sensitive,0,8,High,Desktop,Debit Card,2024-01-18,True,True,Wants-based,Standard,14,1
+24-371-5870,49,Male,Middle,Single,Bachelor's,High,masuda,home appliances,362.3,7,Online,4,2,0.2,Low,Not Sensitive,0,4,Low,Tablet,Other,2024-09-30,True,True,Planned,Standard,6,9
+02-055-8248,25,Female,High,Divorced,Bachelor's,High,martanesh,health supplements,159.53,11,Mixed,3,4,2.0,Low,Very Sensitive,0,3,Low,Desktop,Cash,2024-04-27,True,True,Impulsive,Express,7,4
+54-238-5459,40,Female,High,Widowed,High School,High,xinzhou,jewelry & accessories,149.52,9,In-Store,2,5,1.0,High,Somewhat Sensitive,0,6,High,Smartphone,Cash,2024-03-10,False,False,Wants-based,No Preference,8,3
+85-922-0190,19,Female,High,Widowed,Bachelor's,High,nanfeng,toys & games,206.32,5,Online,3,3,1.0,Low,Not Sensitive,0,4,High,Desktop,PayPal,2024-10-12,True,False,Wants-based,Express,12,10
+48-271-1908,40,Bigender,High,Single,Bachelor's,High,oke ila,baby products,308.58,11,Online,2,5,2.0,Medium,Not Sensitive,0,7,Medium,Smartphone,Debit Card,2024-05-21,False,True,Need-based,Express,12,5
+46-978-3874,22,Female,High,Single,High School,Middle,rio pardo,groceries,91.34,5,Online,2,1,1.0,High,Not Sensitive,0,1,High,Smartphone,Debit Card,2024-01-10,True,True,Impulsive,Express,6,1
+53-595-7635,25,Female,High,Divorced,High School,Middle,pingtang,luxury goods,455.44,7,Mixed,4,2,1.0,Low,Very Sensitive,2,3,Low,Smartphone,Other,2024-05-07,False,False,Need-based,No Preference,3,5
+08-185-6608,32,Female,High,Divorced,Master's,Middle,podbrdo,baby products,468.16,8,Online,3,5,1.0,Low,Somewhat Sensitive,1,5,High,Desktop,Credit Card,2024-01-22,False,False,Planned,Standard,2,1
+20-562-2569,44,Female,High,Divorced,Bachelor's,High,aramayuan,mobile accessories,463.67,5,Online,2,4,0.3,High,Not Sensitive,2,4,High,Tablet,PayPal,2024-07-07,True,False,Need-based,Standard,5,7
+41-366-4205,50,Female,High,Single,High School,Middle,paquera,gardening & outdoors,69.78,9,Mixed,4,3,2.0,Low,Very Sensitive,0,6,Low,Tablet,Cash,2024-03-28,True,False,Wants-based,No Preference,9,3
+77-241-7621,26,Male,High,Married,Bachelor's,High,warudoyong,food & beverages,453.37,10,Mixed,1,1,2.0,Low,Very Sensitive,0,6,High,Desktop,Credit Card,2024-03-11,True,True,Wants-based,Express,9,3
+53-091-2176,21,Female,High,Widowed,Bachelor's,Middle,béziers,baby products,106.15,12,In-Store,4,4,0.3,Low,Somewhat Sensitive,0,5,Medium,Desktop,Cash,2024-03-30,True,True,Impulsive,Standard,8,3
+48-203-9118,21,Female,Middle,Single,High School,High,dongzhou,health care,378.47,6,Online,5,2,0.33,Medium,Not Sensitive,1,10,Low,Tablet,Other,2024-12-08,False,False,Planned,Express,2,12
